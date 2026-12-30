@@ -1,0 +1,28 @@
+name: Import verified handover
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-handover.yml']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    if: github.repository == 'iamhuyhoangng/Sony-A7C-Custom-Look' && github.actor == 'iamhuyhoangng'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack source snapshot without running project code
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e MANIFEST.sha256
+          cat a7c.zip.part00 a7c.zip.part01 > /tmp/handover.zip
+          echo '5eb5113b11f3296124afa4af713dfe25a35ef22302851c53839e47266eed4f04  /tmp/handover.zip' | sha256sum -c -
+          unzip -qn /tmp/handover.zip
+          sha256sum -c MANIFEST.sha256 --quiet
+          git rm a7c.zip.part00 a7c.zip.part01
+          git add -f -- [0-9][0-9]_* *.md MASTER_HANDOVER.pdf MANIFEST.sha256
+          test $(git ls-files | wc -l) -eq 511
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import verified RC2.1 hotfix, LCD simulator, QA, CLEAR and FL assets'
+          git push origin HEAD:main
