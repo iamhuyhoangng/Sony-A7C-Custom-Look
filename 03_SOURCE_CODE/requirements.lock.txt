@@ -1,0 +1,6 @@
+# Exact tested Python dependencies for Sony A7C Custom Look (Offline PC Simulator & S8 Integration)
+# Tested on Python 3.12.10 (Windows 10/11)
+numpy==2.5.4
+Pillow==13.0.0
+pytest==9.2.0
+psutil==7.2.2

@@ -1,0 +1,1022 @@
+{
+  "schema_version": "1.0",
+  "freeze_metadata": {
+    "finalization_date": "2026-12-14",
+    "color_design_status": "COLOR DESIGN FREEZE: ACTIVE FOR BOTH LOOKS",
+    "plugin_architecture_status": "PLUGIN ARCHITECTURE: SPECIFICATION FINALIZATION",
+    "firmware_engineering_status": "FIRMWARE ENGINEERING: FROZEN / BLOCKED",
+    "real_camera_deployment": "NO-GO",
+    "isp_sync_gate": 0,
+    "isp_sync_gate_status": "LOCKED",
+    "mod_binary_discarded": true,
+    "mod_files_retained": 0,
+    "target_camera": "Sony ILCE-7C",
+    "body_fw": "2.00",
+    "lens_fw": "02",
+    "isp_processor": "BIONZ X",
+    "checkpoint_phase13": "f9c6bd8a7e6e68769d9cbf948e359e0cd3373a70",
+    "checkpoint_phase14": "9862f312637892848266aa1657ca19298fc128f1",
+    "a7c_203_warning": "EXPERIMENTAL — A7C FW 2.03 HARDWARE-LIMIT SIMULATION ONLY — NOT COMPATIBLE WITH FW 2.00",
+    "source_metrics_archives": {
+      "phase13_bionz_metrics": "work/REVIEW_PHASE13_BIONZ_X/phase13_bionz_metrics.json",
+      "phase14_fl_v5_metrics": "work/REVIEW_PHASE14_FL_V5/phase14_fl_v5_metrics.json"
+    }
+  },
+  "accepted_looks": {
+    "HOANG_CLEAR": {
+      "camera_display_name": "HOANG CLEAR",
+      "technical_name": "HOANG CLEAR v5 Commercial",
+      "approval_status": "USER ACCEPTED — OFFICIAL FREEZE",
+      "raw_policy": "JPEG + non-destructive external RAW-Match support (reversible metadata/external XMP only; zero RAW sensor mutation)",
+      "artifacts": {
+        "ideal_jpeg_lut_33": {
+          "path": "lut/CLEAR/jpeg_first_05/HOANG_CLEAR_v5_Commercial_JPEG_33.cube",
+          "sha256": "66272f588af42c2df550720f5743b195f37327822465f7d9242da323bdf0a1bf"
+        },
+        "raw_match_lut_33": {
+          "path": "lut/CLEAR/jpeg_first_05/HOANG_CLEAR_v5_Commercial_RAWMatch_33.cube",
+          "sha256": "8b10a2c30d9b85e73bfe94fb0f3479ff9232c7a089ccd67697ed9cc41bf47289"
+        },
+        "external_raw_match_xmp": {
+          "path": "HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/02_RAW_Match_XMP/HOANG_CLEAR_v5_Commercial_RAWMatch.xmp",
+          "sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15"
+        },
+        "bionz_x_a7c203_sim_tables": {
+          "path": "frozen/bionz_x_a7c203_sim/CLEAR_v5_Commercial_tables.json",
+          "sha256": "8d0e9e494af23b3652542195a61c1910854815325d61b778b770b91bdc7c246e",
+          "isp_sync_gate": 0,
+          "mod_binary_discarded": true,
+          "warning": "EXPERIMENTAL — A7C FW 2.03 HARDWARE-LIMIT SIMULATION ONLY — NOT COMPATIBLE WITH FW 2.00"
+        },
+        "accepted_preview_viewer": "work/REVIEW_PHASE13_BIONZ_X/index.html"
+      },
+      "smoothness_ideal_33": {
+        "size": 33,
+        "min_dR_dR": 9e-05,
+        "min_dG_dG": 0.01419,
+        "min_dB_dB": 0.0,
+        "min_diag_deriv": 0.0,
+        "max_adjacent_step_ratio": 2.2642,
+        "p99_adjacent_step_ratio": 1.8769,
+        "mean_abs_rgb": 0.06064,
+        "neutral_monotonic": true,
+        "neutral_max_shift": 0.0983,
+        "neutral_max_tint": 0.0,
+        "pure_red": [
+          0.9843,
+          0.0,
+          0.0001
+        ],
+        "pure_green": [
+          0.0,
+          0.9843,
+          0.073
+        ],
+        "pure_blue": [
+          0.0009,
+          0.0009,
+          0.9843
+        ],
+        "pass_no_reversal": true,
+        "pass_smooth_step": false
+      },
+      "bionz_x_a7c203_sim": {
+        "rust_9x9x9_fit_report": {
+          "at_rail_nodes": 0,
+          "clamped_nodes": 0,
+          "max_de00": 4.554386134552596,
+          "max_de76": 7.323053494431446,
+          "mean_de00": 0.9789671647516185,
+          "mean_de76": 2.158880309131652,
+          "p95_de00": 2.2713275832242106,
+          "p95_de76": 4.927065259893387
+        },
+        "oracle_parity_check": {
+          "rust_9x9x9_mean_de00": 0.9789672,
+          "python_9x9x9_mean_de00": 0.9789672,
+          "abs_diff": 0.0,
+          "verified_match": true
+        },
+        "lattice_33x33x33_de00": {
+          "global": {
+            "n": 35937,
+            "mean": 0.9741,
+            "median": 0.8058,
+            "p95": 2.2845,
+            "p99": 3.3742,
+            "max": 6.1898
+          },
+          "low_mid_chroma_C_lt_35": {
+            "n": 7818,
+            "mean": 1.3256,
+            "median": 1.0862,
+            "p95": 3.1646,
+            "p99": 4.1152,
+            "max": 6.1898
+          },
+          "high_chroma_C_ge_55": {
+            "n": 19114,
+            "mean": 0.8009,
+            "median": 0.6931,
+            "p95": 1.7052,
+            "p99": 2.3346,
+            "max": 3.8285
+          },
+          "shadows_L_lt_25": {
+            "n": 2216,
+            "mean": 0.7406,
+            "median": 0.6489,
+            "p95": 1.6006,
+            "p99": 2.1825,
+            "max": 4.1614
+          },
+          "midtones_L_25_75": {
+            "n": 24922,
+            "mean": 0.9525,
+            "median": 0.8014,
+            "p95": 2.1524,
+            "p99": 3.1789,
+            "max": 5.2576
+          },
+          "highlights_L_gt_75": {
+            "n": 8799,
+            "mean": 1.0939,
+            "median": 0.8683,
+            "p95": 2.8038,
+            "p99": 3.8771,
+            "max": 6.1898
+          },
+          "effect_orig_to_ideal_mean_de00": 5.8347,
+          "effect_orig_to_sim_mean_de00": 5.9145
+        },
+        "stage_decomposition_residuals_33x33x33": {
+          "stage1_gamma_only_mean_de00": 3.3516,
+          "stage1_gamma_only_p95_de00": 8.0758,
+          "stage12_gamma_ccm_mean_de00": 3.6927,
+          "stage12_gamma_ccm_p95_de00": 7.8205,
+          "stage123_full_bionz_mean_de00": 0.9741,
+          "stage123_full_bionz_p95_de00": 2.2845,
+          "ccm_error_reduction_pct": -10.18,
+          "refadr_error_reduction_pct": 73.62
+        },
+        "hardware_blocks": {
+          "gamma_96pt_12bit": {
+            "monotone": true,
+            "black_code": 0,
+            "white_code": 4095,
+            "max_abs_dev_from_identity_codes": 513,
+            "shared_monochrome_rgb": true
+          },
+          "ccm_3x3_q10": {
+            "matrix_float": [
+              [
+                1.0859,
+                -0.0801,
+                -0.0059
+              ],
+              [
+                -0.0674,
+                1.082,
+                -0.0146
+              ],
+              [
+                0.0205,
+                0.0205,
+                0.959
+              ]
+            ],
+            "row_sums_q10": [
+              1024,
+              1024,
+              1024
+            ],
+            "determinant": 1.1221,
+            "max_off_diag": 0.0801
+          },
+          "refadr_5x9x9_delta_i8": {
+            "clamped_nodes_rust": 0,
+            "at_rail_nodes_rust": 0,
+            "entries_at_exact_rail": 0,
+            "entries_near_rail_ge_56": 0,
+            "dY_minmax": [
+              -26,
+              27
+            ],
+            "dCb_minmax": [
+              -28,
+              22
+            ],
+            "dCr_minmax": [
+              -41,
+              23
+            ],
+            "neutral_axis_5y_dY_dCb_dCr": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                11,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                -9,
+                0,
+                0
+              ],
+              [
+                -2,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "neutral_axis_split_toning": {
+          "de00_ideal_vs_sim": {
+            "n": 256,
+            "mean": 0.2312,
+            "median": 0.1638,
+            "p95": 0.6169,
+            "p99": 0.7758,
+            "max": 0.7915
+          },
+          "ideal_max_neutral_C_star": 0.192,
+          "sim_max_neutral_C_star": 0.0,
+          "shadow_neutral_ideal_ab": [
+            -0.009,
+            -0.017
+          ],
+          "shadow_neutral_sim_ab": [
+            -0.0,
+            0.0
+          ],
+          "highlight_neutral_ideal_ab": [
+            0.007,
+            -0.076
+          ],
+          "highlight_neutral_sim_ab": [
+            -0.0,
+            0.0
+          ],
+          "sim_luma_monotone_float": true,
+          "sim_luma_monotone_u8": true,
+          "sim_luma_unique_u8": 227,
+          "sim_luma_max_u8_step": 2
+        },
+        "sky_banding": {
+          "ideal": {
+            "input_max_step_dE00": 0.1464,
+            "output_max_step_dE00": 0.1539,
+            "output_p95_step_dE00": 0.1457,
+            "ratio_max_to_input": 1.0511
+          },
+          "bionz_sim": {
+            "input_max_step_dE00": 0.1464,
+            "output_max_step_dE00": 0.1832,
+            "output_p95_step_dE00": 0.162,
+            "ratio_max_to_input": 1.2516
+          }
+        },
+        "bionz_sim_33_smoothness": {
+          "size": 33,
+          "min_dR_dR": -0.02594,
+          "min_dG_dG": -0.01034,
+          "min_dB_dB": 0.0,
+          "min_diag_deriv": -0.02594,
+          "max_adjacent_step_ratio": 2.5063,
+          "p99_adjacent_step_ratio": 1.8097,
+          "mean_abs_rgb": 0.06033,
+          "neutral_monotonic": true,
+          "neutral_max_shift": 0.0932,
+          "neutral_max_tint": 0.0,
+          "pure_red": [
+            0.9678,
+            0.0366,
+            0.0007
+          ],
+          "pure_green": [
+            0.0048,
+            0.9801,
+            0.0863
+          ],
+          "pure_blue": [
+            0.0051,
+            0.0049,
+            0.994
+          ],
+          "pass_no_reversal": false,
+          "pass_smooth_step": false
+        }
+      },
+      "aggregate_10_scenes": {
+        "scene_count": 10,
+        "de00_ideal_vs_sim_mean": 1.413,
+        "de00_ideal_vs_sim_median": 1.175,
+        "de00_ideal_vs_sim_p95": 3.279,
+        "de00_ideal_vs_sim_max_across_scenes": 6.165,
+        "de00_orig_vs_ideal_mean": 5.624,
+        "de00_orig_vs_sim_mean": 6.075,
+        "effect_retention_mag_pct": 108.01,
+        "effect_retention_aligned_pct": 104.238,
+        "contrast_p95_p5": {
+          "orig": 68.73,
+          "ideal": 70.85,
+          "sim": 70.8,
+          "delta_ideal": 2.12,
+          "delta_sim": 2.08,
+          "level_retention_pct": 99.93,
+          "delta_retention_pct": 97.93
+        },
+        "chroma_C_star": {
+          "orig": 19.79,
+          "ideal": 22.98,
+          "sim": 23.09,
+          "level_retention_pct": 100.47,
+          "delta_ideal": 3.19,
+          "delta_sim": 3.3
+        },
+        "clipping_and_crush": {
+          "total_b_clip_orig_px": 187020,
+          "total_b_clip_ideal_px": 171142,
+          "total_b_clip_sim_px": 1579,
+          "s07_b_clip_orig_px": 1635,
+          "s07_b_clip_ideal_px": 0,
+          "s07_b_clip_sim_px": 1541,
+          "max_black_crush_added_ideal_px": 0,
+          "max_black_crush_added_sim_px": 0,
+          "mean_p5_L_orig": 15.372,
+          "mean_p5_L_ideal": 16.372,
+          "mean_p5_L_sim": 16.332
+        },
+        "regions": {
+          "skin": {
+            "valid_scenes": 10,
+            "ideal_dL": 6.101,
+            "ideal_da": 3.104,
+            "ideal_db": -1.926,
+            "ideal_dC_pct": 6.692,
+            "ideal_dHue_deg": -10.461,
+            "sim_dL": 6.324,
+            "sim_da": 2.571,
+            "sim_db": -0.239,
+            "sim_dC_pct": 10.196,
+            "sim_dHue_deg": -4.537,
+            "sim_minus_ideal_dHue_deg": 5.924,
+            "de00_ideal_vs_sim_mean": 1.938,
+            "de00_ideal_vs_sim_p95": 3.572
+          },
+          "sky": {
+            "valid_scenes": 10,
+            "ideal_dL": 5.677,
+            "ideal_da": -2.304,
+            "ideal_db": -4.543,
+            "ideal_dC_pct": 17.671,
+            "ideal_dHue_deg": -7.523,
+            "sim_dL": 5.957,
+            "sim_da": -2.685,
+            "sim_db": -4.186,
+            "sim_dC_pct": 18.444,
+            "sim_dHue_deg": -8.852,
+            "sim_minus_ideal_dHue_deg": -1.328,
+            "de00_ideal_vs_sim_mean": 1.754,
+            "de00_ideal_vs_sim_p95": 3.199,
+            "sky_b_clip_pct_orig": 0.402,
+            "sky_b_clip_pct_ideal": 0.0,
+            "sky_b_clip_pct_sim": 0.03
+          },
+          "foliage": {
+            "valid_scenes": 10,
+            "ideal_dL": 4.962,
+            "ideal_da": -7.068,
+            "ideal_db": 0.886,
+            "ideal_dC_pct": 18.395,
+            "ideal_dHue_deg": 9.518,
+            "sim_dL": 5.149,
+            "sim_da": -8.47,
+            "sim_db": 1.333,
+            "sim_dC_pct": 24.086,
+            "sim_dHue_deg": 12.136,
+            "sim_minus_ideal_dHue_deg": 2.619,
+            "de00_ideal_vs_sim_mean": 1.37,
+            "de00_ideal_vs_sim_p95": 2.674
+          },
+          "flowers": {
+            "valid_scenes": 9,
+            "ideal_dL": 6.363,
+            "ideal_da": 7.344,
+            "ideal_db": -2.421,
+            "ideal_dC_pct": 27.231,
+            "ideal_dHue_deg": -2.624,
+            "sim_dL": 6.421,
+            "sim_da": 8.046,
+            "sim_db": -2.907,
+            "sim_dC_pct": 30.569,
+            "sim_dHue_deg": -3.12,
+            "sim_minus_ideal_dHue_deg": -0.497,
+            "de00_ideal_vs_sim_mean": 1.057,
+            "de00_ideal_vs_sim_p95": 1.669
+          },
+          "whites": {
+            "valid_scenes": 10,
+            "ideal_dL": 2.887,
+            "ideal_da": -0.367,
+            "ideal_db": 0.018,
+            "ideal_dC_pct": -19.287,
+            "ideal_dHue_deg": -2.506,
+            "sim_dL": 3.04,
+            "sim_da": -0.786,
+            "sim_db": 0.35,
+            "sim_dC_pct": -27.403,
+            "sim_dHue_deg": -7.054,
+            "sim_minus_ideal_dHue_deg": -4.549,
+            "de00_ideal_vs_sim_mean": 1.043,
+            "de00_ideal_vs_sim_p95": 2.271,
+            "ideal_white_cast_dC": 0.837,
+            "sim_white_cast_dC": 1.369
+          },
+          "shadows": {
+            "valid_scenes": 10,
+            "ideal_dL": 0.278,
+            "ideal_da": 0.108,
+            "ideal_db": -0.082,
+            "ideal_dC_pct": 3.873,
+            "ideal_dHue_deg": -0.052,
+            "sim_dL": 0.249,
+            "sim_da": -0.157,
+            "sim_db": -0.284,
+            "sim_dC_pct": -1.083,
+            "sim_dHue_deg": -0.275,
+            "sim_minus_ideal_dHue_deg": -0.224,
+            "de00_ideal_vs_sim_mean": 0.593,
+            "de00_ideal_vs_sim_p95": 1.164
+          },
+          "neutral_shadows_split_tone": {
+            "valid_scenes": 10,
+            "ideal_dL": 0.842,
+            "ideal_da": 0.105,
+            "ideal_db": 0.05,
+            "ideal_dC_pct": 9.446,
+            "ideal_dHue_deg": 0.013,
+            "sim_dL": 0.782,
+            "sim_da": -0.305,
+            "sim_db": -0.115,
+            "sim_dC_pct": 6.306,
+            "sim_dHue_deg": 0.335,
+            "sim_minus_ideal_dHue_deg": 0.322,
+            "de00_ideal_vs_sim_mean": 0.719,
+            "de00_ideal_vs_sim_p95": 1.706
+          },
+          "neutral_highlights_split_tone": {
+            "valid_scenes": 10,
+            "ideal_dL": 4.772,
+            "ideal_da": -0.469,
+            "ideal_db": -0.098,
+            "ideal_dC_pct": -13.983,
+            "ideal_dHue_deg": -3.221,
+            "sim_dL": 4.898,
+            "sim_da": -1.05,
+            "sim_db": -0.132,
+            "sim_dC_pct": -17.239,
+            "sim_dHue_deg": -8.636,
+            "sim_minus_ideal_dHue_deg": -5.412,
+            "de00_ideal_vs_sim_mean": 1.446,
+            "de00_ideal_vs_sim_p95": 2.779
+          }
+        }
+      }
+    },
+    "HOANG_FL": {
+      "camera_display_name": "HOANG FL",
+      "technical_name": "HOANG FL-inspired v5 Soft Film",
+      "technical_label_policy": "FL-inspired (independent color design — zero parity claim with official Sony A6700 / A7C II FL)",
+      "approval_status": "USER ACCEPTED — OFFICIAL FREEZE",
+      "raw_policy": "STRICT JPEG-ONLY color policy (zero RAW WB/WB Shift mutation, zero auto FL RAW-Match, zero RAW development baseline change, zero RAW sensor mutation)",
+      "artifacts": {
+        "ideal_jpeg_lut_33": {
+          "path": "lut/FL_INSPIRED/v5_candidates/HOANG_FL_v5_SoftFilm_JPEG_33.cube",
+          "sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395"
+        },
+        "bionz_x_a7c203_sim_tables": {
+          "path": "frozen/bionz_x_a7c203_sim/FL_v5_SoftFilm_a7c_203_tables.json",
+          "sha256": "52db48f9ee386d2f393be5b0a189d68c544532431c454de18d5e23629412b474",
+          "isp_sync_gate": 0,
+          "mod_binary_discarded": true,
+          "warning": "EXPERIMENTAL — A7C FW 2.03 HARDWARE-LIMIT SIMULATION ONLY — NOT COMPATIBLE WITH FW 2.00"
+        },
+        "accepted_preview_viewer": "work/REVIEW_PHASE14_FL_V5/index.html"
+      },
+      "fl_v5_softfilm_params": {
+        "s_contrast": 0.012,
+        "mid_lift": 0.031,
+        "global_density": 0.002,
+        "hi_roll": 0.029,
+        "luma_blend": 0.45,
+        "skin_dL": 0.014,
+        "skin_a": 0.0024,
+        "skin_b": -0.004,
+        "skin_dH": -2.4,
+        "skin_c_shift": -0.04,
+        "sky_dL": -0.026,
+        "sky_dH": -42.5,
+        "sky_c_boost": 0.51,
+        "fol_dL": -0.018,
+        "fol_dH": 13.0,
+        "fol_c_shift": -0.34,
+        "lime_dL": -0.005,
+        "lime_dH": 6.8,
+        "lime_c_shift": -0.16,
+        "gold_dL": 0.006,
+        "gold_dH": -1.5,
+        "gold_c_boost": 0.13,
+        "red_dL": 0.002,
+        "red_dH": 1.8,
+        "red_c_boost": 0.15,
+        "pink_c_shift": 0.04,
+        "base_desat": 0.024,
+        "hi_desat": 0.05,
+        "mid_warm_a": 0.0,
+        "mid_warm_b": 0.001,
+        "sh_split_a": 0.0,
+        "sh_split_b": -0.0008,
+        "hi_split_a": 0.0003,
+        "hi_split_b": 0.0018
+      },
+      "smoothness_ideal_33": {
+        "size": 33,
+        "min_dR_dR": 0.07403,
+        "min_dG_dG": 0.38036,
+        "min_dB_dB": 0.01153,
+        "min_diag_deriv": 0.01153,
+        "max_adjacent_step_ratio": 2.216,
+        "p99_adjacent_step_ratio": 1.6427,
+        "mean_abs_rgb": 0.02943,
+        "neutral_monotonic": true,
+        "neutral_max_shift": 0.03641,
+        "neutral_max_tint": 0.00429,
+        "pure_red": [
+          0.9839,
+          0.0,
+          0.0
+        ],
+        "pure_green": [
+          0.013,
+          0.969,
+          0.1249
+        ],
+        "pure_blue": [
+          0.0007,
+          0.0008,
+          0.9781
+        ],
+        "pass_no_reversal": true,
+        "pass_smooth_step": true,
+        "pass_pure_green": true,
+        "pass_pure_blue": true,
+        "pass_all": true
+      },
+      "phase14_gates": {
+        "pass_smooth_min_d": true,
+        "pass_smooth_max_step": true,
+        "pass_refadr_zero_rail": true,
+        "pass_l33_le_1": true,
+        "pass_anti_dark_face_ideal": true,
+        "pass_anti_dark_face_sim": true,
+        "pass_white_cast_ideal": true,
+        "pass_white_cast_sim": true,
+        "pass_zero_black_crush": true,
+        "pass_zero_s07_clip": true,
+        "pass_all": true
+      },
+      "bionz_x_a7c203_sim": {
+        "rust_9x9x9_fit_report": {
+          "at_rail_nodes": 0,
+          "clamped_nodes": 0,
+          "max_de00": 3.498349338131838,
+          "max_de76": 7.112635098450879,
+          "mean_de00": 0.7618997903982943,
+          "mean_de76": 1.5962858805484208,
+          "p95_de00": 2.0253649767895414,
+          "p95_de76": 3.791953309048652
+        },
+        "oracle_parity_check": {
+          "rust_9x9x9_mean_de00": 0.7618998,
+          "python_9x9x9_mean_de00": 0.7618998,
+          "abs_diff": 0.0,
+          "verified_match": true
+        },
+        "lattice_33x33x33_de00": {
+          "global": {
+            "n": 35937,
+            "mean": 0.7931,
+            "median": 0.6117,
+            "p95": 2.0738,
+            "p99": 3.0784,
+            "max": 5.625
+          },
+          "low_mid_chroma_C_lt_35": {
+            "n": 7818,
+            "mean": 1.1966,
+            "median": 1.024,
+            "p95": 2.749,
+            "p99": 3.7677,
+            "max": 5.625
+          },
+          "high_chroma_C_ge_55": {
+            "n": 19114,
+            "mean": 0.5868,
+            "median": 0.4865,
+            "p95": 1.3467,
+            "p99": 2.2607,
+            "max": 4.8026
+          },
+          "shadows_L_lt_25": {
+            "n": 2216,
+            "mean": 0.5446,
+            "median": 0.47,
+            "p95": 1.2428,
+            "p99": 1.5474,
+            "max": 2.5556
+          },
+          "midtones_L_25_75": {
+            "n": 24922,
+            "mean": 0.8014,
+            "median": 0.6278,
+            "p95": 2.0922,
+            "p99": 3.1038,
+            "max": 4.8026
+          },
+          "highlights_L_gt_75": {
+            "n": 8799,
+            "mean": 0.8322,
+            "median": 0.6195,
+            "p95": 2.155,
+            "p99": 3.1084,
+            "max": 5.625
+          },
+          "effect_orig_to_ideal_mean_de00": 2.9572,
+          "effect_orig_to_sim_mean_de00": 3.0434
+        },
+        "stage_decomposition_residuals_33x33x33": {
+          "stage1_gamma_only_mean_de00": 3.0942,
+          "stage1_gamma_only_p95_de00": 8.2443,
+          "stage12_gamma_ccm_mean_de00": 3.6807,
+          "stage12_gamma_ccm_p95_de00": 9.3334,
+          "stage123_full_bionz_mean_de00": 0.7931,
+          "stage123_full_bionz_p95_de00": 2.0738,
+          "ccm_error_reduction_pct": -18.96,
+          "refadr_error_reduction_pct": 78.45
+        },
+        "hardware_blocks": {
+          "gamma_96pt_12bit": {
+            "monotone": true,
+            "black_code": 0,
+            "white_code": 4095,
+            "max_abs_dev_from_identity_codes": 152,
+            "shared_monochrome_rgb": true
+          },
+          "ccm_3x3_q10": {
+            "matrix_float": [
+              [
+                1.0381,
+                0.0322,
+                -0.0703
+              ],
+              [
+                -0.0352,
+                0.9775,
+                0.0576
+              ],
+              [
+                -0.0137,
+                0.1211,
+                0.8926
+              ]
+            ],
+            "row_sums_q10": [
+              1024,
+              1024,
+              1024
+            ],
+            "determinant": 0.8989,
+            "max_off_diag": 0.1211
+          },
+          "refadr_5x9x9_delta_i8": {
+            "clamped_nodes_rust": 0,
+            "at_rail_nodes_rust": 0,
+            "entries_at_exact_rail": 0,
+            "entries_near_rail_ge_56": 0,
+            "dY_minmax": [
+              -17,
+              16
+            ],
+            "dCb_minmax": [
+              -23,
+              27
+            ],
+            "dCr_minmax": [
+              -33,
+              19
+            ],
+            "neutral_axis_5y_dY_dCb_dCr": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                10,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ],
+              [
+                -3,
+                -1,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "neutral_axis_split_toning": {
+          "de00_ideal_vs_sim": {
+            "n": 256,
+            "mean": 0.3419,
+            "median": 0.3137,
+            "p95": 0.7248,
+            "p99": 0.7413,
+            "max": 0.7565
+          },
+          "ideal_max_neutral_C_star": 0.622,
+          "sim_max_neutral_C_star": 1.09,
+          "shadow_neutral_ideal_ab": [
+            0.021,
+            -0.185
+          ],
+          "shadow_neutral_sim_ab": [
+            -0.0,
+            0.0
+          ],
+          "highlight_neutral_ideal_ab": [
+            0.007,
+            0.518
+          ],
+          "highlight_neutral_sim_ab": [
+            -0.304,
+            0.693
+          ],
+          "sim_luma_monotone_float": true,
+          "sim_luma_monotone_u8": true,
+          "sim_luma_unique_u8": 240,
+          "sim_luma_max_u8_step": 2
+        },
+        "sky_banding": {
+          "ideal": {
+            "input_max_step_dE00": 0.1464,
+            "output_max_step_dE00": 0.1933,
+            "output_p95_step_dE00": 0.1723,
+            "ratio_max_to_input": 1.3205
+          },
+          "bionz_sim": {
+            "input_max_step_dE00": 0.1464,
+            "output_max_step_dE00": 0.2211,
+            "output_p95_step_dE00": 0.2154,
+            "ratio_max_to_input": 1.51
+          }
+        },
+        "bionz_sim_33_smoothness": {
+          "size": 33,
+          "min_dR_dR": -0.02063,
+          "min_dG_dG": -0.00979,
+          "min_dB_dB": 0.0,
+          "min_diag_deriv": -0.02063,
+          "max_adjacent_step_ratio": 2.0654,
+          "p99_adjacent_step_ratio": 1.5582,
+          "mean_abs_rgb": 0.02972,
+          "neutral_monotonic": true,
+          "neutral_max_shift": 0.0331,
+          "neutral_max_tint": 0.00788,
+          "pure_red": [
+            0.9848,
+            0.0242,
+            0.0139
+          ],
+          "pure_green": [
+            0.0232,
+            0.97,
+            0.1385
+          ],
+          "pure_blue": [
+            0.0351,
+            0.0195,
+            0.9523
+          ],
+          "pass_no_reversal": false,
+          "pass_smooth_step": true
+        }
+      },
+      "aggregate_10_scenes": {
+        "scene_count": 10,
+        "de00_ideal_vs_sim_mean": 1.301,
+        "de00_ideal_vs_sim_median": 1.115,
+        "de00_ideal_vs_sim_p95": 3.018,
+        "de00_ideal_vs_sim_max_across_scenes": 5.494,
+        "de00_orig_vs_ideal_mean": 3.553,
+        "de00_orig_vs_sim_mean": 3.97,
+        "effect_retention_mag_pct": 111.73,
+        "effect_retention_aligned_pct": 103.085,
+        "contrast_p95_p5": {
+          "orig": 68.73,
+          "ideal": 69.81,
+          "sim": 69.98,
+          "delta_ideal": 1.08,
+          "delta_sim": 1.25,
+          "level_retention_pct": 100.24,
+          "delta_retention_pct": 115.31
+        },
+        "chroma_C_star": {
+          "orig": 19.79,
+          "ideal": 19.09,
+          "sim": 18.95,
+          "level_retention_pct": 99.22,
+          "delta_ideal": -0.69,
+          "delta_sim": -0.84
+        },
+        "clipping_and_crush": {
+          "total_b_clip_orig_px": 187020,
+          "total_b_clip_ideal_px": 170026,
+          "total_b_clip_sim_px": 174979,
+          "s07_b_clip_orig_px": 1635,
+          "s07_b_clip_ideal_px": 0,
+          "s07_b_clip_sim_px": 0,
+          "max_black_crush_added_ideal_px": 0,
+          "max_black_crush_added_sim_px": 0,
+          "mean_p5_L_orig": 15.372,
+          "mean_p5_L_ideal": 14.952,
+          "mean_p5_L_sim": 14.746
+        },
+        "regions": {
+          "skin": {
+            "valid_scenes": 10,
+            "ideal_dL": 2.577,
+            "ideal_da": 0.324,
+            "ideal_db": -0.259,
+            "ideal_dC_pct": 0.409,
+            "ideal_dHue_deg": -1.282,
+            "sim_dL": 2.208,
+            "sim_da": 0.106,
+            "sim_db": -0.1,
+            "sim_dC_pct": -0.869,
+            "sim_dHue_deg": -1.105,
+            "sim_minus_ideal_dHue_deg": 0.175,
+            "de00_ideal_vs_sim_mean": 1.153,
+            "de00_ideal_vs_sim_p95": 2.033
+          },
+          "sky": {
+            "valid_scenes": 10,
+            "ideal_dL": 2.106,
+            "ideal_da": -5.209,
+            "ideal_db": -1.316,
+            "ideal_dC_pct": 4.541,
+            "ideal_dHue_deg": -12.98,
+            "sim_dL": 2.22,
+            "sim_da": -5.453,
+            "sim_db": -1.503,
+            "sim_dC_pct": 7.462,
+            "sim_dHue_deg": -14.936,
+            "sim_minus_ideal_dHue_deg": -1.956,
+            "de00_ideal_vs_sim_mean": 1.673,
+            "de00_ideal_vs_sim_p95": 2.894,
+            "sky_b_clip_pct_orig": 0.402,
+            "sky_b_clip_pct_ideal": 0.0,
+            "sky_b_clip_pct_sim": 0.0
+          },
+          "foliage": {
+            "valid_scenes": 10,
+            "ideal_dL": 0.07,
+            "ideal_da": -0.68,
+            "ideal_db": -5.43,
+            "ideal_dC_pct": -17.095,
+            "ideal_dHue_deg": 7.538,
+            "sim_dL": 0.126,
+            "sim_da": -0.999,
+            "sim_db": -6.074,
+            "sim_dC_pct": -18.947,
+            "sim_dHue_deg": 9.953,
+            "sim_minus_ideal_dHue_deg": 2.413,
+            "de00_ideal_vs_sim_mean": 0.975,
+            "de00_ideal_vs_sim_p95": 1.633
+          },
+          "flowers": {
+            "valid_scenes": 9,
+            "ideal_dL": 2.106,
+            "ideal_da": 1.51,
+            "ideal_db": 0.271,
+            "ideal_dC_pct": 5.627,
+            "ideal_dHue_deg": 0.188,
+            "sim_dL": 2.147,
+            "sim_da": 1.383,
+            "sim_db": 0.037,
+            "sim_dC_pct": 6.383,
+            "sim_dHue_deg": -0.15,
+            "sim_minus_ideal_dHue_deg": -0.334,
+            "de00_ideal_vs_sim_mean": 0.782,
+            "de00_ideal_vs_sim_p95": 1.592
+          },
+          "whites": {
+            "valid_scenes": 10,
+            "ideal_dL": -0.021,
+            "ideal_da": -0.258,
+            "ideal_db": 0.559,
+            "ideal_dC_pct": -8.877,
+            "ideal_dHue_deg": 0.512,
+            "sim_dL": 0.019,
+            "sim_da": -1.177,
+            "sim_db": 0.453,
+            "sim_dC_pct": -19.756,
+            "sim_dHue_deg": -9.265,
+            "sim_minus_ideal_dHue_deg": -9.589,
+            "de00_ideal_vs_sim_mean": 1.511,
+            "de00_ideal_vs_sim_p95": 2.702,
+            "ideal_white_cast_dC": 0.645,
+            "sim_white_cast_dC": 1.425
+          },
+          "shadows": {
+            "valid_scenes": 10,
+            "ideal_dL": -0.622,
+            "ideal_da": 0.071,
+            "ideal_db": -0.421,
+            "ideal_dC_pct": -4.071,
+            "ideal_dHue_deg": 0.31,
+            "sim_dL": -0.747,
+            "sim_da": 0.045,
+            "sim_db": -0.631,
+            "sim_dC_pct": -12.545,
+            "sim_dHue_deg": -0.794,
+            "sim_minus_ideal_dHue_deg": -1.104,
+            "de00_ideal_vs_sim_mean": 0.615,
+            "de00_ideal_vs_sim_p95": 1.146
+          },
+          "neutral_shadows_split_tone": {
+            "valid_scenes": 10,
+            "ideal_dL": -0.363,
+            "ideal_da": 0.055,
+            "ideal_db": -0.33,
+            "ideal_dC_pct": -1.156,
+            "ideal_dHue_deg": 0.45,
+            "sim_dL": -0.57,
+            "sim_da": -0.022,
+            "sim_db": -0.532,
+            "sim_dC_pct": -9.28,
+            "sim_dHue_deg": -1.078,
+            "sim_minus_ideal_dHue_deg": -1.528,
+            "de00_ideal_vs_sim_mean": 0.586,
+            "de00_ideal_vs_sim_p95": 1.061
+          },
+          "neutral_highlights_split_tone": {
+            "valid_scenes": 10,
+            "ideal_dL": 0.769,
+            "ideal_da": -0.465,
+            "ideal_db": 0.425,
+            "ideal_dC_pct": -7.984,
+            "ideal_dHue_deg": -0.696,
+            "sim_dL": 0.797,
+            "sim_da": -1.583,
+            "sim_db": 0.048,
+            "sim_dC_pct": -14.102,
+            "sim_dHue_deg": -10.941,
+            "sim_minus_ideal_dHue_deg": -10.018,
+            "de00_ideal_vs_sim_mean": 1.898,
+            "de00_ideal_vs_sim_p95": 3.196
+          }
+        }
+      }
+    }
+  },
+  "superseded_historical_archive": {
+    "HOANG_FL_inspired_v4_Balanced": {
+      "status": "SUPERSEDED (USER REJECTED — HISTORICAL PHASE 13 ARCHIVE)",
+      "bionz_x_a7c203_sim_tables": "frozen/bionz_x_a7c203_sim/FL_v4_Balanced_tables.json"
+    },
+    "HOANG_FL_inspired_v4_Signature": {
+      "status": "SUPERSEDED (USER REJECTED — HISTORICAL PHASE 13 ARCHIVE)",
+      "bionz_x_a7c203_sim_tables": "frozen/bionz_x_a7c203_sim/FL_v4_Signature_tables.json"
+    }
+  }
+}

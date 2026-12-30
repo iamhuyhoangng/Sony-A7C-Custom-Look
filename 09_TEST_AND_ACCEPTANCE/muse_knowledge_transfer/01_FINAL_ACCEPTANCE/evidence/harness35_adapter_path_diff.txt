@@ -1,0 +1,60 @@
+--- <home>/workspace/HOANG_A7C_RC21_QA_DEC29/partA/qa_harness/rc21_adapter.py	2026-12-29 10:54:41.785567912 +0000
++++ rc21_adapter.py	2026-12-29 11:41:05.229108498 +0000
+@@ -3,7 +3,7 @@
+ Candidate under test (never edited):
+   ~/workspace/HOANG_A7C_RC21_QA_DEC29/candidate/
+   (zip HOANG_A7C_DEC29_PRODUCT_RC2_AUDIT.zip
+-   sha256 432c5056ec294deb84d00f04f459e22c81c0ed4711b94824ce25339c1197a748)
++   sha256 e80ef33386600bc21aece8aed89639adbad40c2045098c0b58f70ca98600d4ee)
+ 
+ Product logic is the candidate's, called for real:
+   - .cube parse/validate/hash/grid : lut_importer.load_and_validate_custom_cube
+@@ -56,8 +56,8 @@
+ 
+ sys.dont_write_bytecode = True
+ 
+-RC2_ROOT = Path.home() / "workspace/HOANG_A7C_RC21_QA_DEC29/candidate"
+-ZIP_SHA256 = "432c5056ec294deb84d00f04f459e22c81c0ed4711b94824ce25339c1197a748"
++RC2_ROOT = Path("<extracted>")
++ZIP_SHA256 = "e80ef33386600bc21aece8aed89639adbad40c2045098c0b58f70ca98600d4ee"
+ # RC2 bundles app/ + tools/; frozen/ intentionally external (Option B).
+ # No mirror deps: candidate tree alone is repo_root.
+ DEP_REPO = RC2_ROOT
+@@ -265,7 +265,7 @@
+             "ok": True, "contract_version": "1.0.0",
+             "adapter_name": "rc21-candidate-adapter",
+             "adapter_version": "1.0.0",
+-            "candidate_id": f"HOANG_A7C_DEC29_PRODUCT_RC21 zip-sha256:{ZIP_SHA256}",
++            "candidate_id": f"HOANG_A7C_RC21_HOTFIX_FINAL zip-sha256:{ZIP_SHA256}",
+             "capabilities": caps,
+             "candidate_simulator_version": pkg.SIMULATOR_VERSION,
+             "candidate_modules_loaded": [
+--- <home>/workspace/HOANG_A7C_RC21_QA_DEC29/partA/qa_harness/run_candidate_qa.py	2026-12-29 10:54:41.795315066 +0000
++++ run_candidate_qa.py	2026-12-29 11:41:05.229301948 +0000
+@@ -13,7 +13,7 @@
+ 
+ HERE = Path(__file__).resolve().parent
+ QA_ROOT = HERE.parent.parent
+-ZIP_PATH = Path.home() / "uploads/1c887de7-9b3b-4eb1-888a-b2eba834e173/HOANG_A7C_DEC29_PRODUCT_RC21_AUDIT.zip"
++ZIP_PATH = Path.home() / "uploads/50d723fb-a5f1-420f-afa2-65e35508b07d/HOANG_A7C_RC21_HOTFIX_FINAL.zip"
+ HARNESS_PARENT = Path.home() / "workspace/HOANG_A7C_QA_FIX_DEC29"
+ for p in (str(HERE), str(HARNESS_PARENT)):
+     if p not in sys.path:
+@@ -32,7 +32,7 @@
+     summary = summarise(results)
+     payload = {
+         "label": "candidate",
+-        "candidate_id": f"HOANG_A7C_DEC29_PRODUCT_RC21 zip-sha256:{ZIP_SHA256}",
++        "candidate_id": f"HOANG_A7C_RC21_HOTFIX_FINAL zip-sha256:{ZIP_SHA256}",
+         "candidate_zip": str(ZIP_PATH),
+         "candidate_zip_sha256_recomputed": hashlib.sha256(
+             ZIP_PATH
+@@ -62,7 +62,7 @@
+                         + "\n", encoding="utf-8")
+ 
+     lines = [
+-        "# RC2.1 independent QA — harness_v2 35 cases on REAL candidate",
++        "# RC2.1 hotfix independent QA — harness_v2 35 cases on REAL candidate",
+         "",
+         f"- Candidate zip SHA-256: `{ZIP_SHA256}` (recomputed match: "
+         f"{payload['candidate_zip_sha256_recomputed'] == ZIP_SHA256})",

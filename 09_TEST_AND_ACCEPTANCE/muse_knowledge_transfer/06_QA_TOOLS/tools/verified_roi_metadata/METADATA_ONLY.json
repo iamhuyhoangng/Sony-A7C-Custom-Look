@@ -1,0 +1,21 @@
+{
+  "kind": "verified_roi_metadata_only",
+  "note": "Metadata tong hop; KHONG chua toa do ROI, crop, anh mat/nguoi, RAW hay GPS. Manifest goc giu tai VM, khong stage.",
+  "source_relative": "phase22e-acceptance/qa/verified_roi/verified_roi_manifest_LOCKED.json",
+  "source_sha256": "b4aafa8f3ed89fb22f8db3cb5742f3424791ec0033a29c44e8b8aaeb977c1cb7",
+  "source_bytes": 58003,
+  "schema": "phase22e-verified-roi-v1-locked",
+  "status": "LOCKED_BY_INDEPENDENT_REVIEWER",
+  "evidence_level": "B",
+  "created": "2026-12-23",
+  "locked": "2026-12-23",
+  "scene_count": 8,
+  "corrections_count": 11,
+  "harness_sharma34_max_abs_err": 4.9e-05,
+  "locks": {
+    "real_camera": "NO-GO",
+    "isp_sync_gate": 0,
+    "body_verified": "0/18",
+    "color_firmware": "FREEZE"
+  }
+}

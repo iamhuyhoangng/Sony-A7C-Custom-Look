@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "total": 35,
+    "executed": 35,
+    "PASS": 35,
+    "FAIL": 0,
+    "ERROR": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": 0
+  },
+  "gate": {
+    "label": "candidate",
+    "verdict": "PASS",
+    "counts": {
+      "total": 35,
+      "executed": 35,
+      "PASS": 35,
+      "FAIL": 0,
+      "ERROR": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0
+    },
+    "expected_count": 35,
+    "executed_count": 35,
+    "reasons": []
+  }
+}
+HELLO-01                     PASS  
+LUT-VALID-17                 PASS  
+LUT-VALID-32                 PASS  
+LUT-VALID-33                 PASS  
+LUT-VALID-65                 PASS  
+LUT-MALFORMED-TOKEN          PASS  
+LUT-MALFORMED-COLUMNS        PASS  
+LUT-MALFORMED-HEADER         PASS  
+LUT-MALFORMED-EXTRA          PASS  
+LUT-MALFORMED-SHORT          PASS  
+LUT-NAN                      PASS  
+LUT-INF                      PASS  
+LUT-NEG-INF                  PASS  
+LUT-OUT-OF-RANGE             PASS  
+LUT-GRID-UNSUPPORTED-66      PASS  
+LUT-GRID-UNSUPPORTED-1       PASS  
+LUT-HASH-MISMATCH            PASS  
+LUT-GRID-MISMATCH            PASS  
+LUT-PARTIAL-TRUNCATED        PASS  
+LUT-PARTIAL-EMPTY            PASS  
+LUT-PARTIAL-TWO-PHASE        PASS  
+LUT-MUTATE-DURING-READ       PASS  
+LUT-FAILED-PRESERVES         PASS  
+LUT-LOOK-ID-CONFLICT         PASS  
+LOOK-ROLLBACK                PASS  
+LOOK-SWITCH                  PASS  
+LOOK-SWITCH-DURING-PROCESSING PASS  
+SNAPSHOT-CONSISTENCY         PASS  
+CROSS-SESSION-WRONG-IMAGE    PASS  
+STATE-RECOVERY               PASS  
+STATE-RECOVERY-CORRUPT       PASS  
+METADATA-MISMATCH            PASS  
+LIVEVIEW-JPEG-SYNC           PASS  
+RAM-CYCLES                   PASS  
+SESSION-UNKNOWN              PASS  

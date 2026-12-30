@@ -1,0 +1,15 @@
+stage_num,stage,cold_warm,cold_ms,sample_count,median_ms,p95_ms,min_ms,max_ms,rss_mb_windows_only,peak_wset_mb_windows_only,pixel_mae,pixel_max_diff,notes
+1,input_read,warm (cold_ms recorded),3.541,5,4.065,4.871,3.797,5.048,45.11,54.11,,,Read 24MP OOC JPEG bytes from disk (P17B_S07_ooc.jpg)
+2,decode,warm,362.93,5,355.892,364.426,353.886,364.8,207.63,436.77,,,PIL decode + EXIF transpose + uint8 RGB (6000x4000)
+3,preview,warm,241.004,5,241.59,244.267,240.545,244.857,301.95,436.77,,,Resize 24MP -> 639x426 LANCZOS
+4,lut,cold+warm (N=3),4536.023,3,4282.96,4510.717,4276.375,4536.023,350.89,552.29,0.0,0,"24MP clear_v5 75% tone OFF (workers=4, rows=32)"
+5,tone,cold+warm (N=3),1734.18,3,1730.468,1733.809,1722.245,1734.18,435.52,552.29,0.0,0,24MP stock + EV/Contrast/Highlights/Shadows/Sat
+6,histogram,warm,10.465,10,9.01,9.981,8.53,10.465,284.13,552.29,,,96-bin RGB + BT.709 Luma histogram on live preview
+7,osd,warm,33.479,10,20.77,28.217,20.428,33.479,286.81,552.29,,,640x480 Screen 01b full HUD + histogram compositing
+8,jpeg_encode,warm,229.441,3,229.56,229.879,229.441,229.915,294.26,552.29,,,24MP JPEG Q95 4:4:4 + embedded sRGB ICC profile
+9,file_write,warm,5.25,5,5.652,5.919,5.25,5.957,225.61,552.29,,,Atomic temp write + fsync + os.replace (~18MB 24MP JPEG)
+10,ui_idle,warm,20.603,10,20.346,21.384,15.566,21.388,292.07,557.62,,,Key dispatch + render_frame while capture pool is idle
+11,ui_busy,warm (under 24MP capture load),21.079,10,25.93,45.304,21.079,50.255,425.16,557.62,,,UI dispatch + render_frame while 24MP capture worker runs (isolated from capture pool)
+12,playback_cold,cold (disk decode),496.435,5,496.435,519.486,492.342,520.028,291.87,566.55,,,True cold disk JPEG decode -> 639x426 preview (cache bypassed)
+13,playback_cache_hit,warm (LRU cache hit),1.155,5,0.808,1.096,0.799,1.155,291.87,566.55,,,Bounded 4-entry LRU preview cache hit (keyed by path/mtime/size/box)
+14,end_to_end_disk_to_jpeg,cold+warm (N=3),7269.085,3,7084.307,7250.607,7052.09,7269.085,361.16,743.14,0.0,0,TRUE full E2E: disk read -> decode -> CLEAR 75% + tone ON -> JPEG Q95+ICC -> atomic write + verify

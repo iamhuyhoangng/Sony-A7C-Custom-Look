@@ -1,0 +1,10 @@
+# Sony A7C Custom Look — Selective Git History (Sanitized, No .git Directory)
+# Official Checkpoint: HEAD = 9e04ba939d95e088ecb92b30b2c2e1f4f41affa8
+# Source Commit:       e6f68dce2fab56e1c2a97ead294fe8a4e5070f6e
+# Annotated Tag:       checkpoint-dec29-rc2.1-hotfix -> 9e04ba939d95e088ecb92b30b2c2e1f4f41affa8
+
+## Tags
+System.Object[]
+
+## Recent Commits (Last 60, Oneline, Sanitized)
+System.Object[]

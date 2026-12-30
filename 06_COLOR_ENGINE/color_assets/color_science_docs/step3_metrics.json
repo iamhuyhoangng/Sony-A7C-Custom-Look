@@ -1,0 +1,897 @@
+{
+  "acr_vs_lr": [
+    {
+      "label": "S03 v5.1 ACR vs LR",
+      "a": "acr_S03_clear_v51_100.jpg",
+      "b": "V5_RGBTbl075_S03_amt100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.69681,
+      "max_rgb_255": 8,
+      "pct_pixels_gt0": 64.6052,
+      "pct_pixels_gt2": 5.9484,
+      "de00_stride": 4,
+      "de00_mean": 0.4075,
+      "de00_median": 0.3164,
+      "de00_p95": 1.4017,
+      "de00_max": 6.8889,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11698028,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "S06 v5.1 ACR vs LR",
+      "a": "acr_S06_clear_v51_100.jpg",
+      "b": "V5_RGBTbl075_S06_amt100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.626102,
+      "max_rgb_255": 9,
+      "pct_pixels_gt0": 59.9213,
+      "pct_pixels_gt2": 5.5193,
+      "de00_stride": 4,
+      "de00_mean": 0.4143,
+      "de00_median": 0.2727,
+      "de00_p95": 1.5008,
+      "de00_max": 5.787,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11219332,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 10594862,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "S03 FL ACR vs LR",
+      "a": "acr_S03_fl_100.jpg",
+      "b": "FL_S03_amt100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.67788,
+      "max_rgb_255": 8,
+      "pct_pixels_gt0": 62.8688,
+      "pct_pixels_gt2": 5.1606,
+      "de00_stride": 4,
+      "de00_mean": 0.4142,
+      "de00_median": 0.3156,
+      "de00_p95": 1.4312,
+      "de00_max": 6.3765,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11619237,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11034399,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "S06 FL ACR vs LR",
+      "a": "acr_S06_fl_100.jpg",
+      "b": "FL_S06_amt100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.624503,
+      "max_rgb_255": 9,
+      "pct_pixels_gt0": 59.5225,
+      "pct_pixels_gt2": 5.3813,
+      "de00_stride": 4,
+      "de00_mean": 0.4177,
+      "de00_median": 0.2689,
+      "de00_p95": 1.5277,
+      "de00_max": 5.6405,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11056537,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 10430712,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "S03 v5 compat ACR vs LR",
+      "a": "acr_S03_clear_v5_compat_100.jpg",
+      "b": "P17B_S03_D_hoang_clear.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.702734,
+      "max_rgb_255": 9,
+      "pct_pixels_gt0": 65.0914,
+      "pct_pixels_gt2": 6.2493,
+      "de00_stride": 4,
+      "de00_mean": 0.4066,
+      "de00_median": 0.3156,
+      "de00_p95": 1.3982,
+      "de00_max": 5.6369,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12436510,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11902971,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "S03 Reset Adobe Color ACR vs LR",
+      "a": "acr_S03_reset_adobe_color.jpg",
+      "b": "P17B_S03_A_adobe_color.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.662431,
+      "max_rgb_255": 8,
+      "pct_pixels_gt0": 61.9999,
+      "pct_pixels_gt2": 4.6543,
+      "de00_stride": 4,
+      "de00_mean": 0.3911,
+      "de00_median": 0.293,
+      "de00_p95": 1.407,
+      "de00_max": 5.0691,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11468058,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 10889542,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "S03 Camera Portrait ACR vs LR",
+      "a": "acr_S03_camera_portrait_base.jpg",
+      "b": "P17B_S03_C_camera_portrait.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.683374,
+      "max_rgb_255": 8,
+      "pct_pixels_gt0": 63.5855,
+      "pct_pixels_gt2": 5.3831,
+      "de00_stride": 4,
+      "de00_mean": 0.4128,
+      "de00_median": 0.3185,
+      "de00_p95": 1.4177,
+      "de00_max": 6.4261,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11178542,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    }
+  ],
+  "acr_internal_distinctness": [
+    {
+      "label": "|v5.1 - Camera Portrait|",
+      "a": "acr_S03_clear_v51_100.jpg",
+      "b": "acr_S03_camera_portrait_base.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 6.720237,
+      "max_rgb_255": 45,
+      "pct_pixels_gt0": 96.075,
+      "pct_pixels_gt2": 72.1574,
+      "de00_stride": 4,
+      "de00_mean": 3.5792,
+      "de00_median": 3.0795,
+      "de00_p95": 9.599,
+      "de00_max": 12.2806,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "|FL - Camera Portrait|",
+      "a": "acr_S03_fl_100.jpg",
+      "b": "acr_S03_camera_portrait_base.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 5.946598,
+      "max_rgb_255": 54,
+      "pct_pixels_gt0": 96.7593,
+      "pct_pixels_gt2": 78.25,
+      "de00_stride": 4,
+      "de00_mean": 3.1202,
+      "de00_median": 2.7,
+      "de00_p95": 6.8706,
+      "de00_max": 13.8741,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11619237,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "|v5 - Camera Portrait|",
+      "a": "acr_S03_clear_v5_compat_100.jpg",
+      "b": "acr_S03_camera_portrait_base.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 8.915162,
+      "max_rgb_255": 57,
+      "pct_pixels_gt0": 97.606,
+      "pct_pixels_gt2": 76.5497,
+      "de00_stride": 4,
+      "de00_mean": 4.5426,
+      "de00_median": 3.9933,
+      "de00_p95": 12.1317,
+      "de00_max": 15.2316,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12436510,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "|v5 - v5.1|",
+      "a": "acr_S03_clear_v5_compat_100.jpg",
+      "b": "acr_S03_clear_v51_100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 2.366261,
+      "max_rgb_255": 20,
+      "pct_pixels_gt0": 85.974,
+      "pct_pixels_gt2": 55.9337,
+      "de00_stride": 4,
+      "de00_mean": 1.1697,
+      "de00_median": 1.1749,
+      "de00_p95": 2.6312,
+      "de00_max": 6.4896,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12436510,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "|Reset Adobe Color - v5.1|",
+      "a": "acr_S03_reset_adobe_color.jpg",
+      "b": "acr_S03_clear_v51_100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 7.811412,
+      "max_rgb_255": 63,
+      "pct_pixels_gt0": 99.965,
+      "pct_pixels_gt2": 98.5805,
+      "de00_stride": 4,
+      "de00_mean": 4.8155,
+      "de00_median": 4.21,
+      "de00_p95": 10.3075,
+      "de00_max": 13.6979,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11468058,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "|Reset Adobe Color - Portrait|",
+      "a": "acr_S03_reset_adobe_color.jpg",
+      "b": "acr_S03_camera_portrait_base.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 5.917407,
+      "max_rgb_255": 43,
+      "pct_pixels_gt0": 99.9588,
+      "pct_pixels_gt2": 98.0736,
+      "de00_stride": 4,
+      "de00_mean": 2.8348,
+      "de00_median": 2.599,
+      "de00_p95": 5.3292,
+      "de00_max": 11.1182,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11468058,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "|v5.1 - FL|",
+      "a": "acr_S03_clear_v51_100.jpg",
+      "b": "acr_S03_fl_100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 6.118896,
+      "max_rgb_255": 47,
+      "pct_pixels_gt0": 97.2693,
+      "pct_pixels_gt2": 76.799,
+      "de00_stride": 4,
+      "de00_mean": 3.3182,
+      "de00_median": 2.0216,
+      "de00_p95": 8.8108,
+      "de00_max": 11.8162,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11619237,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    }
+  ],
+  "params_no_blob_probes": [
+    {
+      "label": "probe v5.1 no-blob vs Portrait",
+      "a": "probe_S03_v51_params_no_blob.jpg",
+      "b": "acr_S03_camera_portrait_base.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.0,
+      "max_rgb_255": 0,
+      "pct_pixels_gt0": 0.0,
+      "pct_pixels_gt2": 0.0,
+      "de00_stride": 4,
+      "de00_mean": 0.0,
+      "de00_median": 0.0,
+      "de00_p95": 0.0,
+      "de00_max": 0.0,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762844,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "probe v5.1 no-blob vs full",
+      "a": "probe_S03_v51_params_no_blob.jpg",
+      "b": "acr_S03_clear_v51_100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 6.720237,
+      "max_rgb_255": 45,
+      "pct_pixels_gt0": 96.075,
+      "pct_pixels_gt2": 72.1574,
+      "de00_stride": 4,
+      "de00_mean": 3.5792,
+      "de00_median": 3.0795,
+      "de00_p95": 9.599,
+      "de00_max": 12.2806,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762844,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "probe FL no-blob vs Portrait",
+      "a": "probe_S03_fl_params_no_blob.jpg",
+      "b": "acr_S03_camera_portrait_base.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.0,
+      "max_rgb_255": 0,
+      "pct_pixels_gt0": 0.0,
+      "pct_pixels_gt2": 0.0,
+      "de00_stride": 4,
+      "de00_mean": 0.0,
+      "de00_median": 0.0,
+      "de00_p95": 0.0,
+      "de00_max": 0.0,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762882,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "probe FL no-blob vs full",
+      "a": "probe_S03_fl_params_no_blob.jpg",
+      "b": "acr_S03_fl_100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 5.946598,
+      "max_rgb_255": 54,
+      "pct_pixels_gt0": 96.7593,
+      "pct_pixels_gt2": 78.25,
+      "de00_stride": 4,
+      "de00_mean": 3.1202,
+      "de00_median": 2.7,
+      "de00_p95": 6.8706,
+      "de00_max": 13.8741,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762882,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11619237,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "probe v5 no-blob vs Portrait",
+      "a": "probe_S03_v5_params_no_blob.jpg",
+      "b": "acr_S03_camera_portrait_base.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.0,
+      "max_rgb_255": 0,
+      "pct_pixels_gt0": 0.0,
+      "pct_pixels_gt2": 0.0,
+      "de00_stride": 4,
+      "de00_mean": 0.0,
+      "de00_median": 0.0,
+      "de00_p95": 0.0,
+      "de00_max": 0.0,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762875,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762078,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "probe v5 no-blob vs full",
+      "a": "probe_S03_v5_params_no_blob.jpg",
+      "b": "acr_S03_clear_v5_compat_100.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 8.915162,
+      "max_rgb_255": 57,
+      "pct_pixels_gt0": 97.606,
+      "pct_pixels_gt2": 76.5497,
+      "de00_stride": 4,
+      "de00_mean": 4.5426,
+      "de00_median": 3.9933,
+      "de00_p95": 12.1317,
+      "de00_max": 15.2316,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 11762875,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12436510,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    }
+  ],
+  "save_reopen_parity": [
+    {
+      "label": "S03 v5.1 initial vs ARW reopen",
+      "a": "acr_S03_clear_v51_100.jpg",
+      "b": "acr_S03_v51_after_reopen.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.0,
+      "max_rgb_255": 0,
+      "pct_pixels_gt0": 0.0,
+      "pct_pixels_gt2": 0.0,
+      "de00_stride": 4,
+      "de00_mean": 0.0,
+      "de00_median": 0.0,
+      "de00_p95": 0.0,
+      "de00_max": 0.0,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    },
+    {
+      "label": "S03 v5.1 initial vs PSD reopen",
+      "a": "acr_S03_clear_v51_100.jpg",
+      "b": "acr_S03_v51_psd_after_reopen.jpg",
+      "shape": [
+        6000,
+        4000,
+        3
+      ],
+      "mae_rgb_255": 0.0,
+      "max_rgb_255": 0,
+      "pct_pixels_gt0": 0.0,
+      "pct_pixels_gt2": 0.0,
+      "de00_stride": 4,
+      "de00_mean": 0.0,
+      "de00_median": 0.0,
+      "de00_p95": 0.0,
+      "de00_max": 0.0,
+      "a_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12241912,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      },
+      "b_meta": {
+        "size": [
+          4000,
+          6000
+        ],
+        "mode": "RGB",
+        "bytes": 12242624,
+        "icc_len": 3144,
+        "has_srgb_icc": true
+      }
+    }
+  ],
+  "tiff_16bit": {
+    "file": "acr_S03_v51_16bit.tif",
+    "bytes": 144042092,
+    "width": 4000,
+    "height": 6000,
+    "bits_per_sample": [
+      16,
+      16,
+      16
+    ],
+    "compression": 1,
+    "samples_per_pixel": 3,
+    "icc_len": 3144,
+    "has_srgb_icc": true,
+    "unique_levels_r": 27132,
+    "unique_levels_g": 26731,
+    "unique_levels_b": 27501,
+    "genuine_16bit": true,
+    "min_rgb": [
+      0,
+      12,
+      0
+    ],
+    "max_rgb": [
+      65535,
+      65535,
+      65535
+    ]
+  }
+}

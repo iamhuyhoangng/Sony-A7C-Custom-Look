@@ -1,0 +1,56 @@
+{
+  "rotation_multiprocess": {
+    "p2_rc": 0,
+    "p2": {
+      "protect": false,
+      "epoch": 1
+    },
+    "p1": {
+      "outcome": "ABORTED",
+      "exc": "LockLostError"
+    },
+    "p1_rc": 0,
+    "final": {
+      "protect": false,
+      "epoch": 1
+    },
+    "leftover_tmp": [],
+    "quarantine": [
+      "manifest.json__tmpfailed-20f7b5a407c8"
+    ]
+  },
+  "cas_no_rotation": {
+    "outcome": "ConcurrentWriteError",
+    "final": {
+      "protect": true,
+      "epoch": 7
+    }
+  },
+  "normal_concurrent": {
+    "p2_blocked_while_p1_held": true,
+    "p1_out": "True 1",
+    "p2_out": "{\"protect\": false, \"epoch\": 2, \"waited_s\": 0.93}",
+    "final": {
+      "protect": false,
+      "epoch": 2
+    }
+  },
+  "sequential": {
+    "epochs": [
+      0,
+      1,
+      2
+    ],
+    "delete_while_protected": false,
+    "delete_after_unprotect": true
+  },
+  "toctou_window_simulated": {
+    "outcome": "COMMITTED epoch=1",
+    "final": {
+      "protect": true,
+      "epoch": 1
+    },
+    "p2_epoch99_preserved": false,
+    "note": "writer must land between CAS digest check and os.replace (no hook there in product); window is the check->replace gap only"
+  }
+}

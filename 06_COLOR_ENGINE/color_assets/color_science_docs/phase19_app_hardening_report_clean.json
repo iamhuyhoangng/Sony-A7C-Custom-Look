@@ -1,0 +1,167 @@
+{
+  "phase": "Phase 19 — PC Application Hardening & Real-World Usability Audit",
+  "app_name": "HOANG CREATIVE LOOK",
+  "branch": "feat/phase17d-18-product-readiness",
+  "base_commit": "8b1bf0b",
+  "commit": "af1e98d8a79d1b43fa68fa10184432f5538d7c77",
+  "commit_short": "af1e98d",
+  "changed_files": [
+    "app/core.py",
+    "app/canvas_view.py",
+    "app/gui.py",
+    "tests/test_phase19_app_hardening.py"
+  ],
+  "integrity_guards": {
+    "frozen_FREEZE_SHA256SUMS": {
+      "verified": 13,
+      "expected": 13,
+      "ok": true,
+      "bad": []
+    },
+    "PHASE16_SHA256SUMS": {
+      "verified": 23,
+      "expected": 23,
+      "ok": true,
+      "bad": []
+    },
+    "sealed_engine_untouched": true,
+    "look_scope_strict_3": [
+      "STOCK",
+      "HOANG CLEAR (default 75%)",
+      "HOANG FL Soft Film (default 100%)"
+    ]
+  },
+  "bugs_found_and_fixed": [
+    {
+      "id": "BUG-P19-01",
+      "file": "app/core.py",
+      "symbol": "validate_custom_cube / _raise_vietnamese_cube_error",
+      "severity": "medium",
+      "before": "Corrupt .cube inputs raised raw English UnicodeDecodeError (binary), IndexError (bare <CUBE_SIZE_HEADER> or short DOMAIN_MIN), or raw English ValueError (truncated, NaN/Inf, DOMAIN_MIN>=DOMAIN_MAX, missing size, non-numeric/garbage).",
+      "after": "Rejects 0-byte, >64 MB, NUL-byte/binary, and all malformed .cube cases cleanly with explicit Vietnamese ValueError; never crashes with IndexError/UnicodeDecodeError."
+    },
+    {
+      "id": "BUG-P19-02",
+      "file": "app/core.py",
+      "symbol": "export_single_image / export_batch_images",
+      "severity": "medium",
+      "before": "cancel_event was only checked before progress_cb on each item, so cancelling mid-item still rendered and wrote that extra file.",
+      "after": "Added optional cancel_event checks before load/render/atomic write and caught RenderCancelledError in batch loop without counting as error; 0 partial/temp files left."
+    },
+    {
+      "id": "BUG-P19-03",
+      "file": "app/canvas_view.py",
+      "symbol": "ComparisonCanvas._sample_pane_pair",
+      "severity": "low",
+      "before": "zoom >= (prev_w / nw) * 1.15 skipped 1:1 native crop at exact zoom=1.0 for images with 1400 < width <= 1610 (e.g., 1600x1200 or ARW 1616x1080 preview).",
+      "after": "Uses 1:1 native crop whenever zoom >= 0.999 or zoom >= (prev_w / nw) * 1.15."
+    },
+    {
+      "id": "BUG-P19-04",
+      "file": "app/gui.py",
+      "symbol": "_bind_shortcuts / _if_not_text_input",
+      "severity": "medium",
+      "before": "Keys 0/1/2/3/Left/Right/+/-/= fired main-window view switches/navigation even while typing inside Entry/Combobox/Text widgets (e.g., batch export directory path).",
+      "after": "Guarded shortcuts with _if_not_text_input (skipping tk.Entry, ttk.Combobox, tk.Text)."
+    },
+    {
+      "id": "BUG-P19-05",
+      "file": "app/gui.py",
+      "symbol": "action_open_batch_dialog / _trigger_render / _apply_render_result / on_close",
+      "severity": "low-medium",
+      "before": "Closing batch dialog via [X] left worker running; switching look before initial image render completed dropped reset_view=True; _apply_render_result did not guard stale seq; on_close did not cancel pending _slider_persist_after_id.",
+      "after": "Bound WM_DELETE_WINDOW/Close to cancel_ev.set(), preserved _pending_reset_view until applied, checked result.seq >= _latest_applied_seq, and cancelled _slider_persist_after_id on close."
+    }
+  ],
+  "pytest_verification": {
+    "command": "pytest -q tests/test_phase19_app_hardening.py tests/test_hoang_creative_look_app.py tests/test_phase16_dual_look_pc.py tests/test_phase16_codex_hardening.py tests/test_phase16_codex_fix2.py tests/test_phase16_codex_fix3.py tests/test_color_design_freeze.py",
+    "passed": 52,
+    "failed": 0,
+    "exit_code": 0,
+    "duration_sec": 74.51
+  },
+  "checks": {
+    "01_zero_double_attenuation": {
+      "status": "PASS",
+      "clear_75_mae_vs_blend": 0.0,
+      "fl_100_mae_vs_engine": 0.0
+    },
+    "02_rapid_concurrent_switching": {
+      "status": "PASS",
+      "concurrent_threads": 3,
+      "wrong_image_returns": 0,
+      "render_cancelled_handled": true
+    },
+    "03_intensity_and_reset": {
+      "status": "PASS",
+      "accumulation_diff": 0,
+      "reset_defaults": {
+        "clear_v5": 75,
+        "fl_v5": 100,
+        "custom_cube": 100
+      },
+      "settings_persisted_and_corrupt_recovered": true
+    },
+    "04_comparison_modes_and_zoom": {
+      "status": "PASS",
+      "modes": [
+        "single",
+        "before_space_hold",
+        "split_draggable",
+        "side_by_side"
+      ],
+      "zoom_100_native_crop_hit_1600x1200": true,
+      "pan_and_fit": true,
+      "shortcut_entry_guard": true
+    },
+    "05_custom_cube_validation": {
+      "status": "PASS",
+      "valid_unicode_17_and_33_imported": true,
+      "source_files_unchanged": true,
+      "corrupt_cases_rejected_in_vietnamese": 17
+    },
+    "06_batch_export_and_cancel": {
+      "status": "PASS",
+      "full_batch": "6/6 succeeded, 0 failed, 0 temp files",
+      "mid_batch_cancel_at_item_3": "2/6 succeeded, cancelled=True, failed=0, 0 temp files"
+    },
+    "07_export_jpeg_q95_and_png16": {
+      "status": "PASS",
+      "jpeg_orientations_tested": [6, 8],
+      "exif_orientation_reset_to_1": true,
+      "exif_ifd_preserved": true,
+      "srgb_icc_embedded": true,
+      "png16_bit_depth": 16,
+      "png16_crc_valid": true,
+      "png16_unique_levels_rgb": [56499, 58614, 44194]
+    },
+    "08_vietnamese_unicode_anti_overwrite": {
+      "status": "PASS",
+      "anti_overwrite_refused_source": true,
+      "collision_names": [
+        "ảnh mẫu số 1_CLEAR_75.jpg",
+        "ảnh mẫu số 1_CLEAR_75_1.jpg"
+      ],
+      "source_sha256_unchanged": true
+    },
+    "09_memory_stability_32_switches_1600x1200": {
+      "status": "PASS",
+      "single_image_mb": 5.49,
+      "base_mb": 0.0,
+      "current_mb": 5.55,
+      "retained_mb": 5.55,
+      "peak_mb": 474.32
+    },
+    "10_arw_embedded_preview": {
+      "status": "PASS",
+      "sample": "P17B_S01_DSC09705.ARW",
+      "sha256_before": "4d05799ecaaa26f44c83d64b32b39a5bd2cf521ea625043e409b0ca6b4df3527",
+      "sha256_after": "4d05799ecaaa26f44c83d64b32b39a5bd2cf521ea625043e409b0ca6b4df3527",
+      "unchanged": true,
+      "is_arw_embedded_preview": true,
+      "dimensions": "1080x1616",
+      "gui_banner_visible_for_arw_and_hidden_for_jpeg": true,
+      "banner": "[ARW — Xem trước JPEG nhúng từ máy ảnh, KHÔNG phải giải mã RAW Lightroom]"
+    }
+  }
+}

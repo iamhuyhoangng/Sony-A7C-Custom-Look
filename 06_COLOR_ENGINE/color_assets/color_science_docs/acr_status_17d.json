@@ -1,0 +1,31 @@
+{
+  "schema_version": "phase17d-acr-status/1.0",
+  "checked_at_utc": "2026-12-21T15:15:58.446533+00:00",
+  "section": "Section IX — Adobe Camera Raw (ACR)",
+  "status": "DEFERRED",
+  "reason": "Photoshop & Muse actively busy on <UNRELATED_SESSION> (unsaved PSD). Zero interaction performed with Photoshop or Muse per fixed safety invariant.",
+  "photoshop_processes": [
+    {
+      "Id": 28560,
+      "ProcessName": "Photoshop",
+      "MainWindowTitle": "",
+      "Path": "C:\\Program Files\\Adobe\\Adobe Photoshop 2025\\Photoshop.exe"
+    }
+  ],
+  "muse_processes": [
+    {
+      "Id": 400,
+      "ProcessName": "Muse.ChromeHost",
+      "MainWindowTitle": "",
+      "Path": "C:\\Program Files\\WindowsApps\\Facebook.Muse_6.36.100.0_x64__8xx8rvfyw5nnt\\Muse.ChromeHost.exe"
+    },
+    {
+      "Id": 13488,
+      "ProcessName": "Muse.Root",
+      "MainWindowTitle": "Muse",
+      "Path": "C:\\Program Files\\WindowsApps\\Facebook.Muse_6.36.100.0_x64__8xx8rvfyw5nnt\\Muse.Root.exe"
+    }
+  ],
+  "photoshop_interacted": false,
+  "muse_interacted": false
+}

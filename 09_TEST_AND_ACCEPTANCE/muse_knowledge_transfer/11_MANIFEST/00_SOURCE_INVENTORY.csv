@@ -1,0 +1,38 @@
+relative_path,classification,reason,used_for
+memory/topics/sony-a7c-hoang-creative-look.md,OWNER_ONLY,"Bộ nhớ dự án chứa khóa/quyết định/hash nội bộ; chỉ trích kết luận vận hành, không sao chép nguyên văn",02;03;09;10
+memory/topics/sony-a7c-phase20.md,OWNER_ONLY,"Bộ nhớ nội bộ Phase 20; chỉ trích trạng thái đóng",02
+HOANG_A7C_DEC29_READINESS/01_EXECUTIVE_REPORT_VI.md,SHAREABLE,"Báo cáo readiness tổng hợp, không chứa công thức/ảnh riêng",02;04
+HOANG_A7C_DEC29_READINESS/02_CLEAR_COLOR_SCIENCE.md,SHAREABLE,"Tri thức chẩn đoán màu + synthetic tổng hợp; không trích dữ liệu chế tạo LUT/XMP",02;04
+HOANG_A7C_DEC29_READINESS/03_MAKEUP_PRESERVATION.md,SHAREABLE,"Tiêu chí quan hệ makeup, không dữ liệu cá nhân",04
+HOANG_A7C_DEC29_READINESS/06_SONY_18_FEATURES_READINESS.csv,SHAREABLE,"Ma trận 18 chức năng và giới hạn bằng chứng",02;03;09;10
+HOANG_A7C_DEC29_READINESS/07_GAPS_AND_BLOCKERS.md,SHAREABLE,"Khoảng trống/blocker và đính chính reviewer",05;09;11
+HOANG_A7C_DEC29_READINESS/08_RECOVERY_FEASIBILITY_REVIEW.md,SHAREABLE,"Recovery/ROI canonical; không hướng dẫn can thiệp",04;09;11
+HOANG_A7C_DEC29_READINESS/10_SOURCE_AND_LICENSE.md,SHAREABLE,"URL nguồn chính hãng/cộng đồng và ghi chú giấy phép; không sao chép bảng độc quyền",03;08
+HOANG_A7C_MUSE_INDEPENDENT_QA_DEC29/oss/OSS_MATRIX.md,SHAREABLE,"Ma trận OSS/FW/giấy phép, không code cộng đồng",02;03;08;11
+HOANG_A7C_MUSE_INDEPENDENT_QA_DEC29/oss/oss_matrix.csv,SHAREABLE,"Chi tiết commit/claim/giấy phép đã ghi; ô thiếu ghi UNVERIFIED",03;08;09;11
+HOANG_A7C_MUSE_INDEPENDENT_QA_DEC29/features/FEATURES_16_STILLS_MATRIX.md,SHAREABLE,"Ma trận stills và giới hạn sim",03;05;09
+HOANG_A7C_MUSE_INDEPENDENT_QA_DEC29/features/features_16_stills_matrix.csv,SHAREABLE,"Chi tiết bằng chứng/giới hạn từng ID",03;05;09;11
+HOANG_A7C_MUSE_INDEPENDENT_QA_DEC29/color/COLOR_AUDIT_VI.md,OWNER_ONLY,"Chứa định danh/hash cube nội bộ; chỉ trích kết luận synthetic và ROI rút lại, không trích hash/công thức",04
+HOANG_A7C_MUSE_INDEPENDENT_QA_DEC29/awb/AWB_DECISION_MATRIX_ILCE7C.md,OWNER_ONLY,"Cấu hình giả thuyết gắn gu/chủ dự án; trích trục/quy tắc, không tuyên recipe",04;11
+HOANG_A7C_DEC29_ADOBE_ACCEPTANCE/01_EXECUTIVE_REPORT_VI.md,SHAREABLE,"Gate Adobe trên bản sao được phép; không ảnh khách",03;04;11
+HOANG_A7C_DEC29_ADOBE_ACCEPTANCE/09_REMAINING_BLOCKERS.md,SHAREABLE,"Blocker tại mốc đầu ngày; đối chiếu bản tiếp nối mới hơn",11
+HOANG_A7C_ADOBE_CONTINUE_DEC29/01_BAO_CAO_TONG_HOP_ASTRA_DEC29_VI.md,OWNER_ONLY,"Chứa định danh file/hash nội bộ; chỉ trích kết luận Amount/Light/blind/khóa",02;04;09;10;11
+HOANG_A7C_LR_PARITY_FINAL_DEC29/01_BAO_CAO_LR_PARITY_FINAL_VI.md,OWNER_ONLY,"Chứa UUID/hash/đường dẫn máy nội bộ; chỉ trích kết luận kế thừa XMP/workflow, không trích định danh",02;04;10;11
+HOANG_A7C_QA_CONTINUE_DEC29/harness_v2/HARNESS_AUDIT_VI.md,SHAREABLE,"Nguyên tắc fail-closed/QA",02;10
+HOANG_A7C_QA_CONTINUE_DEC29/icc/ICC_INVESTIGATION_VI.md,SHAREABLE,"Kết luận ICC ở mức hiện tượng; không công thức màu riêng",04
+HOANG_A7C_QA_CONTINUE_DEC29/rc1_color/COLOR_ROOT_CAUSE_SPEC_VI.md,OWNER_ONLY,"Đặc tả cải thiện màu nội bộ; chỉ trích hướng triệu chứng, không thông số chế tạo",04
+PHASE22E_MUSE_RESEARCH/00_SYNTHESIS.md,SHAREABLE,"Tổng hợp nghiên cứu Phase 22E",02
+PHASE22E_MUSE_RESEARCH/01_SONY_COLOR_SCIENCE.md,SHAREABLE,"Nghiên cứu màu Sony/FL/CLEAR ở mức khái niệm",02;03;11
+PHASE22E_MUSE_RESEARCH/02_ADAPTIVE_AWB_PORTRAIT.md,SHAREABLE,"Nghiên cứu AWB/chân dung ở mức khái niệm",02;03
+PHASE22E_MUSE_RESEARCH/03_OPEN_SOURCE_INTELLIGENCE.md,SHAREABLE,"Tình báo OSS, không code",02;03
+PHASE22E_MUSE_RESEARCH/04_INDEPENDENT_QA_ENGINEERING.md,SHAREABLE,"Kỹ thuật QA/ROI/false-PASS",02
+PHASE22E_MUSE_RESEARCH/05_PHOTOGRAPHY_PRODUCT_RESEARCH.md,SHAREABLE,"Nghiên cứu sản phẩm look/pipeline",02
+a7c-master/lcd_touch/sim_repo/04_LCD_SIMULATOR/18_FEATURES_STATUS_POST_BUILD.md,SHAREABLE,"Trạng thái simulator DISP/histogram/level/playback; ghi rõ sim-vs-real",05
+a7c-master/lcd_touch/sim_repo/04_LCD_SIMULATOR/18_FEATURES_AUDIT.md,SHAREABLE,"Kiểm toán LCD + clean-room OSS; không sao chép code",05;08
+a7c-master/lcd_touch/sim_repo/04_LCD_SIMULATOR/__init__.py,OWNER_ONLY,"Mã simulator nội bộ; chỉ trích hình học/màn hình, không sao chép mã",05
+a7c-master/lcd_touch/sim_repo/04_LCD_SIMULATOR/a7c_lcd_simulator.py,OWNER_ONLY,"Mã simulator nội bộ; chỉ trích ánh xạ phím/màn hình, không sao chép mã",05
+your_files/phase22e-18-chuc-nang-roadmap-lcd.md,SHAREABLE,"Roadmap ưu tiên G1/G2/G4",02;05;09;10
+your_files/a7c-18-chuc-nang-kien-truc-milestone.md,OWNER_ONLY,"Kiến trúc/đặc tả nội bộ chi tiết; chỉ trích tiêu chí nghiệm thu và câu hỏi quyết định",05;09
+sandbox_clear_v6_lab/ (LUT/XMP/công thức),OWNER_ONLY,"Dữ liệu màu riêng mặc định không chia sẻ; không mở/trích trong bộ này",04
+sandbox_clear_v6_acr/ (XMP),OWNER_ONLY,"XMP riêng mặc định không chia sẻ; không trích nội dung",04
+HOANG_A7C_DEC29_BLIND_DECODE_PRIVATE.json,OWNER_ONLY,"Decode chấm mù riêng; không mở, không trích",04;11

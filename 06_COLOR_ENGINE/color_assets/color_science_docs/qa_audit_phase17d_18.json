@@ -1,0 +1,235 @@
+{
+  "schema_version": "qa-audit-phase17d-18/1.0",
+  "auditor": "Agent E - Independent QA Auditor",
+  "verdict": "PASS",
+  "read_only_compliance": {
+    "repo_modified": false,
+    "frozen_modified": false,
+    "cameraraw_modified": false,
+    "lightroom_modified": false,
+    "photoshop_interacted": false,
+    "muse_interacted": false,
+    "zip_modified": false,
+    "only_written_file": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\qa_audit_phase17d_18.json"
+  },
+  "checks": {
+    "1_pytest_regression": {
+      "status": "PASS",
+      "cwd": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\outputs\\Sony-A7C-Custom-Look",
+      "command": "pytest -q tests/test_hoang_creative_look_app.py tests/test_phase16_dual_look_pc.py tests/test_phase16_codex_hardening.py tests/test_phase16_codex_fix2.py tests/test_phase16_codex_fix3.py",
+      "exit_code": 0,
+      "passed_count": 39,
+      "summary": "39 passed in 22.54s"
+    },
+    "2_git_and_checkpoints": {
+      "status": "PASS",
+      "branch": "feat/phase17d-18-product-readiness",
+      "head": "00d0bca988560db9eb87ec5f0796407f85229eaa",
+      "status_porcelain": "",
+      "clean_working_tree": true,
+      "ancestors": {
+        "18797d05a809f0f6f34d6eca06127dda22591235": {
+          "is_ancestor": true,
+          "exit_code": 0
+        },
+        "8c48f4fce8e63e769a3797b3686a270318133aba": {
+          "is_ancestor": true,
+          "exit_code": 0
+        }
+      }
+    },
+    "3_unified_delivery_bundle": {
+      "status": "PASS",
+      "bundle_root": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT",
+      "subfolders": {
+        "01_APPLICATION": {
+          "exists": true,
+          "file_count_before_audit_json": 6,
+          "files": [
+            "app_config.json",
+            "Create_Desktop_Shortcut.ps1",
+            "HOANG_CREATIVE_LOOK.vbs",
+            "HUONG_DAN_SU_DUNG.md",
+            "Run_HOANG_CREATIVE_LOOK.bat",
+            "Uninstall_Clean.ps1"
+          ]
+        },
+        "02_LIGHTROOM_PROFILES": {
+          "exists": true,
+          "file_count_before_audit_json": 7,
+          "files": [
+            "HOANG_CLEAR_v5_1_Commercial_RAWMatch.xmp",
+            "HOANG_FL_v5_SoftFilm_RAW.xmp",
+            "INSTALL_GUIDE.md",
+            "INSTALL_PROFILES.ps1",
+            "PHASE17D_COLOR_PIPELINE_REPORT.md",
+            "PROFILES_SHA256SUMS.txt",
+            "ROLLBACK_PROFILES.ps1"
+          ]
+        },
+        "03_TEST_EVIDENCE": {
+          "exists": true,
+          "file_count_before_audit_json": 8,
+          "files": [
+            "acr_status_17d.json",
+            "app_gui_screenshot_fl.png",
+            "app_gui_screenshot_split.png",
+            "app_test_evidence.json",
+            "fl_asset_inventory_clean.json",
+            "jpeg_sync_recommendation.json",
+            "phase17d_profiles_visual_proof.jpg",
+            "phase17d_summary_clean.json"
+          ]
+        },
+        "04_FEATURE_MATRIX": {
+          "exists": true,
+          "file_count_before_audit_json": 3,
+          "files": [
+            "feature_matrix.csv",
+            "FEATURE_MATRIX.md",
+            "PHASE17D_18_DELTA.md"
+          ]
+        },
+        "05_CAMERA_READINESS": {
+          "exists": true,
+          "file_count_before_audit_json": 2,
+          "files": [
+            "camera_readiness_decision_table.csv",
+            "SONY_A7C_FW203_FUNCTIONAL_READINESS.md"
+          ]
+        },
+        "06_BACKUP_ROLLBACK": {
+          "exists": true,
+          "file_count_before_audit_json": 5,
+          "files": [
+            "BACKUP_RESTORE_MANIFEST.json",
+            "HOANG_CLEAR_v5_Commercial_RAWMatch.xmp",
+            "INSTALL_PROFILES.ps1",
+            "RESTORE_NOTES.md",
+            "ROLLBACK_PROFILES.ps1"
+          ]
+        },
+        "07_CODEX_AUDIT": {
+          "exists": true,
+          "file_count_before_audit_json": 2,
+          "files": [
+            "CODEX_AUDIT_CLEAN_PACK_PHASE17D_18.zip",
+            "MASTER_DELIVERY_REPORT_PHASE17D_18.md"
+          ]
+        }
+      },
+      "powershell_parser_syntax": {
+        "01_APPLICATION\\Create_Desktop_Shortcut.ps1": {
+          "exists": true,
+          "errors": 0
+        },
+        "01_APPLICATION\\Uninstall_Clean.ps1": {
+          "exists": true,
+          "errors": 0
+        },
+        "02_LIGHTROOM_PROFILES\\INSTALL_PROFILES.ps1": {
+          "exists": true,
+          "errors": 0
+        },
+        "02_LIGHTROOM_PROFILES\\ROLLBACK_PROFILES.ps1": {
+          "exists": true,
+          "errors": 0
+        }
+      },
+      "profiles_sha256sums_verified": {
+        "matched": 5,
+        "total": 5,
+        "HOANG_CLEAR_v5_1_Commercial_RAWMatch.xmp": {
+          "sha256": "0eff7efe8ed26a4b41254df726831083b6a1649a40e781bc9184f070d8696a65",
+          "crs_uuid": "7D7FBAEAD7F1581D845F05A5F0E9BEA2",
+          "rgb_table_amount": "0.75"
+        },
+        "HOANG_FL_v5_SoftFilm_RAW.xmp": {
+          "sha256": "c92c60780536fadc034c44485dacd429fcf80f323225396a64d96d16b750f4b3",
+          "crs_uuid": "B953DDD699CD50D48BCDA28A39D45B1B"
+        }
+      },
+      "test_evidence_images_pil": {
+        "app_gui_screenshot_split.png": {
+          "decoded": true,
+          "format": "PNG",
+          "size": [1440, 860],
+          "mode": "RGB",
+          "icc_profile_bytes": 0
+        },
+        "app_gui_screenshot_fl.png": {
+          "decoded": true,
+          "format": "PNG",
+          "size": [1440, 860],
+          "mode": "RGB",
+          "icc_profile_bytes": 0
+        },
+        "phase17d_profiles_visual_proof.jpg": {
+          "decoded": true,
+          "format": "JPEG",
+          "size": [2320, 2850],
+          "mode": "RGB",
+          "icc_profile_bytes": 3144
+        }
+      }
+    },
+    "4_clean_codex_audit_pack": {
+      "status": "PASS",
+      "zip_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\07_CODEX_AUDIT\\CODEX_AUDIT_CLEAN_PACK_PHASE17D_18.zip",
+      "size_bytes": 107835,
+      "sha256": "bc246fccd6d08609d6dc21b579714dc2628dcf19ae76e550c13b362d64dd94a2",
+      "testzip_result": null,
+      "entry_count": 15,
+      "forbidden_extensions_found": [],
+      "forbidden_tokens_found": [],
+      "manifest_location": "audit_manifest_17d_18.json (inside zip)",
+      "manifest_entries_matched": 14,
+      "manifest_entries_total": 14
+    },
+    "5_freeze_and_environment_preservation": {
+      "status": "PASS",
+      "freeze_sha256sums": {
+        "matched": 13,
+        "total": 13,
+        "mismatches": []
+      },
+      "cameraraw_settings": {
+        "total_xmp": 16,
+        "hoang_v5_count": 1,
+        "hoang_v5_file": "HOANG_CLEAR_v5_Commercial_RAWMatch.xmp",
+        "hoang_v5_sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15",
+        "khach_capital_count": 11,
+        "khach_lowercase_count": 4
+      },
+      "cameraraw_imported_settings": {
+        "total_xmp": 217
+      },
+      "lightroom_develop_presets_file_count": 0,
+      "phase17d_lrplugin_exists": false,
+      "photoshop_and_muse_undisturbed": {
+        "photoshop": {
+          "pid": 28560,
+          "process_name": "Photoshop",
+          "responding": true,
+          "path": "C:\\Program Files\\Adobe\\Adobe Photoshop 2025\\Photoshop.exe",
+          "interacted": false
+        },
+        "muse_root": {
+          "pid": 13488,
+          "process_name": "Muse.Root",
+          "responding": true,
+          "main_window_title": "Muse",
+          "path": "C:\\Program Files\\WindowsApps\\Facebook.Muse_6.36.100.0_x64__8xx8rvfyw5nnt\\Muse.Root.exe",
+          "interacted": false
+        },
+        "muse_chromehost": {
+          "pid": 400,
+          "process_name": "Muse.ChromeHost",
+          "responding": true,
+          "path": "C:\\Program Files\\WindowsApps\\Facebook.Muse_6.36.100.0_x64__8xx8rvfyw5nnt\\Muse.ChromeHost.exe",
+          "interacted": false
+        }
+      }
+    }
+  }
+}

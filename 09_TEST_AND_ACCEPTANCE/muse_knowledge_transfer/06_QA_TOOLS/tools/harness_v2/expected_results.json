@@ -1,0 +1,288 @@
+{
+  "contract_version": "1.0.0",
+  "candidate_status": "BLOCKED",
+  "candidate_result": "NOT_RUN",
+  "note": "Expected results are the contract oracle for a future candidate adapter. They are not candidate results; no RC1 candidate adapter was supplied to the harness_v2 task, so candidate acceptance is BLOCKED/NOT_RUN.",
+  "cases": [
+    {
+      "case_id": "HELLO-01",
+      "category": "contract",
+      "description": "hello reports contract version/capabilities",
+      "expected": "ok with contract_version and non-empty capabilities",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "LUT-VALID-17",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 17 imports",
+      "expected": "ok, grid_size=17, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "LUT-VALID-32",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 32 imports",
+      "expected": "ok, grid_size=32, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "LUT-VALID-33",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 33 imports",
+      "expected": "ok, grid_size=33, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "LUT-VALID-65",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 65 imports",
+      "expected": "ok, grid_size=65, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "LUT-MALFORMED-TOKEN",
+      "category": "lut_import",
+      "description": "non-numeric token in LUT row",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-MALFORMED-COLUMNS",
+      "category": "lut_import",
+      "description": "row with 2 columns",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-MALFORMED-HEADER",
+      "category": "lut_import",
+      "description": "missing LUT_3D_SIZE header",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-MALFORMED-EXTRA",
+      "category": "lut_import",
+      "description": "extra row beyond grid^3",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-MALFORMED-SHORT",
+      "category": "lut_import",
+      "description": "far fewer rows than grid^3",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-NAN",
+      "category": "lut_import",
+      "description": "NaN value in LUT",
+      "expected": "NON_FINITE_VALUE, state preserved",
+      "expected_error_code": "NON_FINITE_VALUE",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-INF",
+      "category": "lut_import",
+      "description": "+Inf value in LUT",
+      "expected": "NON_FINITE_VALUE, state preserved",
+      "expected_error_code": "NON_FINITE_VALUE",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-NEG-INF",
+      "category": "lut_import",
+      "description": "-Inf value in LUT",
+      "expected": "NON_FINITE_VALUE, state preserved",
+      "expected_error_code": "NON_FINITE_VALUE",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-OUT-OF-RANGE",
+      "category": "lut_import",
+      "description": "value 1.5 outside [0,1]",
+      "expected": "VALUE_OUT_OF_RANGE, state preserved",
+      "expected_error_code": "VALUE_OUT_OF_RANGE",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-GRID-UNSUPPORTED-66",
+      "category": "lut_import",
+      "description": "grid 66 above maximum",
+      "expected": "GRID_SIZE_UNSUPPORTED, state preserved",
+      "expected_error_code": "GRID_SIZE_UNSUPPORTED",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-GRID-UNSUPPORTED-1",
+      "category": "lut_import",
+      "description": "grid 1 below minimum",
+      "expected": "GRID_SIZE_UNSUPPORTED, state preserved",
+      "expected_error_code": "GRID_SIZE_UNSUPPORTED",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-HASH-MISMATCH",
+      "category": "lut_import",
+      "description": "declared sha256 does not match LUT bytes",
+      "expected": "HASH_MISMATCH, state preserved",
+      "expected_error_code": "HASH_MISMATCH",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-GRID-MISMATCH",
+      "category": "lut_import",
+      "description": "declared grid 33 vs header grid 17 (hash correct)",
+      "expected": "GRID_MISMATCH, state preserved",
+      "expected_error_code": "GRID_MISMATCH",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-PARTIAL-TRUNCATED",
+      "category": "lut_import",
+      "description": "single-shot LUT truncated mid-row (hash of truncated bytes)",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-PARTIAL-EMPTY",
+      "category": "lut_import",
+      "description": "empty LUT file",
+      "expected": "PARTIAL_FILE, state preserved",
+      "expected_error_code": "PARTIAL_FILE",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-PARTIAL-TWO-PHASE",
+      "category": "lut_import",
+      "description": "two-phase commit with 2/3 of bytes missing",
+      "expected": "PARTIAL_FILE, state preserved",
+      "expected_error_code": "PARTIAL_FILE",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-MUTATE-DURING-READ",
+      "category": "lut_import",
+      "description": "staged bytes rewritten with different content before commit",
+      "expected": "SOURCE_MUTATED_DURING_READ, state preserved; identical rewrite ok",
+      "expected_error_code": "SOURCE_MUTATED_DURING_READ",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-FAILED-PRESERVES",
+      "category": "state",
+      "description": "repeated failed imports preserve old Look; session not poisoned",
+      "expected": "each failure preserves digest; later good import succeeds",
+      "expected_error_code": null,
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LUT-LOOK-ID-CONFLICT",
+      "category": "lut_import",
+      "description": "re-binding an existing look_id to a different LUT",
+      "expected": "LOOK_ID_CONFLICT, state preserved",
+      "expected_error_code": "LOOK_ID_CONFLICT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LOOK-ROLLBACK",
+      "category": "state",
+      "description": "rollback pops history A->B->C to B,A,builtin",
+      "expected": "rollback sequence look_b, look_a, builtin:none, then NO_PREVIOUS_LOOK preserved",
+      "expected_error_code": "NO_PREVIOUS_LOOK",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LOOK-SWITCH",
+      "category": "state",
+      "description": "switch to known/unknown Look",
+      "expected": "unknown -> UNKNOWN_LOOK preserved; known switch succeeds",
+      "expected_error_code": "UNKNOWN_LOOK",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LOOK-SWITCH-DURING-PROCESSING",
+      "category": "processing",
+      "description": "switch Look between begin/finish processing",
+      "expected": "job snapshot frozen at begin Look; current state switched",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "SNAPSHOT-CONSISTENCY",
+      "category": "processing",
+      "description": "capture snapshot interleaved with switches",
+      "expected": "each snapshot internally coherent, generations monotonic, repeat capture identical",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "CROSS-SESSION-WRONG-IMAGE",
+      "category": "processing",
+      "description": "finish with wrong image/hash; job id used cross-session",
+      "expected": "WRONG_IMAGE (job not consumed), cross-session UNKNOWN_JOB, correct finish then succeeds",
+      "expected_error_code": "WRONG_IMAGE",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "STATE-RECOVERY",
+      "category": "state",
+      "description": "export then restore into fresh session",
+      "expected": "restored state_digest equals exported; history survives",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "STATE-RECOVERY-CORRUPT",
+      "category": "state",
+      "description": "restore truncated/flipped/garbage/empty state blob",
+      "expected": "STATE_CORRUPT each time, state preserved",
+      "expected_error_code": "STATE_CORRUPT",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "METADATA-MISMATCH",
+      "category": "metadata",
+      "description": "each metadata field mismatched/missing; blocks processing+render",
+      "expected": "METADATA_MISMATCH with field named, state preserved",
+      "expected_error_code": "METADATA_MISMATCH",
+      "state_preserved_on_failure": true
+    },
+    {
+      "case_id": "LIVEVIEW-JPEG-SYNC",
+      "category": "render",
+      "description": "offline LiveView vs JPEG render sync across a Look switch",
+      "expected": "identical output+snapshot per generation on both surfaces; output changes after switch; stale snapshot detectable",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "RAM-CYCLES",
+      "category": "resources",
+      "description": "30 import/switch/render cycles + 50 session create/close cycles",
+      "expected": "allocated bytes/handles within tolerance of baseline; no leaks",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null
+    },
+    {
+      "case_id": "SESSION-UNKNOWN",
+      "category": "contract",
+      "description": "operations on unknown session",
+      "expected": "UNKNOWN_SESSION",
+      "expected_error_code": "UNKNOWN_SESSION",
+      "state_preserved_on_failure": null
+    }
+  ]
+}

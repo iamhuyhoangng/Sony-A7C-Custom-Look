@@ -1,0 +1,91 @@
+{
+  "summary": {
+    "total": 20,
+    "pass": 20,
+    "fail": 0,
+    "platform": "linux",
+    "note": "Linux VM, candidate test functions unmodified, minimal pytest shim (tmp_path/raises/parametrize)"
+  },
+  "results": [
+    {
+      "test": "s8_integration/test_rc21_hotfix_b7_integrated.py::test_b7_safe_exporter_persist_index_aborts_on_lock_lost",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_b7_integrated.py::test_b7_shotstore_cas_digest_mismatch_aborts_without_rotation",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_b7_integrated.py::test_b7_shotstore_sequential_lifecycle_intact",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_b7_integrated.py::test_b7_shotstore_set_protect_multiprocess_rotation_no_lost_update",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_patch_auth.py::test_patch_auth_case1_sixth_self_declared_file_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_patch_auth.py::test_patch_auth_case2_authorized_path_wrong_hash_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_patch_auth.py::test_patch_auth_case3_extra_file_in_candidate_or_tree_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_patch_auth.py::test_patch_auth_case4_missing_authorized_file_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_patch_auth.py::test_patch_auth_case5_duplicate_entry_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_patch_auth.py::test_patch_auth_case6_out_of_scope_content_change_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_hotfix_patch_auth.py::test_patch_auth_case7_valid_5_file_tree_passes",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_b7_multiprocess.py::test_a16_packaged_staging_tree_apply_verify_rollback_and_intake",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_b7_multiprocess.py::test_b7_forced_lock_rotation_aborts_before_commit_zero_split_brain",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_b7_multiprocess.py::test_b7_windows_real_separate_os_processes_mutual_exclusion",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_signoff_isolated.py::test_gate02_real_repo_state_remains_nogo",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_signoff_isolated.py::test_signoff_isolated_1_wrong_checkpoint_reaches_checkpoint_validation",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_signoff_isolated.py::test_signoff_isolated_2_wrong_scope_reaches_scope_validation",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_signoff_isolated.py::test_signoff_isolated_3_wrong_manifest_sha256_reaches_manifest_validation",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_signoff_isolated.py::test_signoff_isolated_4_missing_required_field_rejected_specifically",
+      "status": "PASS"
+    },
+    {
+      "test": "s8_integration/test_rc21_signoff_isolated.py::test_signoff_isolated_5_malformed_format_rejected_specifically",
+      "status": "PASS"
+    }
+  ]
+}

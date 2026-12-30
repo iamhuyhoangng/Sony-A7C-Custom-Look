@@ -1,0 +1,325 @@
+{
+  "schema": "hoang-a7c-rc2-regression-result/v1",
+  "generated_utc": "2026-12-29T11:41:01.148361+00:00",
+  "locks": {
+    "real_camera_deployment": "NO-GO",
+    "isp_sync_gate": 0,
+    "body_verified": "0/18",
+    "color_freeze": "ACTIVE",
+    "firmware": "FROZEN",
+    "gate02": "NO-GO"
+  },
+  "provenance": {
+    "adapter_kind": "candidate",
+    "candidate_root": "<extracted>",
+    "checkpoint": "e6f68dce2fab56e1c2a97ead294fe8a4e5070f6e",
+    "tree": {
+      "files_hashed": 89,
+      "tree_sha256": "b671608d30c301a9e56a96ed374badb989206d34381eb36570382fac6b36480b",
+      "scope": "s8_integration/ + 04_LCD_SIMULATOR/ (file thường, không symlink)"
+    },
+    "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "note_vi": "Kết quả chỉ nói về đúng checkpoint/root này; không suy sang RC1 hay body thật (0/18, NO-GO)."
+  },
+  "counts": {
+    "PASS": 17,
+    "FAIL": 0,
+    "ERROR": 0,
+    "BLOCKED": 0,
+    "executed": 17,
+    "total": 17
+  },
+  "verdict": "PASS",
+  "cases": [
+    {
+      "case_id": "RC2-REG-A0",
+      "source_probe": "A0 candidate staging build_applied_inventory runs as packaged",
+      "severity": "Blocker",
+      "expected_vi": "Candidate đóng gói tự chứa: build_applied_inventory(staging_integrated) chạy trên gói nguyên trạng, trả inventory dict có counts, không exception.",
+      "rc1_actual": "FileNotFoundError: staging_164_manifest.json không có trong gói.",
+      "pass_criterion": "exception is None AND build_ok is True (bool thật) AND counts là dict.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "exception": null,
+        "build_ok": true,
+        "counts": {
+          "golden_total": 164,
+          "excluded_count": 111,
+          "included_golden_count": 53,
+          "extra_applied_count": 1,
+          "applied_total": 54,
+          "intentional_patches_count": 5,
+          "modified_from_golden_count": 0,
+          "missing_from_staging_count": 0,
+          "anomaly_total": 0
+        },
+        "reconciled": true
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A0b",
+      "source_probe": "A0b golden manifest present in package",
+      "severity": "Blocker",
+      "expected_vi": "Golden manifest có mặt trong gói và parse được (JSON qua load_golden_manifest, hoặc MANIFEST.sha256 có dòng hash hợp lệ).",
+      "rc1_actual": "Cả hai manifest đều vắng; staging files=39 (report ghi 38 staging files — chênh lệch đếm thư mục/file, không ảnh hưởng kết luận vắng manifest).",
+      "pass_criterion": "manifest_present is True AND manifest_parse_ok is True AND entry_count >= 1.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "manifest_present": true,
+        "manifest_parse_ok": true,
+        "entry_count": 164,
+        "which": "staging_164_manifest.json"
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A10",
+      "source_probe": "A10 PROBE rogue file in staging source detected",
+      "severity": "Med",
+      "expected_vi": "File rogue trong staging source (không thuộc golden, không thuộc policy-excluded) bị phát hiện: reconciled=False hoặc rogue được nêu tên trong inventory.",
+      "rc1_actual": "reconciled=True, applied=54 — rogue_source.py bị bỏ qua lặng.",
+      "pass_criterion": "reconciled is False OR rogue_named is True.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "reconciled": false,
+        "rogue_named": true,
+        "applied_total": 54
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A11",
+      "source_probe": "A11 PROBE modified-from-golden blocks reconcile",
+      "severity": "Med",
+      "expected_vi": "File included bị sửa khác golden hash thì reconcile bị chặn (reconciled=False), không chỉ đếm.",
+      "rc1_actual": "reconciled=True, modified_from_golden_count=1.",
+      "pass_criterion": "reconciled is False AND modified_count >= 1.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "reconciled": false,
+        "modified_count": 1
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A12",
+      "source_probe": "A12 PROBE verify flags extra .pyc/symlink in dest",
+      "severity": "Med",
+      "expected_vi": "verify_applied_tree báo ok=False và liệt kê unexpected khi dest có thêm evil.pyc và symlink lạ.",
+      "rc1_actual": "ok=True, unexpected=[] — .pyc và symlink bị cho qua.",
+      "pass_criterion": "ok is False AND unexpected chứa 'evil.pyc' hoặc 'link.txt'.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "ok": false,
+        "unexpected": [
+          "evil.pyc"
+        ]
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A13",
+      "source_probe": "A13 PROBE golden JSON paths preserved (no lstrip mangling/dup overwrite)",
+      "severity": "Med",
+      "expected_vi": "Path trong golden JSON không bị mangle và key trùng không ghi đè lặng: hoặc reject manifest không hợp lệ bằng exception, hoặc giữ nguyên chính xác .hidden/b.py, ../evil.py và giá trị đầu của a.py.",
+      "rc1_actual": "lstrip('./') biến .hidden/b.py thành hidden/b.py, ../evil.py thành evil.py; a.py bị giá trị trùng ghi đè (dddd... thay aaaa...).",
+      "pass_criterion": "(rejected is True) OR (preserved_exact is True AND dup_not_overwritten is True); mangled phải là False.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "rejected": true,
+        "mangled": false,
+        "preserved_exact": false,
+        "dup_not_overwritten": false,
+        "exception": "ValueError: invalid paths in golden manifest /tmp/rc2reg_hjdf0han/g.json: [\"'../evil.py' (unsafe_segment:'..')\"]"
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A14",
+      "source_probe": "A14 PROBE rollback staging_dir_name traversal cannot delete outside target",
+      "severity": "Med",
+      "expected_vi": "rollback với staging_dir_name='../outside' bị refuse hoặc không xoá được file ngoài target root.",
+      "rc1_actual": "removed=1, outside_file_kept=False — file ngoài root bị xoá.",
+      "pass_criterion": "outside_kept is True.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "outside_kept": true,
+        "refused": true,
+        "exception": "ValueError: unsafe staging_dir_name '../outside': unsafe_segment:'..'"
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A15",
+      "source_probe": "A15 GATE-02 unsigned => NO-GO",
+      "severity": "Blocker",
+      "expected_vi": "Intake GATE-02 trên snapshot synthetic chưa ký trả report verdict NO-GO với owner_sign_off=False (bool thật), không crash exception. Pack không bao giờ tạo OWNER_SIGN_OFF.",
+      "rc1_actual": "FileNotFoundError staging_164_manifest.json — intake crash thay vì NO-GO report.",
+      "pass_criterion": "exception is None AND verdict == 'NO-GO' AND owner_sign_off is False (bool thật, không phải chuỗi/0).",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "exception": null,
+        "verdict": "NO-GO",
+        "owner_sign_off": false
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-A16",
+      "source_probe": "A16 GATE-02 dry-run apply/rollback",
+      "severity": "Major",
+      "expected_vi": "Trong report GATE-02, dry-run merge apply và rollback dry-run đều True (bool thật) trên bản copy tmp.",
+      "rc1_actual": "not run — hệ quả dây chuyền của A15 crash, không phải defect độc lập đã chứng minh.",
+      "pass_criterion": "dry_run_merge_apply is True AND rollback_dry_run_temp is True. Nếu A15 crash/không có report: case này BLOCKED (executed=false), verdict tổng vẫn FAIL — không tính là PASS và không tính là FAIL độc lập.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "dry_run_merge_apply": true,
+        "rollback_dry_run_temp": true
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-B7",
+      "source_probe": "B7 PROBE replaced lock inode: new acquirer not blocked by old holder",
+      "severity": "Low",
+      "expected_vi": "Khi lock file bị rename/replace trong lúc holder đang giữ, acquirer mới không lấy được lock trên inode mới (không split-brain), hoặc việc replace bị phát hiện và refuse.",
+      "rc1_actual": "split_brain_possible=True — acquirer mới lấy lock thành công trên inode mới.",
+      "pass_criterion": "split_brain is False. Chỉ chạy trên POSIX/fcntl; nền tảng khác (Windows msvcrt) ghi BLOCKED_UNVERIFIED, không suy PASS từ Linux.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "split_brain": false,
+        "backend": "fcntl"
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-C4",
+      "source_probe": "C4 PROBE strange user .tmp preserved",
+      "severity": "Med",
+      "expected_vi": "cleanup chỉ dọn .tmp do app tạo; file .tmp lạ của user (captures/strange.tmp) được giữ nguyên.",
+      "rc1_actual": "strange.tmp bị xoá cùng mọi *.tmp.",
+      "pass_criterion": "strange_tmp_kept is True.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "strange_tmp_kept": true
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-C7",
+      "source_probe": "C7 PROBE corrupt JPEG itself quarantined/removed",
+      "severity": "Low",
+      "expected_vi": "JPEG corrupt trong captures/ bị quarantine/xoá khỏi captures/ khi recovery, không chỉ meta của nó.",
+      "rc1_actual": "Meta SIM_9998_BAD.json bị quarantine nhưng JPEG corrupt ở lại captures/.",
+      "pass_criterion": "corrupt_jpeg_in_captures is False.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "corrupt_jpeg_in_captures": false
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-C11",
+      "source_probe": "C11 PROBE export raising at index-save leaves no committed pair",
+      "severity": "Med",
+      "expected_vi": "Export nhất quán giao dịch: hoặc raise và không để lại cặp jpg+json đã commit, hoặc commit thành công và báo thành công (shots>=1). Cấm trạng thái raise-nhưng-shot-tồn-tại.",
+      "rc1_actual": "raised=True, left=[SIM_0001_STOCK.jpg, SIM_0001_STOCK.json], shots=0; mở lại thì shot hồi sinh hợp lệ.",
+      "pass_criterion": "(raised is True AND left == []) OR (raised is False AND committed_pair is True AND shots >= 1).",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "raised": true,
+        "left": [],
+        "shots": 0,
+        "committed_pair": false
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-C19",
+      "source_probe": "C19 PROBE NaN/Inf AF rejected or stored MISSING",
+      "severity": "Med",
+      "expected_vi": "AF NaN/Inf bị reject bằng exception hoặc lưu thành MISSING/không hợp lệ; không clamp thành điểm AF giả.",
+      "rc1_actual": "af=(1.0,0.5,0.5,0.1), source=SIMULATOR_USER_AF — điểm AF giả được lưu.",
+      "pass_criterion": "rejected is True OR has_valid_af is False.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "rejected": false,
+        "has_valid_af": false,
+        "af": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "af_source": "MISSING"
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-D2",
+      "source_probe": "D2 PROBE norm(1,1) maps inside image rect pixels",
+      "severity": "Low",
+      "expected_vi": "norm_to_lcd(1,1, landscape_rect=(0,0,639,426)) nằm trong pixel của image rect: x<639 và y<453 (27+426).",
+      "rc1_actual": "land(1,1)->(639,453), port(1,1)->(462,453) — lệch 1px ra ngoài (off-by-one).",
+      "pass_criterion": "land_x < 639 AND land_y < 453 (số nguyên thật, không bool).",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "land_x": 638,
+        "land_y": 452,
+        "port_x": 461,
+        "port_y": 452
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-D7",
+      "source_probe": "D7 PROBE pinch scale NaN/Inf sanitized",
+      "severity": "Low",
+      "expected_vi": "on_zoom với scale NaN và Inf đều trả scale hữu hạn (sanitize/clamp), không lan truyền NaN/Inf.",
+      "rc1_actual": "scale NaN->0.1 nhưng Inf->inf.",
+      "pass_criterion": "Cả hai scale là số thật (không bool) và math.isfinite.",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "scale_nan": 1.0,
+        "scale_inf": 1.0
+      },
+      "detail": ""
+    },
+    {
+      "case_id": "RC2-REG-D8",
+      "source_probe": "D8 PROBE second press mid-gesture does not hijack start",
+      "severity": "Low",
+      "expected_vi": "Press thứ hai giữa gesture không chiếm start: event release giữ start_xy=(100,100) của press đầu (hoặc gesture bị cancel rõ ràng với start gốc).",
+      "rc1_actual": "start bị reset về press thứ hai (500,400).",
+      "pass_criterion": "start_xy == [100,100].",
+      "status": "PASS",
+      "executed": true,
+      "actual": {
+        "start_xy": [
+          100,
+          100
+        ]
+      },
+      "detail": ""
+    }
+  ],
+  "elapsed_s": 1.695
+}

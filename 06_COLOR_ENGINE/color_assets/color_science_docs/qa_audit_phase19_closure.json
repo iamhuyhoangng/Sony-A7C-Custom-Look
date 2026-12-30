@@ -1,0 +1,116 @@
+{
+  "audit_type": "Phase 19 Conditional Pass Closure (Independent Read-Only QA)",
+  "audited_at_utc": "2026-12-22T01:25:00Z",
+  "verdict": "PASS",
+  "unit_tests_rerun": false,
+  "unit_tests_note": "Skipped per directive because repo HEAD af1e98d8a79d1b43fa68fa10184432f5538d7c77 is unchanged.",
+  "checks": {
+    "codex_zips": {
+      "pass": true,
+      "CODEX_AUDIT_CLEAN_PACK_PHASE19.zip": {
+        "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\07_CODEX_AUDIT\\CODEX_AUDIT_CLEAN_PACK_PHASE19.zip",
+        "size_bytes": 41457,
+        "expected_size_bytes": 41457,
+        "sha256": "a9be1ab23aa7f8c981a82699b70a3551611e5ef2a18ed090981dd0d32cb1d5a0",
+        "expected_sha256": "a9be1ab23aa7f8c981a82699b70a3551611e5ef2a18ed090981dd0d32cb1d5a0",
+        "unchanged": true,
+        "testzip_ok": true,
+        "entry_count": 10
+      },
+      "HOANG_PHASE19_VISUAL_REVIEW.zip": {
+        "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\07_CODEX_AUDIT\\HOANG_PHASE19_VISUAL_REVIEW.zip",
+        "size_bytes": 40151997,
+        "expected_size_bytes": 40151997,
+        "sha256": "ab28145ccb7be73f5327191c169aa221087b9a94773b0819fed90dbf5cb6e330",
+        "expected_sha256": "ab28145ccb7be73f5327191c169aa221087b9a94773b0819fed90dbf5cb6e330",
+        "testzip_ok": true,
+        "entry_count": 20,
+        "expected_entry_count": 20,
+        "forbidden_ext_hits": 0,
+        "forbidden_token_hits_names_text_metadata": 0,
+        "forbidden_token_note": "0 hits across entry filenames, .csv/.json/.md text, and decoded image metadata/ICC/info dicts; raw compressed pixel/IDAT byte scan only had random 3-byte collision 0x473A5C.",
+        "boards_and_crops_decoded_rgb_with_3144B_srgb_icc": "14/14",
+        "gui_pngs_valid": "2/2 (1440x860 RGB PNG)"
+      }
+    },
+    "live_pc_e2e_and_video": {
+      "pass": true,
+      "video_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\PHASE19_LIVE_E2E\\hoang_creative_look_live_demo.mp4",
+      "ffprobe_rc": 0,
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 1576,
+      "height": 958,
+      "nb_frames": 1202,
+      "r_frame_rate": "15/1",
+      "duration_sec": 80.133333,
+      "duration_in_60_to_90s": true,
+      "phase19_live_e2e_acceptance_json_exists": true,
+      "batch_export_out_tmp_files": 0,
+      "batch_export_out_files": [
+        "P17B_S01_ooc_FL_84.jpg (9091686 B)",
+        "P17B_S02_ooc_FL_84.jpg (7009903 B)"
+      ],
+      "e2e_01_vbs_launch_png_valid": true,
+      "e2e_01_vbs_launch_png_info": "PNG RGB 1576x959"
+    },
+    "a7c_product_backlog": {
+      "pass": true,
+      "md_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\05_CAMERA_READINESS\\A7C_PRODUCT_BACKLOG_PHASE19.md",
+      "md_exists": true,
+      "md_size_bytes": 25365,
+      "csv_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\05_CAMERA_READINESS\\a7c_product_backlog_phase19.csv",
+      "csv_exists": true,
+      "csv_size_bytes": 22300,
+      "csv_data_rows": 18,
+      "csv_columns": 8,
+      "priority_counts": {
+        "P0": 7,
+        "P1": 6,
+        "P2": 5
+      },
+      "forbidden_token_hits": 0
+    },
+    "system_and_freeze_preservation": {
+      "pass": true,
+      "repo_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\outputs\\Sony-A7C-Custom-Look",
+      "repo_head": "af1e98d8a79d1b43fa68fa10184432f5538d7c77",
+      "modified_tracked_files_byte_diff": 0,
+      "git_diff_raw_empty": true,
+      "git_diff_exit_code": 0,
+      "git_status_autocrlf_note": "git status -s --untracked-files=no displays M on 4 LF files due to core.autocrlf=true; byte-for-byte comparison against HEAD confirms exact_byte_match_head=true for all 4.",
+      "freeze_sha256sums": "13/13",
+      "cameraraw_settings_path": "<USER_HOME>\\AppData\\Roaming\\Adobe\\CameraRaw\\Settings",
+      "cameraraw_xmp_total": 16,
+      "cameraraw_xmp_breakdown": {
+        "hoang_v5": 1,
+        "Khach_uppercase": 11,
+        "khach_lowercase": 4
+      },
+      "live_adobe_status": {
+        "acr_status": "BLOCKED / DEFERRED",
+        "photoshop_running": false,
+        "photoshop_processes": [],
+        "muse_processes": [
+          {
+            "process_name": "Muse.Root",
+            "pid": 13488,
+            "main_window_title": ""
+          },
+          {
+            "process_name": "Muse.ChromeHost",
+            "pid": 400,
+            "main_window_title": ""
+          }
+        ],
+        "creative_cloud_processes": [
+          {
+            "process_name": "Creative Cloud",
+            "pid": 16452,
+            "main_window_title": "Creative Cloud Desktop"
+          }
+        ]
+      }
+    }
+  }
+}

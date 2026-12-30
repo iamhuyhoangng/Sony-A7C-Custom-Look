@@ -1,0 +1,126 @@
+{
+  "schema_version": "phase19-qa-audit/1.0",
+  "audited_at_utc": "2026-12-21T23:40:20Z",
+  "auditor_role": "Agent C - Independent QA Auditor",
+  "verdict": "PASS",
+  "pytest": {
+    "working_dir": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\outputs\\Sony-A7C-Custom-Look",
+    "command": "pytest -q tests/test_phase19_app_hardening.py tests/test_hoang_creative_look_app.py tests/test_phase16_dual_look_pc.py tests/test_phase16_codex_hardening.py tests/test_phase16_codex_fix2.py tests/test_phase16_codex_fix3.py tests/test_color_design_freeze.py",
+    "exit_code": 0,
+    "passed": 52,
+    "failed": 0,
+    "duration_seconds": 73.60
+  },
+  "git_and_integrity": {
+    "branch": "feat/phase17d-18-product-readiness",
+    "head_sha": "af1e98d8a79d1b43fa68fa10184432f5538d7c77",
+    "head_short": "af1e98d",
+    "engine_diff_vs_18797d0_empty": true,
+    "engine_diff_quiet_exit_code": 0,
+    "ancestors_valid": {
+      "18797d05a809f0f6f34d6eca06127dda22591235": true,
+      "8c48f4fce8e63e769a3797b3686a270318133aba": true
+    },
+    "freeze_sha256sums": {
+      "path": "frozen/FREEZE_SHA256SUMS.txt",
+      "verified": 13,
+      "total": 13,
+      "ok": true
+    },
+    "phase16_sha256sums": {
+      "path": "HOANG_CREATIVE_LOOK_PC_v1.0/PHASE16_SHA256SUMS.txt",
+      "verified": 23,
+      "total": 23,
+      "ok": true
+    }
+  },
+  "codex_audit_zips": {
+    "phase19_clean_pack": {
+      "file": "CODEX_AUDIT_CLEAN_PACK_PHASE19.zip",
+      "bytes": 41457,
+      "sha256": "a9be1ab23aa7f8c981a82699b70a3551611e5ef2a18ed090981dd0d32cb1d5a0",
+      "testzip_result": null,
+      "entry_count": 10,
+      "manifest_entries_verified": "9/9",
+      "forbidden_extensions_found": 0,
+      "forbidden_tokens_found": 0,
+      "ok": true
+    },
+    "previous_zips": [
+      {
+        "file": "CODEX_AUDIT_CLEAN_PACK_PHASE17D_18.zip",
+        "bytes": 107835,
+        "sha256": "bc246fccd6d08609d6dc21b579714dc2628dcf19ae76e550c13b362d64dd94a2"
+      },
+      {
+        "file": "CODEX_AUDIT_UPDATE_FW203_CORRECTION.zip",
+        "bytes": 45832,
+        "sha256": "829f6d9127a72a345a9285488d4e058ae3114e0836d30ceeeae20894bedb5731"
+      },
+      {
+        "file": "HOANG_PHASE17D_18_VISUAL_REVIEW.zip",
+        "bytes": 37734096,
+        "sha256": "d9e6f2df34f752e1fe0d34cfe58ab38b988b9cc7d875faf000bee23025bdcd3d"
+      }
+    ]
+  },
+  "visual_evidence_5way": {
+    "scenes_jpg_count": 8,
+    "crops_png_count": 6,
+    "total_images_verified": 14,
+    "all_mode_rgb": true,
+    "all_srgb_icc_bytes_3144": true,
+    "icc_sha256_prefix": "2b3aa1645779",
+    "ok": true
+  },
+  "cleanup_and_environment_preservation": {
+    "cleaned_temp_dirs_absent": {
+      "verified_absent": 6,
+      "total": 6,
+      "paths": [
+        "work\\PHASE17B_RAW_ACCEPTANCE\\test_catalog",
+        "work\\PHASE17B_RAW_ACCEPTANCE\\lr_ipc",
+        "work\\PHASE17C_VALIDATION\\catalog_a",
+        "work\\PHASE17C_VALIDATION\\catalog_b",
+        "work\\PHASE17C_VALIDATION\\lr_ipc",
+        "work\\PHASE17D_COLOR_PIPELINE\\lr_ipc"
+      ]
+    },
+    "phase17_lightroom_backup_intact": {
+      "exists": true,
+      "files": 1411,
+      "dirs": 115
+    },
+    "backup_rollback_intact": {
+      "exists": true,
+      "files": 5
+    },
+    "cameraraw_settings": {
+      "total_xmp": 16,
+      "hoang_v5_xmp": "HOANG_CLEAR_v5_Commercial_RAWMatch.xmp",
+      "hoang_v5_sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15",
+      "group_khach_upper": 11,
+      "group_khach_lower": 4
+    },
+    "imported_settings_xmp_count": 217,
+    "develop_presets_file_count": 0,
+    "live_processes_undisturbed": {
+      "Muse.Root": {
+        "pid": 13488,
+        "running": true
+      },
+      "Muse.ChromeHost": {
+        "pid": 400,
+        "running": true
+      },
+      "Photoshop": {
+        "pid": 4792,
+        "running": true
+      },
+      "Lightroom": {
+        "running": false
+      }
+    },
+    "ok": true
+  }
+}

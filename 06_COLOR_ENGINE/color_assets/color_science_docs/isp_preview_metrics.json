@@ -1,0 +1,946 @@
+{
+  "schema": "phase7-isp-preview-metrics/1",
+  "status": "NO-GO REAL CAMERA · OFFLINE SIMULATION ONLY · HARDWARE UNVERIFIED",
+  "hardware_verified": false,
+  "upstream_evaluator": {
+    "rust_source": "work/phase6-build/ivica00-src/apps/isp-studio/crates/bionz-core/src/oracle.rs (L36-L173: gamma_codes, matrix_codes, rgb_to_ycc, lut_index, trilinear, apply_ycc, ycc_to_rgb)",
+    "cli_scorer": "work/phase6-build/ivica00-src/apps/isp-studio/crates/bionz-cli/src/main.rs (L1998-L2029: eval_lattice_de00)",
+    "profile": "work/phase6-build/ivica00-src/artifacts/tests/bionz-golden/profile.json (Profile::a6400)",
+    "tables_clear": "outputs/Sony-A7C-Custom-Look/offline-builds/a7c_203_experimental/HOANG_CLEAR_A7C203_tables.json (oracle_preset)",
+    "tables_fl": "outputs/Sony-A7C-Custom-Look/offline-builds/a7c_203_experimental/HOANG_FL_INSPIRED_A7C203_tables.json (oracle_preset)",
+    "pc_lut_baseline": "trilinear sRGB evaluation of 17x17x17 .cube matching bionz_preset::sample_cube"
+  },
+  "upstream_verification": {
+    "clear02_lattice_mean_de00": 0.4550095,
+    "clear02_ref_mean_de00": 0.4550095,
+    "fl01_lattice_mean_de00": 0.48597546,
+    "fl01_ref_mean_de00": 0.48597546,
+    "scene07_stride25_clear_mean": 0.5283,
+    "scene07_stride25_fl_mean": 0.4765,
+    "exact_match_phase6": true
+  },
+  "baseline_cube_sha256": {
+    "HOANG_CLEAR_study_01_sRGB.cube": "9ecbc606adc7ca12352d65f2b0895e1f72366b01ae2186fe0421cae79a7d7540",
+    "HOANG_CLEAR_study_02_sRGB.cube": "612d6e89cd582fcb21bb75dd219326460e2d78d2fd8587c6c7af0bb5321106a0",
+    "HOANG_FL_inspired_research_01_sRGB.cube": "668a995236425353006f30b530d83072af2b7c69c6c35b0442672cccd7c0d34e"
+  },
+  "baseline_cubes_untouched": true,
+  "aggregate_5_scenes": {
+    "clear02": {
+      "overall": {
+        "n": 8726400,
+        "mean": 0.5818,
+        "p50": 0.3998,
+        "p95": 1.9317,
+        "max": 4.4945
+      },
+      "regions": {
+        "skin": {
+          "n": 171230,
+          "mean": 0.52,
+          "p50": 0.4851,
+          "p95": 0.8196,
+          "max": 1.5561
+        },
+        "foliage": {
+          "n": 1832293,
+          "mean": 0.412,
+          "p50": 0.3715,
+          "p95": 0.8552,
+          "max": 3.6131
+        },
+        "sky": {
+          "n": 276278,
+          "mean": 0.9559,
+          "p50": 0.8622,
+          "p95": 1.8521,
+          "max": 2.8137
+        },
+        "whites": {
+          "n": 1099716,
+          "mean": 0.3557,
+          "p50": 0.2271,
+          "p95": 1.0331,
+          "max": 1.8361
+        },
+        "highlights_max230": {
+          "n": 404534,
+          "mean": 0.2751,
+          "p50": 0.2301,
+          "p95": 0.7296,
+          "max": 1.8991
+        },
+        "highlights_L75": {
+          "n": 1597986,
+          "mean": 0.4418,
+          "p50": 0.2952,
+          "p95": 1.3803,
+          "max": 2.6638
+        }
+      }
+    },
+    "fl01": {
+      "overall": {
+        "n": 8726400,
+        "mean": 0.5405,
+        "p50": 0.4576,
+        "p95": 1.2234,
+        "max": 2.3787
+      },
+      "regions": {
+        "skin": {
+          "n": 171230,
+          "mean": 0.578,
+          "p50": 0.479,
+          "p95": 1.2237,
+          "max": 1.6665
+        },
+        "foliage": {
+          "n": 1832293,
+          "mean": 0.5198,
+          "p50": 0.4847,
+          "p95": 0.9741,
+          "max": 2.23
+        },
+        "sky": {
+          "n": 276278,
+          "mean": 1.3433,
+          "p50": 1.3978,
+          "p95": 1.7981,
+          "max": 2.3198
+        },
+        "whites": {
+          "n": 1099716,
+          "mean": 0.6872,
+          "p50": 0.5483,
+          "p95": 1.6447,
+          "max": 2.3433
+        },
+        "highlights_max230": {
+          "n": 404534,
+          "mean": 0.3381,
+          "p50": 0.1702,
+          "p95": 1.1192,
+          "max": 1.8938
+        },
+        "highlights_L75": {
+          "n": 1597986,
+          "mean": 0.7231,
+          "p50": 0.6246,
+          "p95": 1.613,
+          "max": 2.3433
+        }
+      }
+    }
+  },
+  "per_scene": {
+    "07": {
+      "id": "07",
+      "title": "#07 · Chân dung hoa sao nhái",
+      "lens": "Viltrox 85mm F2.0 FE",
+      "orientation": 1,
+      "upright_size": [
+        1616,
+        1080
+      ],
+      "clear02": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.5271,
+          "p50": 0.4473,
+          "p95": 1.2191,
+          "max": 4.4945
+        },
+        "regions": {
+          "skin": {
+            "n": 80948,
+            "mean": 0.4742,
+            "p50": 0.4395,
+            "p95": 0.7603,
+            "max": 1.4551
+          },
+          "foliage": {
+            "n": 333629,
+            "mean": 0.4765,
+            "p50": 0.4374,
+            "p95": 1.0017,
+            "max": 2.9667
+          },
+          "sky": {
+            "n": 104,
+            "mean": 0.8857,
+            "p50": 0.7357,
+            "p95": 1.5978,
+            "max": 2.4039
+          },
+          "whites": {
+            "n": 86060,
+            "mean": 0.4657,
+            "p50": 0.4467,
+            "p95": 0.926,
+            "max": 1.7461
+          },
+          "highlights_max230": {
+            "n": 35482,
+            "mean": 0.4365,
+            "p50": 0.3722,
+            "p95": 1.2125,
+            "max": 1.581
+          },
+          "highlights_L75": {
+            "n": 170668,
+            "mean": 0.6209,
+            "p50": 0.5574,
+            "p95": 1.385,
+            "max": 1.9609
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        }
+      },
+      "fl01": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.479,
+          "p50": 0.3682,
+          "p95": 1.1792,
+          "max": 2.3428
+        },
+        "regions": {
+          "skin": {
+            "n": 80948,
+            "mean": 0.4703,
+            "p50": 0.4003,
+            "p95": 1.0021,
+            "max": 1.6353
+          },
+          "foliage": {
+            "n": 333629,
+            "mean": 0.5123,
+            "p50": 0.4505,
+            "p95": 1.0181,
+            "max": 2.0476
+          },
+          "sky": {
+            "n": 104,
+            "mean": 1.1549,
+            "p50": 1.0763,
+            "p95": 1.5718,
+            "max": 1.7069
+          },
+          "whites": {
+            "n": 86060,
+            "mean": 1.0529,
+            "p50": 1.0762,
+            "p95": 1.6697,
+            "max": 2.3101
+          },
+          "highlights_max230": {
+            "n": 35482,
+            "mean": 0.9337,
+            "p50": 0.9503,
+            "p95": 1.5488,
+            "max": 1.8938
+          },
+          "highlights_L75": {
+            "n": 170668,
+            "mean": 1.0575,
+            "p50": 1.0675,
+            "p95": 1.6963,
+            "max": 2.3101
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        }
+      }
+    },
+    "11": {
+      "id": "11",
+      "title": "#11 · Núi & Bầu trời hoàng hôn",
+      "lens": "Tamron 28-75mm F2.8 G2 (A063)",
+      "orientation": 1,
+      "upright_size": [
+        1616,
+        1080
+      ],
+      "clear02": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.7936,
+          "p50": 0.461,
+          "p95": 2.4673,
+          "max": 4.3847
+        },
+        "regions": {
+          "skin": {
+            "n": 15410,
+            "mean": 0.5383,
+            "p50": 0.5713,
+            "p95": 0.7663,
+            "max": 1.4063
+          },
+          "foliage": {
+            "n": 556,
+            "mean": 1.2041,
+            "p50": 1.1738,
+            "p95": 2.2125,
+            "max": 2.4612
+          },
+          "sky": {
+            "n": 249042,
+            "mean": 0.9583,
+            "p50": 0.8622,
+            "p95": 1.8524,
+            "max": 2.0509
+          },
+          "whites": {
+            "n": 524551,
+            "mean": 0.4693,
+            "p50": 0.3045,
+            "p95": 1.3045,
+            "max": 1.8361
+          },
+          "highlights_max230": {
+            "n": 11747,
+            "mean": 0.6874,
+            "p50": 0.6311,
+            "p95": 1.4662,
+            "max": 1.8991
+          },
+          "highlights_L75": {
+            "n": 608135,
+            "mean": 0.5211,
+            "p50": 0.3542,
+            "p95": 1.5494,
+            "max": 2.0936
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 428
+        }
+      },
+      "fl01": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.6338,
+          "p50": 0.4892,
+          "p95": 1.4999,
+          "max": 2.3198
+        },
+        "regions": {
+          "skin": {
+            "n": 15410,
+            "mean": 0.4607,
+            "p50": 0.3698,
+            "p95": 1.1322,
+            "max": 1.6013
+          },
+          "foliage": {
+            "n": 556,
+            "mean": 0.8639,
+            "p50": 0.8535,
+            "p95": 1.4321,
+            "max": 2.0199
+          },
+          "sky": {
+            "n": 249042,
+            "mean": 1.4042,
+            "p50": 1.4365,
+            "p95": 1.8221,
+            "max": 2.3198
+          },
+          "whites": {
+            "n": 524551,
+            "mean": 0.9187,
+            "p50": 0.8653,
+            "p95": 1.722,
+            "max": 2.3198
+          },
+          "highlights_max230": {
+            "n": 11747,
+            "mean": 0.3008,
+            "p50": 0.2148,
+            "p95": 0.8563,
+            "max": 1.7476
+          },
+          "highlights_L75": {
+            "n": 608135,
+            "mean": 0.9015,
+            "p50": 0.8353,
+            "p95": 1.6955,
+            "max": 2.3198
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 40
+        }
+      }
+    },
+    "03": {
+      "id": "03",
+      "title": "#03 · Đêm sao & Ánh đèn thung lũng",
+      "lens": "Tamron 28-75mm F2.8 G2 (A063)",
+      "orientation": 1,
+      "upright_size": [
+        1616,
+        1080
+      ],
+      "clear02": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.5604,
+          "p50": 0.341,
+          "p95": 1.7274,
+          "max": 4.4604
+        },
+        "regions": {
+          "skin": {
+            "n": 439,
+            "mean": 0.6564,
+            "p50": 0.6312,
+            "p95": 0.7892,
+            "max": 0.9138
+          },
+          "foliage": {
+            "n": 1775,
+            "mean": 0.4282,
+            "p50": 0.4271,
+            "p95": 0.8077,
+            "max": 2.2636
+          },
+          "sky": {
+            "n": 1050,
+            "mean": 0.6553,
+            "p50": 0.5812,
+            "p95": 1.4463,
+            "max": 2.6723
+          },
+          "whites": {
+            "n": 3333,
+            "mean": 0.3346,
+            "p50": 0.306,
+            "p95": 0.6826,
+            "max": 1.416
+          },
+          "highlights_max230": {
+            "n": 2755,
+            "mean": 0.3319,
+            "p50": 0.3104,
+            "p95": 0.6766,
+            "max": 1.4489
+          },
+          "highlights_L75": {
+            "n": 4387,
+            "mean": 0.415,
+            "p50": 0.3792,
+            "p95": 0.8637,
+            "max": 1.9049
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        }
+      },
+      "fl01": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.4507,
+          "p50": 0.4131,
+          "p95": 0.92,
+          "max": 2.0579
+        },
+        "regions": {
+          "skin": {
+            "n": 439,
+            "mean": 0.6381,
+            "p50": 0.6001,
+            "p95": 0.9091,
+            "max": 1.2946
+          },
+          "foliage": {
+            "n": 1775,
+            "mean": 0.6034,
+            "p50": 0.64,
+            "p95": 0.9803,
+            "max": 1.9884
+          },
+          "sky": {
+            "n": 1050,
+            "mean": 0.6369,
+            "p50": 0.5952,
+            "p95": 1.1808,
+            "max": 1.9007
+          },
+          "whites": {
+            "n": 3333,
+            "mean": 0.2714,
+            "p50": 0.143,
+            "p95": 0.9864,
+            "max": 1.9641
+          },
+          "highlights_max230": {
+            "n": 2755,
+            "mean": 0.157,
+            "p50": 0.1174,
+            "p95": 0.4967,
+            "max": 1.7722
+          },
+          "highlights_L75": {
+            "n": 4387,
+            "mean": 0.3837,
+            "p50": 0.2046,
+            "p95": 1.1544,
+            "max": 2.0579
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        }
+      }
+    },
+    "18": {
+      "id": "18",
+      "title": "#18 · Thảm lá/cỏ xanh đậm & Váy trắng",
+      "lens": "Tamron 28-75mm F2.8 G2 (A063)",
+      "orientation": 8,
+      "upright_size": [
+        1080,
+        1616
+      ],
+      "clear02": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.4188,
+          "p50": 0.3041,
+          "p95": 1.3158,
+          "max": 4.4945
+        },
+        "regions": {
+          "skin": {
+            "n": 64088,
+            "mean": 0.5677,
+            "p50": 0.5581,
+            "p95": 0.8633,
+            "max": 1.4551
+          },
+          "foliage": {
+            "n": 704885,
+            "mean": 0.3652,
+            "p50": 0.3317,
+            "p95": 0.7276,
+            "max": 3.3032
+          },
+          "sky": {
+            "n": 7725,
+            "mean": 1.343,
+            "p50": 1.4322,
+            "p95": 2.1643,
+            "max": 2.8137
+          },
+          "whites": {
+            "n": 405893,
+            "mean": 0.1932,
+            "p50": 0.1716,
+            "p95": 0.3753,
+            "max": 1.7163
+          },
+          "highlights_max230": {
+            "n": 258100,
+            "mean": 0.2264,
+            "p50": 0.2233,
+            "p95": 0.457,
+            "max": 1.4277
+          },
+          "highlights_L75": {
+            "n": 557732,
+            "mean": 0.3329,
+            "p50": 0.228,
+            "p95": 1.3337,
+            "max": 1.9375
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        }
+      },
+      "fl01": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.5191,
+          "p50": 0.446,
+          "p95": 1.1911,
+          "max": 2.3787
+        },
+        "regions": {
+          "skin": {
+            "n": 64088,
+            "mean": 0.7484,
+            "p50": 0.7181,
+            "p95": 1.3535,
+            "max": 1.6665
+          },
+          "foliage": {
+            "n": 704885,
+            "mean": 0.4587,
+            "p50": 0.4175,
+            "p95": 0.8971,
+            "max": 2.23
+          },
+          "sky": {
+            "n": 7725,
+            "mean": 0.9212,
+            "p50": 0.9203,
+            "p95": 1.46,
+            "max": 2.1898
+          },
+          "whites": {
+            "n": 405893,
+            "mean": 0.3672,
+            "p50": 0.2717,
+            "p95": 1.0431,
+            "max": 2.3433
+          },
+          "highlights_max230": {
+            "n": 258100,
+            "mean": 0.2791,
+            "p50": 0.0817,
+            "p95": 0.9288,
+            "max": 1.8409
+          },
+          "highlights_L75": {
+            "n": 557732,
+            "mean": 0.514,
+            "p50": 0.4224,
+            "p95": 1.351,
+            "max": 2.3433
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        }
+      }
+    },
+    "08": {
+      "id": "08",
+      "title": "#08 · Chân dung ngược sáng dưới tán rừng",
+      "lens": "Viltrox 85mm F2.0 FE",
+      "orientation": 8,
+      "upright_size": [
+        1080,
+        1616
+      ],
+      "clear02": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.6093,
+          "p50": 0.4246,
+          "p95": 2.0426,
+          "max": 4.4945
+        },
+        "regions": {
+          "skin": {
+            "n": 10345,
+            "mean": 0.5509,
+            "p50": 0.5197,
+            "p95": 0.9066,
+            "max": 1.5561
+          },
+          "foliage": {
+            "n": 791448,
+            "mean": 0.4259,
+            "p50": 0.3871,
+            "p95": 0.8717,
+            "max": 3.6131
+          },
+          "sky": {
+            "n": 18357,
+            "mean": 0.778,
+            "p50": 0.7109,
+            "p95": 1.6908,
+            "max": 2.7084
+          },
+          "whites": {
+            "n": 79879,
+            "mean": 0.3183,
+            "p50": 0.2566,
+            "p95": 0.7802,
+            "max": 1.8361
+          },
+          "highlights_max230": {
+            "n": 96450,
+            "mean": 0.2943,
+            "p50": 0.2321,
+            "p95": 0.7449,
+            "max": 1.8243
+          },
+          "highlights_L75": {
+            "n": 257064,
+            "mean": 0.3719,
+            "p50": 0.3103,
+            "p95": 0.8238,
+            "max": 2.6638
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 160
+        }
+      },
+      "fl01": {
+        "overall": {
+          "n": 1745280,
+          "mean": 0.6201,
+          "p50": 0.6033,
+          "p95": 1.1089,
+          "max": 2.197
+        },
+        "regions": {
+          "skin": {
+            "n": 10345,
+            "mean": 0.5375,
+            "p50": 0.4722,
+            "p95": 1.125,
+            "max": 1.5794
+          },
+          "foliage": {
+            "n": 791448,
+            "mean": 0.577,
+            "p50": 0.5707,
+            "p95": 1.0047,
+            "max": 2.0998
+          },
+          "sky": {
+            "n": 18357,
+            "mean": 0.7361,
+            "p50": 0.7251,
+            "p95": 1.3792,
+            "max": 2.1898
+          },
+          "whites": {
+            "n": 79879,
+            "mean": 0.4164,
+            "p50": 0.214,
+            "p95": 1.2908,
+            "max": 2.1898
+          },
+          "highlights_max230": {
+            "n": 96450,
+            "mean": 0.2867,
+            "p50": 0.23,
+            "p95": 0.6887,
+            "max": 1.491
+          },
+          "highlights_L75": {
+            "n": 257064,
+            "mean": 0.5383,
+            "p50": 0.5019,
+            "p95": 1.2287,
+            "max": 2.1898
+          }
+        },
+        "clipping_lut": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        },
+        "clipping_isp": {
+          "new_white_255_all_ch": 0,
+          "new_any_channel_255": 0
+        }
+      }
+    }
+  },
+  "detail_crops_1to1": {
+    "skin_07": {
+      "label": "#07 Da mặt / Má (Viltrox 85mm F2.0)",
+      "scene_id": "07",
+      "box": [
+        710,
+        200,
+        1050,
+        440
+      ],
+      "clear_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.5027,
+        "p50": 0.475,
+        "p95": 0.8977,
+        "max": 2.7045
+      },
+      "fl_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.4192,
+        "p50": 0.3404,
+        "p95": 0.9509,
+        "max": 1.9893
+      }
+    },
+    "dress_flowers_07": {
+      "label": "#07 Váy trắng & Hoa (Sao nhái hồng/tím)",
+      "scene_id": "07",
+      "box": [
+        550,
+        740,
+        890,
+        980
+      ],
+      "clear_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.4757,
+        "p50": 0.4652,
+        "p95": 0.8544,
+        "max": 4.3889
+      },
+      "fl_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.474,
+        "p50": 0.3866,
+        "p95": 1.0766,
+        "max": 2.2242
+      }
+    },
+    "sky_dusk_11": {
+      "label": "#11 Trời & Núi hoàng hôn (Tamron 28-75 G2)",
+      "scene_id": "11",
+      "box": [
+        80,
+        250,
+        420,
+        490
+      ],
+      "clear_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.3075,
+        "p50": 0.3107,
+        "p95": 0.5863,
+        "max": 0.7517
+      },
+      "fl_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.5102,
+        "p50": 0.4377,
+        "p95": 1.1192,
+        "max": 1.5472
+      }
+    },
+    "foliage_18": {
+      "label": "#18 Lá / Cỏ xanh đậm (Upright Tamron G2)",
+      "scene_id": "18",
+      "box": [
+        50,
+        1270,
+        390,
+        1510
+      ],
+      "clear_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.3312,
+        "p50": 0.3064,
+        "p95": 0.5918,
+        "max": 3.1558
+      },
+      "fl_lut_vs_isp": {
+        "n": 81600,
+        "mean": 0.4033,
+        "p50": 0.3787,
+        "p95": 0.7846,
+        "max": 1.9231
+      }
+    }
+  },
+  "full_res_g_drive_consistency": {
+    "checked": true,
+    "stride": 10,
+    "scenes": {
+      "03": {
+        "size": [
+          6000,
+          4000
+        ],
+        "clear02": {
+          "n": 240000,
+          "mean": 0.5611,
+          "p50": 0.3416,
+          "p95": 1.7462,
+          "max": 4.4604
+        },
+        "fl01": {
+          "n": 240000,
+          "mean": 0.4517,
+          "p50": 0.4138,
+          "p95": 0.9252,
+          "max": 1.8346
+        },
+        "preview_clear02_mean": 0.5604,
+        "preview_fl01_mean": 0.4507
+      },
+      "11": {
+        "size": [
+          6000,
+          4000
+        ],
+        "clear02": {
+          "n": 240000,
+          "mean": 0.7916,
+          "p50": 0.4612,
+          "p95": 2.4634,
+          "max": 4.4604
+        },
+        "fl01": {
+          "n": 240000,
+          "mean": 0.6337,
+          "p50": 0.4892,
+          "p95": 1.5044,
+          "max": 2.2623
+        },
+        "preview_clear02_mean": 0.7936,
+        "preview_fl01_mean": 0.6338
+      }
+    }
+  }
+}

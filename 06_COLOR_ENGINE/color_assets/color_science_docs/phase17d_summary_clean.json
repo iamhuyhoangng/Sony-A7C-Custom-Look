@@ -1,0 +1,150 @@
+{
+  "schema_version": "phase17d-color-pipeline-summary/1.0",
+  "generated_at_utc": "2026-12-21T15:30:33.095592+00:00",
+  "lightroom_version": "15.4.1",
+  "section_iv_clear_v5_1": {
+    "adobe_native_default_amount_verdict": {
+      "crs_Amount_on_profile": "IGNORED (slider remains 100%)",
+      "crs_DefaultAmount_on_profile": "IGNORED (slider remains 100%)",
+      "crs_RGBTableAmount_0_75": "SUPPORTED_NATIVE (matches shipping Adobe Modern 02.xmp; slider shows 100%, renders bit-exact v5 @ 75%)"
+    },
+    "selected_profile": "HOANG_CLEAR_v5_1_Commercial_RAWMatch.xmp",
+    "display_name": "HOANG CLEAR v5.1",
+    "group": "HOANG Creative Look",
+    "uuid": "7D7FBAEAD7F1581D845F05A5F0E9BEA2",
+    "method": "Adobe-native RGBTableAmount=0.75 with original frozen v5 32x32x32 table preserved bit-exact",
+    "vs_v5_075_across_8_scenes": {
+      "mean_mae_u8": 0.0,
+      "max_mae_u8": 0.0,
+      "mean_de00": 0.0,
+      "mean_p95_de00": 0.0,
+      "max_de00": 0.0
+    },
+    "prebaked_alternative_vs_v5_075_across_8_scenes": {
+      "mean_mae_u8": 0.10386,
+      "max_mae_u8": 0.12018,
+      "mean_de00": 0.0703,
+      "mean_p95_de00": 0.49267,
+      "max_de00": 4.32552
+    },
+    "s01_amount_133_vs_v5_100": {
+      "mae_u8": 0.0,
+      "de00_mean": 0.0
+    },
+    "s01_amount_000_vs_camera_portrait": {
+      "mae_u8": 0.0
+    },
+    "workflow_checks": {
+      "copy_paste_batch_sync": "PASS (S01->S03, S03->S04/S05)",
+      "reset_to_adobe_color": "PASS",
+      "save_metadata_sidecar_bytes": 232364,
+      "save_metadata_preserves_rgbtbl_amount_and_table": true,
+      "reimport_roundtrip_vs_v5_075": {
+        "mae_u8": 0.0,
+        "max_abs_diff_u8": 0,
+        "exact_zero_pixel_pct": 100.0
+      },
+      "catalog_reopen_mae_u8": 0.0
+    },
+    "backward_compatibility": {
+      "v5_uuid_untouched": "D55335C0A59B5A17A80FFC1E13891B3E",
+      "v5_catalog_photos_count": 4,
+      "v5_catalog_photos": [
+        "DSC09705.ARW",
+        "DSC00341.ARW",
+        "DSC00788.ARW",
+        "DSC00412.ARW"
+      ],
+      "sqlite_embeds_binary_table": false,
+      "same_pc_absent_file_test_mae_u8": 0.0,
+      "packaging_policy": "Keep v5 safely in CameraRaw\\Settings\\ by default to avoid Missing Profile on rebuilt caches or new PCs; opt-in -ArchiveV5 supported."
+    }
+  },
+  "section_v_jpeg_sync": {
+    "target": "CLEAR RAW v5 @ Amount 75%",
+    "recommended_default_intensity_pct": 75,
+    "recommended_default_strength": 0.75,
+    "winner_by_metric": {
+      "composite_de00": 75,
+      "composite_chroma_eqL": 75,
+      "full_8scenes_mean_de00": 75,
+      "skin_12rois_mean_de00": 75
+    },
+    "skin_roi_count": 12,
+    "white_dress_roi_count": 5,
+    "foliage_roi_count": 5,
+    "sky_cloud_night_roi_count": 3,
+    "at_75pct_metrics": {
+      "full_8scenes_mean_de00": 4.0938,
+      "full_8scenes_mean_de00_chroma_eqL": 2.4235,
+      "full_8scenes_mean_abs_dL": 3.5351,
+      "skin_12rois_mean_de00": 4.7454,
+      "skin_12rois_mean_de00_chroma_eqL": 3.4767
+    },
+    "highlight_clip_separation_S06_at_75pct": {
+      "sunstar_core_unmasked_src_pct": 82.2011,
+      "sunstar_core_unmasked_tgt_pct": 81.1951,
+      "halo_clean_masked_src_pct": 13.6828,
+      "halo_unmasked_box_src_pct": 52.3661,
+      "sky_upper_clean_masked_src_pct": 18.1069,
+      "sky_upper_unmasked_box_src_pct": 18.5875
+    }
+  },
+  "section_vi_fl_soft_film": {
+    "inventory_count": 56,
+    "profile_file": "HOANG_FL_v5_SoftFilm_RAW.xmp",
+    "display_name": "HOANG FL-inspired Soft Film",
+    "group": "HOANG Creative Look",
+    "uuid": "B953DDD699CD50D48BCDA28A39D45B1B",
+    "official_sony_fl_claim": false,
+    "de00_vs_camera_portrait_range_8scenes": [
+      1.5597,
+      6.9107
+    ],
+    "mae_vs_v51_range_8scenes": [
+      1.8658,
+      6.7884
+    ],
+    "s06_unmasked_sunstar_clip_vs_camera_portrait": "78.64% vs 97.80%",
+    "save_metadata_sidecar_bytes_after_dirty_toggle": 227584,
+    "save_metadata_embeds_table": true,
+    "reopen_mae_u8": 0.0,
+    "dual_look_engine_note": "tools/hoang_dual_look_engine.py still sets fl_v5.supports_raw_xmp=False (not modified due to write-scope isolation)."
+  },
+  "section_ix_acr": {
+    "status": "DEFERRED",
+    "reason": "Photoshop & Muse actively busy on <UNRELATED_SESSION> (unsaved PSD). Zero interaction performed with Photoshop or Muse per fixed safety invariant."
+  },
+  "invariants": {
+    "frozen_ok": true,
+    "frozen_count": "13/13",
+    "main_catalog_sha256": "287db1943c1fdd78ac8c9bf7e094048fde61e980f2a528f521d7c698fd1c9dc5",
+    "main_catalog_unchanged_from_baseline": true,
+    "startup_prefs_sha256": "0a0864a551527e4c99b9e18c771d344b794b90300ab070a824a396a2a04ce113",
+    "startup_prefs_unchanged_from_baseline": true,
+    "temp_plugin_removed": true,
+    "cameraraw_settings_xmp_count": 16,
+    "personal_presets_count": 15,
+    "personal_presets_match_phase17_backup": true,
+    "v5_live_sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15",
+    "v5_live_intact": true,
+    "live_adobe_muse_processes": [
+      {
+        "Id": 400,
+        "ProcessName": "Muse.ChromeHost",
+        "MainWindowTitle": ""
+      },
+      {
+        "Id": 13488,
+        "ProcessName": "Muse.Root",
+        "MainWindowTitle": "Muse"
+      },
+      {
+        "Id": 28560,
+        "ProcessName": "Photoshop",
+        "MainWindowTitle": ""
+      }
+    ],
+    "lightroom_running": false
+  }
+}

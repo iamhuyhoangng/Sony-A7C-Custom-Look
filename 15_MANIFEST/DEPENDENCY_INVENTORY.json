@@ -1,0 +1,781 @@
+{
+  "schema_version": "a7c-master-handover-dependency-inventory-v1",
+  "delivery_option": "Owner-Authorized Full Development Handover (Pure-Python Source + 13 Frozen Assets + 238 Deduplicated Color Assets incl. 32 CLEAR v6 Candidate Assets + 102-File Merged Muse Knowledge Transfer; OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION)",
+  "governance_locks": {
+    "color_design_freeze": "ACTIVE",
+    "firmware_engineering": "FROZEN",
+    "real_camera_deployment": "NO-GO",
+    "isp_sync_gate": 0,
+    "body_verified": "0/18",
+    "gate_02": "NO-GO",
+    "yichen": "HIBERNATED"
+  },
+  "python_runtime": {
+    "min_version": "3.10",
+    "tested_version": "3.12.10",
+    "required_packages": [
+      {
+        "import_name": "numpy",
+        "pip_name": "numpy",
+        "tested_version": "2.5.4"
+      },
+      {
+        "import_name": "PIL",
+        "pip_name": "Pillow",
+        "tested_version": "13.0.0"
+      },
+      {
+        "import_name": "pytest",
+        "pip_name": "pytest",
+        "tested_version": "9.2.0"
+      }
+    ],
+    "optional_packages": [
+      {
+        "import_name": "psutil",
+        "pip_name": "psutil",
+        "tested_version": "7.2.2",
+        "purpose": "Windows RSS/PeakWSet benchmark telemetry"
+      }
+    ]
+  },
+  "distributable_source_file_count": 99,
+  "distributable_source_files": [
+    {
+      "rel_path": "04_LCD_SIMULATOR/__init__.py",
+      "bytes": 3175,
+      "sha256": "9a4031bca43ffeebb9386048f28063c8c13a5e2ea678d4e59d8698741f72f5eb",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/a7c_lcd_simulator.py",
+      "bytes": 18187,
+      "sha256": "76e24b355c411b35bcf33595054fd9f345fd0ecc59aa430cd656865e5bac122a",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/benchmark_rc1_12stages.py",
+      "bytes": 20764,
+      "sha256": "92af1b00f618f8b768c3711d3f7567eefaf962b970ec1aee5fc507ba1b468688",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/benchmark_rc2_matrix.py",
+      "bytes": 41370,
+      "sha256": "93f6c43203e7200c2b8e6ef442aa9cef9436f6461712df50508765be045b7fb7",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/color_pipeline.py",
+      "bytes": 63695,
+      "sha256": "60bd656b0123f5af2065d858f0a62ebf0b39b2f33661b75e4a98946ca583c860",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/generate_rc2_visual_evidence.py",
+      "bytes": 12237,
+      "sha256": "18a02641cecf5949b1c7a262a70b25a4c4f0037c2076c3e110e82d4411e0560f",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/input_dispatch.py",
+      "bytes": 17367,
+      "sha256": "155e89878b978a70a558c3715e37530f4aa5bd42ac312b53b790a820d3fdc295",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/lcd_renderer.py",
+      "bytes": 62353,
+      "sha256": "518954e83f7595fd16134284f937c0962f484ab73f7b2971c67c16a2a5605977",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/lut_importer.py",
+      "bytes": 14809,
+      "sha256": "0a158c1f084e91651565990bbdfb7dca15cb907458f5b938ddccab68c40e3b53",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/session_storage.py",
+      "bytes": 45601,
+      "sha256": "8f4aa84e0f5ad57253c50e3136005a4a3778ee2c9f85310b547b2152f28ac501",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/simulator_state.py",
+      "bytes": 70164,
+      "sha256": "40455e72c8dfa01d402ce4c7988058b6af64844a81359bd89e1cd4838f7fe357",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/smoke_test_phase20.py",
+      "bytes": 22008,
+      "sha256": "953ef3dc19e2641400e40fd0749090509efa00efefecf3527b0439a6ec696c75",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/stress_soak_rc1.py",
+      "bytes": 45131,
+      "sha256": "94297dd46aeb1acb8f61be8eab6fdfac03176b6056849d6f40e4872abede11a6",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/test_dec29_product_core.py",
+      "bytes": 23979,
+      "sha256": "22838a73a405f50b86066db12c2bab3891ea00198f30c0b226dddcc49f1047d4",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/test_rc1_ux_touch_recovery.py",
+      "bytes": 35392,
+      "sha256": "771ec95ff7264654f7c0a74c444e7364ea62e8c7c6a8217c6c6f92ac1afc8dcb",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/test_rc21_minor_fixes.py",
+      "bytes": 6892,
+      "sha256": "816988e658cc106999c20be763084991c9fb2ed67e0bb71f73e16aa22178e572",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "04_LCD_SIMULATOR/test_rc2_safety_state_ux.py",
+      "bytes": 21893,
+      "sha256": "58df49a64666626f52be40345b41cfd3f45a5e231682aa1347e221b839357084",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "app/__init__.py",
+      "bytes": 519,
+      "sha256": "c50084f28e332851d68963131abd6ccac7bab5026a751e4650603aed09c0b549",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "app/core.py",
+      "bytes": 57553,
+      "sha256": "7eebd725e455999ffddc6a11c2cc9d126f62b91c774f327baac0abff209ad774",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "BUILD_AND_RUN.md",
+      "bytes": 3656,
+      "sha256": "76755ed5c8dafffa055b6474d2053871472fbca019fa90df1f5fa6a378519453",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "fixtures/generate_synthetic_fixtures.py",
+      "bytes": 4464,
+      "sha256": "29723062e8b5e7ec8c638c34462a063ec978a47db6edc8b960557c923d72004f",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "GIT_HISTORY_SELECTIVE.txt",
+      "bytes": 402,
+      "sha256": "17aa3b3a502ed8ea6e8f2806b4ed833a59f3a7b7bf547b5ecd4575785ceada39",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "HOANG_A7C_DEC29_PRODUCT_RC21/08_DEPENDENCY_INVENTORY.json",
+      "bytes": 6145,
+      "sha256": "4ee6b870370814313e260a149e51d3788e3a2513c48be33e3158c7c3ba5be1a0",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "rc2_preflight.py",
+      "bytes": 10893,
+      "sha256": "36b32fd04c5928c6d6e01ded4342704648112e717797020813884f4b800e65af",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "requirements.lock.txt",
+      "bytes": 199,
+      "sha256": "88f044302f099e8349241711069822aa9f8e14d6de98cc21fdf7faefb41316fe",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/adapters/app_core_s8_adapter.py",
+      "bytes": 3209,
+      "sha256": "5c897077c68666be8b9558079a59f0f7f2021cfa961590128d9813a8b5c66060",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/applied_inventory.py",
+      "bytes": 45248,
+      "sha256": "a46f7765193f88703fe39a64aef998c289a4dfbe42bcb30430cb469680e2dbdd",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/AUTHORIZED_PATCH_POLICY.json",
+      "bytes": 2220,
+      "sha256": "232e245f37008075374768928b67dad1a7c3106d0469c4ed48ef1240b050594c",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/CANDIDATE_APPLIED_MANIFEST.json",
+      "bytes": 8149,
+      "sha256": "f5c561c3b12bfc7f23cfde0208378d46afb1cbe57702f04f3d490745af78e0a2",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/intake_sandbox/intake_gate02_runner.py",
+      "bytes": 57399,
+      "sha256": "d61dac0b4b99a2026233454f09fc4b58783e8c1a1980e6fc72ab2d94de292665",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/intake_sandbox/test_verify_sandbox.py",
+      "bytes": 24374,
+      "sha256": "31f1ba29ab1672660b92e8426350d4bf1d363becfcb656d4809922fee783134e",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/intake_sandbox/verify_real_arw_jpg_pair.py",
+      "bytes": 54557,
+      "sha256": "6680b27ac7a38d4a0154692ece4531deaece4a7fe23dc8c30b4e366abfeb7a83",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/patch_authorization.py",
+      "bytes": 18174,
+      "sha256": "067002beca36cb358122f29f2d3de9cf73705f600adc97a5e202152fd417a592",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/portable_lock.py",
+      "bytes": 15554,
+      "sha256": "c46fd3c1599d6aceeb1e77bb962d4063272f7d6f6b6bc0e815a014b84009586f",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/rollback_s8_staging.py",
+      "bytes": 9978,
+      "sha256": "dd5379589811c4d3caf487bd95c1e284429b49704e06f6357e73f722d6cdb34d",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_164_manifest.json",
+      "bytes": 17214,
+      "sha256": "5d5d4931aa0f98abfddf51e3fa375bedcb7c79fc9fe7a97e49c1fe45c561bc92",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/capture_candidate.py",
+      "bytes": 179382,
+      "sha256": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/fault_injection.py",
+      "bytes": 22531,
+      "sha256": "e54babdc60a66c8f02df2663d8b2f14735a3862030fe046a923c8147f5a42982",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/fixtures/phase20_synthetic/make_fixture.py",
+      "bytes": 6996,
+      "sha256": "cc2d086ea1661a1912f9988edc7c10de1d8e32d9a7921513ce7cb2bec7db603f",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/fixtures/phase20_synthetic/README.md",
+      "bytes": 2104,
+      "sha256": "d1232a76386a629275ec2ba7db36137721529cbea3cca15e997a376259c616a4",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/fixtures/phase20_synthetic/run_smoke_phase20.py",
+      "bytes": 5000,
+      "sha256": "7c67cbc2e66f294f97495a516c1154d1262f483fbaf315b3fa0fd9f3a05a0de1",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/input_dispatch.py",
+      "bytes": 10957,
+      "sha256": "d6f31db8c2ea129783ca887844c392aea7a1d0278a782d2fcdde209e54f50b31",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/intake_dec29/check_liveview_playback_parity.py",
+      "bytes": 7778,
+      "sha256": "6ea4d15e760824b8b8789c07a208ff42f9ca0a5134e63150890fe1f39a32888e",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/intake_dec29/intake_gate02_runner.py",
+      "bytes": 46635,
+      "sha256": "ce4e4f9998daede18062a164221cb9bd452c155636c3c0ab8f055605bf78e09b",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/intake_dec29/README.md",
+      "bytes": 4999,
+      "sha256": "3daff5f163882280d6d6e59cbb35a1971696eb61a7bc5e686d7516e98f22668e",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/intake_dec29/test_intake_dec29.py",
+      "bytes": 23404,
+      "sha256": "8f2fa38445a36e0211eef99c8d82aa170f9ed9e11c8079421f07cc44ca7c7f06",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/intake_dec29/verify_real_arw_jpg_pair.py",
+      "bytes": 33006,
+      "sha256": "f7850e35f7a9d23363576073073fd797ac7a6779b7ff61d23b940aa77e71425b",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/integrated.py",
+      "bytes": 45453,
+      "sha256": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/lcd_fuzz.py",
+      "bytes": 20446,
+      "sha256": "ca04cb9f58083056c08720fa1a4179d5e3c3c8b9cf271e9a1603c726f00b82e4",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/MANIFEST.sha256",
+      "bytes": 15623,
+      "sha256": "01a91a934b83d61a444f3319c828e521d6f073acc8d3cd76dc0b3a852f4e173b",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/perf_s1.py",
+      "bytes": 28799,
+      "sha256": "3fba314173eb51456b526fc8ed720c10ac595cbc6a19216e607e22ae4dade252",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/perf_s5.py",
+      "bytes": 30442,
+      "sha256": "b088d98d71ba96449bad4f4c4f23fba3d646ab1c28a97d3ff0f9fe62fe5f0f98",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/perf_s5_patch1.py",
+      "bytes": 7114,
+      "sha256": "ff2c1e7a5885c09c9e00b5d27d6ad278e23a01f977ef8879a5396d5e2a86482b",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/perf_s5_patch2.py",
+      "bytes": 10832,
+      "sha256": "98a77aa2a7f97d33ef5d3e915fbd530461c5b9792ae9b27f381f4eb702372723",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/perf_s7.py",
+      "bytes": 22336,
+      "sha256": "ca77ae64d71cd802a46300ae0a0d737e625e7335af41f33b6cceb92221ad10c0",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/playback.py",
+      "bytes": 36262,
+      "sha256": "97628ac10b3d39f784d205c05c9734bdb0c5680f284837c0c065a40e3c715fa1",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/README.md",
+      "bytes": 43159,
+      "sha256": "85d976e5f05412308612073184c1de02784a5ce98884a18114d027730b034725",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/recovery_drill.py",
+      "bytes": 7917,
+      "sha256": "1517f828203580bfe2cc424897632112e609d3f43239fab4f6fe6599f6ffeebe",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/rollback_staging_verifier.py",
+      "bytes": 7048,
+      "sha256": "e1e3f8ae3316a29ebe98e69db99ccb04395586c8a1bb3b8ac597fede885173bb",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/run_tests.sh",
+      "bytes": 2755,
+      "sha256": "8d2ea160a929035223c69d636f80c3c2f5544c444514d62566e8ce0f02e55d03",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/shot_store.py",
+      "bytes": 86122,
+      "sha256": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/strict_json.py",
+      "bytes": 9047,
+      "sha256": "638bbd2708a3593c11aa40970f9d8a6ae4a59697734496666032cd3095d05677",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/old_g1/qa_probes_new_g1.py",
+      "bytes": 29573,
+      "sha256": "a5f537a30a1c5a1942c7fc778402a4363d2ae2493c5eafb406bce397de56a9fe",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/old_g1/qa_probes_v2_adapted.py",
+      "bytes": 40901,
+      "sha256": "285658da441fb01be4c55bcc4e5d95fe7186cdcbaaedd1e0ecfa9283f1f44221",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/old_g1/test_candidate_new.py",
+      "bytes": 10968,
+      "sha256": "1e6e48fa36f6d78ba5bdd7b254cac91fbfa06fc07dab7b9d056007827055e6dc",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/old_g1/test_json_fuzz.py",
+      "bytes": 8193,
+      "sha256": "55ba09eafeb71d3ab6ac158b016719e62d65ff25a8ae50f268aba76815edc525",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/old_g1/test_shot_store.py",
+      "bytes": 17997,
+      "sha256": "775fb64d5b6e18dd3e5543cffb779f7e30209a75a904085798ed4d697d3fb43a",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_app_core_contract.py",
+      "bytes": 9117,
+      "sha256": "d19eadb4e8d97f9a98c779f991cf6106b28b48a6d8782a64ada9b8160d6cad8b",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_critic_regression.py",
+      "bytes": 11422,
+      "sha256": "7301832b3ab11395acead5ef946ce122be07462123b011d2561547913fc3aaf2",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_critic_s0_patch.py",
+      "bytes": 10809,
+      "sha256": "7507dd1c529329e6b4f10158a1e13abf88a6e58bbb42a2af1d6e10340e8af1fc",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_critic_s0_patch2.py",
+      "bytes": 14332,
+      "sha256": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_event_soak_2000.py",
+      "bytes": 27883,
+      "sha256": "fcb95eb51b1e1c5c369ce609d2b9ba42c3a0aba1c65d942d7ff680c193ea133c",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_old_capture_adapted.py",
+      "bytes": 14588,
+      "sha256": "86f65fc4ec1d820f44cd58e39e6dadb0a94d094419923f35cdd7e90690c04b4a",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_old_lcd_adapted.py",
+      "bytes": 8918,
+      "sha256": "8d1f252ac05e73c48e7c55f5664eced13bffa837e07b9f506cbc2cd0d4289077",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s1_patch1.py",
+      "bytes": 10892,
+      "sha256": "82330e501313ed21430270d01ed3519b80d6181116325eee859e5e5f8b5df741",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s1_perf.py",
+      "bytes": 9550,
+      "sha256": "d4e864e998b5435805b6bf956b9389377ed325601dd9fe905f02fc75d884468b",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s2_3.py",
+      "bytes": 14446,
+      "sha256": "2a7fb097419e8babcefb5e5af0d1d2f183ab0ba56f20213974f7bfdf254a7442",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s2_builder.py",
+      "bytes": 17689,
+      "sha256": "204056490af8a50b512e704cd88a7384239409301e0550ad8065ca5756f5fd53",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s2_patch1.py",
+      "bytes": 20571,
+      "sha256": "58d682e0fff1559f9fa54a2bfeaed9ffac0e7bae74964377b4a0eea1d27a4d6d",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s2_patch2.py",
+      "bytes": 12863,
+      "sha256": "166474a9b5a1de2169b13a37da152ebe66f80a18ea02ec5bea77070107cbe88b",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s4.py",
+      "bytes": 9639,
+      "sha256": "c76b93b385522ceae5d04efd00e8c6d3456ade7c933e7058a64033ce575b070f",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s5.py",
+      "bytes": 8696,
+      "sha256": "36f6279aa333ebf7f725f2f6ab92228b7b8eaf593b5943f32206e40980bfd87f",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s5_patch1.py",
+      "bytes": 11376,
+      "sha256": "10e7d07e594ce8ff683bc3529e4683f673f7cd80b4019040bcb6fc35f035843d",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s5_patch2.py",
+      "bytes": 13816,
+      "sha256": "0500f90a6a17b4e422aa688c7d974dfdffd55a957e2d2e1e29a86a75b4b8c1ae",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s7.py",
+      "bytes": 16647,
+      "sha256": "c73d232154610d496c806b275277b3e51b819c7b9c38a07e070d72fb65cfd331",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s8a.py",
+      "bytes": 31645,
+      "sha256": "dd3f6906fa643c45162c45c06cc41d7c5e388e20d9ba26a4a487bacb28850672",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_s8b.py",
+      "bytes": 9139,
+      "sha256": "ca5bb4396e27500ee3edbd947adb9e2691fc013c7f9e1f7b58c1d2fdd063e5c7",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tests/test_staging_new.py",
+      "bytes": 28586,
+      "sha256": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tetra_fast.py",
+      "bytes": 11112,
+      "sha256": "569d22e9e67ab99ca7330be170a537480cb01f67f2cfbd7644807ad16a8463fb",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/tone_internal.py",
+      "bytes": 5173,
+      "sha256": "58a56347aa2ef4646eb7968e91a5d98a126c378309f8fae9f5d9c0b06af8adf2",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/test_rc1_s8_reconciliation.py",
+      "bytes": 13652,
+      "sha256": "0f1f67e05f5b089d5284d0558892696dadae38a4ee1c9e71cb936602b3ebf7a9",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/test_rc21_b7_multiprocess.py",
+      "bytes": 11162,
+      "sha256": "26b1431846943a12ce469afea536a8385ba26014aec6a2f060f8a1f14d6df402",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/test_rc21_hotfix_b7_integrated.py",
+      "bytes": 11243,
+      "sha256": "bb2ad88cdfc41838c20b81a95a626b87adfd30f8990227501aa910a0a22d33c7",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/test_rc21_hotfix_patch_auth.py",
+      "bytes": 8748,
+      "sha256": "45f5bdad55636d2a259686035da3eb98033dc6204ce534dee67be0788ed4feec",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/test_rc21_signoff_isolated.py",
+      "bytes": 6783,
+      "sha256": "9d3a727f867078432230b82ab5ab16dbeeba0599549c4a0dedec28960c7ca375",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/test_rc2_s8_safety.py",
+      "bytes": 22561,
+      "sha256": "a84c128b74024efb2ad0d8793db58c13dc704023239117abb6d9549ef9860ae7",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "s8_integration/tests/test_adapter_and_rollback.py",
+      "bytes": 4402,
+      "sha256": "a1a5789c00ab64a47e9fdcd2dcab6fbc38548b7ff0dea5aedecd6d13712641ee",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "SOURCE_MAP.md",
+      "bytes": 11388,
+      "sha256": "5205a3bb518141f851c94d78939185c4b4fd64c988cc3aa1986d757294f842a0",
+      "bundled_in_handover": true
+    },
+    {
+      "rel_path": "tools/hoang_dual_look_engine.py",
+      "bytes": 90715,
+      "sha256": "0c31921e70ef4cfdabe08b9d5684742ee69c9c943cda20f5c0da13cd69c33d05",
+      "bundled_in_handover": true
+    }
+  ],
+  "external_frozen_manifest": {
+    "rel_path": "frozen/FREEZE_SHA256SUMS.txt",
+    "bytes": 1724,
+    "sha256": "8f1db6948dffd377732d8095b2964333481d54308728cc1f9e1f21c6eb692a70",
+    "bundled_in_handover": true,
+    "note": "INCLUDED under William Owner Authorization (OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION). rc2_preflight.py runs READY (exit 0) out of the box.",
+    "bundled_path": "03_SOURCE_CODE/frozen/FREEZE_SHA256SUMS.txt"
+  },
+  "external_frozen_assets": [
+    {
+      "rel_path": "lut/CLEAR/jpeg_first_05/HOANG_CLEAR_v5_Commercial_JPEG_33.cube",
+      "sha256": "66272f588af42c2df550720f5743b195f37327822465f7d9242da323bdf0a1bf",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "lut/CLEAR/jpeg_first_05/HOANG_CLEAR_v5_Commercial_RAWMatch_33.cube",
+      "sha256": "8b10a2c30d9b85e73bfe94fb0f3479ff9232c7a089ccd67697ed9cc41bf47289",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Balanced_JPEG_33.cube",
+      "sha256": "e34eb3494c7ea4c95896781fa182f17ad08caec7b4d8d4793bb67f2409deca42",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Balanced_RAWMatch_33.cube",
+      "sha256": "701c38b2cc5bae83294db2f74f3ec9ff3ed7e285dfa2eb75d3005da953902f18",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Signature_JPEG_33.cube",
+      "sha256": "61f04fa70fc5d510b6669515beb42c6d1f9cc135c11f27f8d26ce2e2e57638a4",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Signature_RAWMatch_33.cube",
+      "sha256": "9dd07b5f3a15982b893d6c90f47cd907e0a038df18d0053b935d2c3b9a07d583",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/CLEAR_v5_Commercial_tables.json",
+      "sha256": "8d0e9e494af23b3652542195a61c1910854815325d61b778b770b91bdc7c246e",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/FL_v4_Balanced_tables.json",
+      "sha256": "1a7004f0b683cc5d54b27284466cb8f2fa43337de9b19cd4a2b99d92b2ecb8d4",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/FL_v4_Signature_tables.json",
+      "sha256": "73605f35230cffdcac6bea8aed152f7adeb50727a9f99abc580478f203a1b710",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/02_RAW_Match_XMP/HOANG_CLEAR_v5_Commercial_RAWMatch.xmp",
+      "sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/v5_candidates/HOANG_FL_v5_SoftFilm_JPEG_33.cube",
+      "sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/FL_v5_SoftFilm_a7c_203_tables.json",
+      "sha256": "52db48f9ee386d2f393be5b0a189d68c544532431c454de18d5e23629412b474",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    },
+    {
+      "rel_path": "frozen/FINAL_ACCEPTED_METRICS.json",
+      "sha256": "8891819414cc04e018af72d0bb634769df0f4ec01f0265f341a187a3d4631028",
+      "bundled_in_handover": true,
+      "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION"
+    }
+  ],
+  "owner_authorized_color_assets": {
+    "dir": "06_COLOR_ENGINE/color_assets",
+    "inventory_csv": "06_COLOR_ENGINE/color_assets/COLOR_ASSETS_INVENTORY.csv",
+    "inventory_csv_sha256": "cddb8c0c89722379eeffe79ccfdebde2040fa66a3ea72d44836f99624f3c4c8e",
+    "deduplicated_asset_count": 238,
+    "by_category": {
+      "bzlook": 2,
+      "color_science_docs": 134,
+      "color_tools": 31,
+      "luts_cube": 32,
+      "profiles_xmp": 39
+    },
+    "by_version_group": {
+      "CLEAR_v5": 16,
+      "HOANG_FL": 44,
+      "CLEAR_early_studies": 21,
+      "CLEAR_v6_candidate": 32,
+      "COLOR_SCIENCE_AND_TOOLS": 122,
+      "CLEAR_v5.1": 3
+    },
+    "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION",
+    "clear_v6_candidate_status": {
+      "integrated": true,
+      "replaces_golden_v5_v51": false,
+      "color_design_freeze": "ACTIVE",
+      "source_zips": {
+        "HOANG_A7C_CLEAR_V6_ACR_READY.zip": "1fdc153b30c7f8f382f7179c9b805271b80de04dab3bc5e97f4c30f1f2606168",
+        "HOANG_A7C_CLEAR_V6_LAB.zip": "9978a1794cb1bee16726c891fe39337cfdc171e5bb378a760f98b205adc3c0e4"
+      },
+      "added_assets": {
+        "profiles_xmp": 7,
+        "luts_cube": 3,
+        "color_tools": 6,
+        "color_science_docs": 16,
+        "duplicates_skipped_by_sha256": 3
+      },
+      "adobe_notes": "v6B_75 Amount 100 corresponds to v6B Amount 75 on accepted Adobe framework (no double attenuation); on first-time Lightroom import use direct Profile Browser selection to avoid XMP inheritance issues."
+    }
+  },
+  "muse_knowledge_transfer": {
+    "dir": "09_TEST_AND_ACCEPTANCE/muse_knowledge_transfer",
+    "source_archive": "HOANG_A7C_MUSE_KNOWLEDGE_TRANSFER.zip",
+    "source_archive_bytes": 397901,
+    "source_archive_sha256": "41047d5f3547dcf4e231835ac41f8f8ac6085f2a653e59a99d252763cbdf0e81",
+    "total_files": 102,
+    "status": "MERGED_AND_VERIFIED",
+    "offline_verdict": "PASS OFFLINE",
+    "residuals": [
+      "H-1",
+      "H-2",
+      "H-3",
+      "H-4"
+    ]
+  }
+}

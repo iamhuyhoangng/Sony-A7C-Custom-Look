@@ -1,0 +1,19 @@
+PASS    RC2-REG-A0
+PASS    RC2-REG-A0b
+PASS    RC2-REG-A10
+PASS    RC2-REG-A11
+PASS    RC2-REG-A12
+PASS    RC2-REG-A13
+PASS    RC2-REG-A14
+PASS    RC2-REG-A15
+PASS    RC2-REG-A16
+PASS    RC2-REG-B7
+PASS    RC2-REG-C4
+PASS    RC2-REG-C7
+PASS    RC2-REG-C11
+PASS    RC2-REG-C19
+PASS    RC2-REG-D2
+PASS    RC2-REG-D7
+PASS    RC2-REG-D8
+VERDICT PASS counts={'PASS': 17, 'FAIL': 0, 'ERROR': 0, 'BLOCKED': 0, 'executed': 17, 'total': 17} -> <qa_tmp>/evidence/regression17_result.json
+Locks: REAL CAMERA NO-GO, isp_sync_gate=0, body 0/18, freeze ACTIVE — PASS ở đây không mở GATE-02/body.

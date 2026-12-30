@@ -1,0 +1,154 @@
+{
+  "schema_version": "rc21-dependency-inventory-v1",
+  "delivery_option": "Option B: Distributable Pure-Python Source + Dependency Manifest + Preflight (Zero Private Assets Bundled)",
+  "governance_locks": {
+    "color_design_freeze": "ACTIVE",
+    "firmware_engineering": "FROZEN",
+    "real_camera_deployment": "NO-GO",
+    "isp_sync_gate": 0,
+    "body_verified": "0/18",
+    "yichen": "HIBERNATED",
+    "gate_02": "NO-GO"
+  },
+  "python_runtime": {
+    "min_version": "3.10",
+    "tested_version": "3.12.10",
+    "required_packages": [
+      {
+        "import_name": "numpy",
+        "pip_name": "numpy",
+        "tested_version": "2.5.4"
+      },
+      {
+        "import_name": "PIL",
+        "pip_name": "Pillow",
+        "tested_version": "13.0.0"
+      },
+      {
+        "import_name": "pytest",
+        "pip_name": "pytest",
+        "tested_version": "9.2.0"
+      }
+    ],
+    "optional_packages": [
+      {
+        "import_name": "psutil",
+        "pip_name": "psutil",
+        "tested_version": "7.2.2",
+        "purpose": "Windows RSS/PeakWSet benchmark telemetry"
+      }
+    ]
+  },
+  "distributable_files": [
+    {
+      "rel_path": "app/core.py",
+      "bundled_in_zip": true,
+      "role": "Read-only core .cube LUT parser/math reused by simulator & S8 adapter (unmodified)",
+      "bytes": 57553,
+      "sha256": "7eebd725e455999ffddc6a11c2cc9d126f62b91c774f327baac0abff209ad774"
+    },
+    {
+      "rel_path": "tools/hoang_dual_look_engine.py",
+      "bundled_in_zip": true,
+      "role": "Read-only dual-look engine reused by simulator color pipeline (unmodified)",
+      "bytes": 90715,
+      "sha256": "0c31921e70ef4cfdabe08b9d5684742ee69c9c943cda20f5c0da13cd69c33d05"
+    },
+    {
+      "rel_path": "s8_integration/staging_164_manifest.json",
+      "bundled_in_zip": true,
+      "role": "Immutable Golden 164-entry S8 staging manifest (JSON, LF)",
+      "bytes": 17214,
+      "sha256": "5d5d4931aa0f98abfddf51e3fa375bedcb7c79fc9fe7a97e49c1fe45c561bc92"
+    },
+    {
+      "rel_path": "s8_integration/staging_integrated/MANIFEST.sha256",
+      "bundled_in_zip": true,
+      "role": "Immutable Golden 164-entry S8 staging manifest (SHA-256 text, LF)",
+      "bytes": 15623,
+      "sha256": "01a91a934b83d61a444f3319c828e521d6f073acc8d3cd76dc0b3a852f4e173b"
+    },
+    {
+      "rel_path": "s8_integration/CANDIDATE_APPLIED_MANIFEST.json",
+      "manifest_sha256": "e6360d25ce346850103b370ee8be1537e8f86ea970628df5eb007f9f1ee56962",
+      "bundled_in_zip": true,
+      "role": "RC2.1 Candidate Applied Manifest linked to immutable golden S8, declaring the 5 intentional RC1 Windows portable_lock patches and exact LF raw SHA-256 for all 54 applied files",
+      "bytes": 8149,
+      "sha256": "f5c561c3b12bfc7f23cfde0208378d46afb1cbe57702f04f3d490745af78e0a2"
+    }
+  ],
+  "external_frozen_manifest": {
+    "rel_path": "frozen/FREEZE_SHA256SUMS.txt",
+    "bytes": 1724,
+    "sha256": "8f1db6948dffd377732d8095b2964333481d54308728cc1f9e1f21c6eb692a70",
+    "bundled_in_zip": false,
+    "option_b_declaration": "External frozen LUT/XMP/table assets (13 files) are intentionally NOT bundled in the standalone public audit ZIP per Option B. Standalone ZIP preflight exits with structured BLOCKED (exit code 2) when --frozen-dir is omitted, and passes 13/13 SHA-256 verification when supplied via --frozen-dir."
+  },
+  "external_frozen_assets": [
+    {
+      "rel_path": "lut/CLEAR/jpeg_first_05/HOANG_CLEAR_v5_Commercial_JPEG_33.cube",
+      "sha256": "66272f588af42c2df550720f5743b195f37327822465f7d9242da323bdf0a1bf",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "lut/CLEAR/jpeg_first_05/HOANG_CLEAR_v5_Commercial_RAWMatch_33.cube",
+      "sha256": "8b10a2c30d9b85e73bfe94fb0f3479ff9232c7a089ccd67697ed9cc41bf47289",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Balanced_JPEG_33.cube",
+      "sha256": "e34eb3494c7ea4c95896781fa182f17ad08caec7b4d8d4793bb67f2409deca42",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Balanced_RAWMatch_33.cube",
+      "sha256": "701c38b2cc5bae83294db2f74f3ec9ff3ed7e285dfa2eb75d3005da953902f18",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Signature_JPEG_33.cube",
+      "sha256": "61f04fa70fc5d510b6669515beb42c6d1f9cc135c11f27f8d26ce2e2e57638a4",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Signature_RAWMatch_33.cube",
+      "sha256": "9dd07b5f3a15982b893d6c90f47cd907e0a038df18d0053b935d2c3b9a07d583",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/CLEAR_v5_Commercial_tables.json",
+      "sha256": "8d0e9e494af23b3652542195a61c1910854815325d61b778b770b91bdc7c246e",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/FL_v4_Balanced_tables.json",
+      "sha256": "1a7004f0b683cc5d54b27284466cb8f2fa43337de9b19cd4a2b99d92b2ecb8d4",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/FL_v4_Signature_tables.json",
+      "sha256": "73605f35230cffdcac6bea8aed152f7adeb50727a9f99abc580478f203a1b710",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/02_RAW_Match_XMP/HOANG_CLEAR_v5_Commercial_RAWMatch.xmp",
+      "sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "lut/FL_INSPIRED/v5_candidates/HOANG_FL_v5_SoftFilm_JPEG_33.cube",
+      "sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "frozen/bionz_x_a7c203_sim/FL_v5_SoftFilm_a7c_203_tables.json",
+      "sha256": "52db48f9ee386d2f393be5b0a189d68c544532431c454de18d5e23629412b474",
+      "bundled_in_zip": false
+    },
+    {
+      "rel_path": "frozen/FINAL_ACCEPTED_METRICS.json",
+      "sha256": "8891819414cc04e018af72d0bb634769df0f4ec01f0265f341a187a3d4631028",
+      "bundled_in_zip": false
+    }
+  ]
+}

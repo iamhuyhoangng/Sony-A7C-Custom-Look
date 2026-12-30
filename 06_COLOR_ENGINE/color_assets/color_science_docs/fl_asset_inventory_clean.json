@@ -1,0 +1,367 @@
+{
+  "schema_version": "phase17d-fl-asset-inventory/1.0",
+  "generated_at_utc": "2026-12-21T15:09:27.692013+00:00",
+  "total_assets": 56,
+  "source_cube_for_phase17d_xmp": {
+    "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\outputs\\Sony-A7C-Custom-Look\\lut\\FL_INSPIRED\\v5_candidates\\HOANG_FL_v5_SoftFilm_JPEG_33.cube",
+    "sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395"
+  },
+  "new_fl_raw_xmp": {
+    "out_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE17D_COLOR_PIPELINE\\profiles\\HOANG_FL_v5_SoftFilm_RAW.xmp",
+    "size": 32,
+    "source_size": 33,
+    "encoded_size": 32,
+    "resampled": true,
+    "gamut": 1,
+    "camera_profile": "Camera Portrait",
+    "camera_model_restriction": "Sony ILCE-7C",
+    "supports_scene_referred": true,
+    "supports_output_referred": false,
+    "uuid": "B953DDD699CD50D48BCDA28A39D45B1B",
+    "raw_bytes_len": 196652,
+    "z85_len": 218603,
+    "xmp_sha256": "c92c60780536fadc034c44485dacd429fcf80f323225396a64d96d16b750f4b3",
+    "name": "HOANG FL-inspired Soft Film",
+    "short_name": "FL-insp SoftFilm",
+    "group": "HOANG Creative Look",
+    "official_sony_fl_claim": false
+  },
+  "assets": [
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/docs/PHASE14_FL_V5_STUDY.md",
+      "size_bytes": 8768,
+      "sha256": "e866377491b3722fdc6225a2952cd1f0b5f630d3012af754d68f7d268a7cf66b",
+      "role": "docs_or_viewer"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/frozen/bionz_x_a7c203_sim/FL_v5_SoftFilm_a7c_203_tables.json",
+      "size_bytes": 16500,
+      "sha256": "52db48f9ee386d2f393be5b0a189d68c544532431c454de18d5e23629412b474",
+      "role": "frozen_bionz_x_tables"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOK_PC_v1.0/03_Frozen_LUTs_Reference/HOANG_FL_v5_SoftFilm_JPEG_33.cube",
+      "size_bytes": 1078378,
+      "sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395",
+      "role": "pc_app_frozen_ref_copy"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Lightroom_Profiles/HOANG_FL_Inspired_Study02_17_CTRL.xmp",
+      "size_bytes": 35395,
+      "sha256": "3b0454754ee9aa26758131402ee14aa43ab069e12c125b2571ac92a41be7c7a8",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Lightroom_Profiles/HOANG_FL_Inspired_Study02_FIXED.xmp",
+      "size_bytes": 224598,
+      "sha256": "b2e18a92408f860dcf1af92bfdc9a4d7b3d372d14ac31ad3c0b04fe8957aaf65",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/JPEG_sRGB/HOANG_FL_Inspired_03_Balanced_JPEG.xmp",
+      "size_bytes": 224433,
+      "sha256": "b38be51684733078e32b0cc5cc4dd30d96f79951f6d6c66f8ca4ec6bfe51f6d5",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/JPEG_sRGB/HOANG_FL_Inspired_03_Signature_JPEG.xmp",
+      "size_bytes": 227279,
+      "sha256": "f18841ca3ee2c4ba8ca17480be34b688b1fbcbd8e10f02da4c4109590cb8ac6c",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/JPEG_sRGB/HOANG_FL_Inspired_03_Subtle_JPEG.xmp",
+      "size_bytes": 217886,
+      "sha256": "b68ec8bc30700679b45b16c58b9fbff31b1c5d63723262c2550912d944639826",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/Photoshop_LUTs_33/HOANG_FL_inspired_study_03_Balanced_sRGB_33.cube",
+      "size_bytes": 1078390,
+      "sha256": "9df95163554f98bc792cee26cd293a76d6e16f138237a0d38fb80ce139fc0001",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/Photoshop_LUTs_33/HOANG_FL_inspired_study_03_Signature_sRGB_33.cube",
+      "size_bytes": 1078392,
+      "sha256": "ab8f705637459070d5889d20c2f6e5e0b2f7534a597395b10c451b0b148db51a",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/Photoshop_LUTs_33/HOANG_FL_inspired_study_03_Subtle_sRGB_33.cube",
+      "size_bytes": 1078386,
+      "sha256": "65bdf4de06fc36079cfb25da640b2a00ae3e738964387874ae82225025c12835",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/RAW_Sony_A7C/HOANG_FL_Inspired_03_Balanced_RAW.xmp",
+      "size_bytes": 224501,
+      "sha256": "0aa3d30b94d2e6d06d0af1764b76601f6572cf6aa2603fea669a7b6e73af22a1",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/RAW_Sony_A7C/HOANG_FL_Inspired_03_Signature_RAW.xmp",
+      "size_bytes": 227347,
+      "sha256": "f2c0fd58e8f5e53ec0442e1e53b414c49255bf603d8af2fdfa0bb43dcc1944b2",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase11_Candidates/RAW_Sony_A7C/HOANG_FL_Inspired_03_Subtle_RAW.xmp",
+      "size_bytes": 217954,
+      "sha256": "d81fc74089da73c5460325bd902c480722f5c9893159d44509e25a3b780eb12c",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/01_JPEG_First_XMP/HOANG_FL_Inspired_v4_Balanced_JPEG.xmp",
+      "size_bytes": 228198,
+      "sha256": "a70c1820096f4417e38851c664ef892b0ac4a31bf326ddeca14566a0dfc3f646",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/01_JPEG_First_XMP/HOANG_FL_Inspired_v4_Commercial_JPEG.xmp",
+      "size_bytes": 225678,
+      "sha256": "f986c615de9d29cfa9536f151cf3ee6e9a1b365cdf99e076b822f7168f3aced3",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/01_JPEG_First_XMP/HOANG_FL_Inspired_v4_Signature_JPEG.xmp",
+      "size_bytes": 229948,
+      "sha256": "eb6939bff1e82eb23b8c9bf09ff0a0797d76fd20bd157a6f23c00ecc5075b30a",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/02_RAW_Match_XMP/HOANG_FL_Inspired_v4_Balanced_RAWMatch.xmp",
+      "size_bytes": 227764,
+      "sha256": "78689038ac1c97b3aa280859da9f36bd7e7c30357fb1a232a12d1cb66098bc0b",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/02_RAW_Match_XMP/HOANG_FL_Inspired_v4_Commercial_RAWMatch.xmp",
+      "size_bytes": 225495,
+      "sha256": "f9b9e00ecdc70d4f4dc11572d623951ea1f54ecc62feef6d3362375b1f190e7d",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/02_RAW_Match_XMP/HOANG_FL_Inspired_v4_Signature_RAWMatch.xmp",
+      "size_bytes": 229581,
+      "sha256": "d3f2d28efedf9c55e25ee92b222bb5ddd4b871b254c8b794d1c4e123bb695375",
+      "role": "legacy_fl_xmp"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/03_Photoshop_ACR_LUTs_33/HOANG_FL_inspired_v4_Balanced_JPEG_33.cube",
+      "size_bytes": 1078382,
+      "sha256": "e34eb3494c7ea4c95896781fa182f17ad08caec7b4d8d4793bb67f2409deca42",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/03_Photoshop_ACR_LUTs_33/HOANG_FL_inspired_v4_Balanced_RAWMatch_33.cube",
+      "size_bytes": 1078390,
+      "sha256": "701c38b2cc5bae83294db2f74f3ec9ff3ed7e285dfa2eb75d3005da953902f18",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/03_Photoshop_ACR_LUTs_33/HOANG_FL_inspired_v4_Commercial_JPEG_33.cube",
+      "size_bytes": 1078386,
+      "sha256": "cbe41a06d9ffb435b5297df3613f9bdf7665c719c55198c485f8e48aafb7c690",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/03_Photoshop_ACR_LUTs_33/HOANG_FL_inspired_v4_Commercial_RAWMatch_33.cube",
+      "size_bytes": 1078394,
+      "sha256": "faa8178d53969d9421bff912cd28e0198240e6596a425a9080c74e47f6a60d10",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/03_Photoshop_ACR_LUTs_33/HOANG_FL_inspired_v4_Signature_JPEG_33.cube",
+      "size_bytes": 1078384,
+      "sha256": "61f04fa70fc5d510b6669515beb42c6d1f9cc135c11f27f8d26ce2e2e57638a4",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Phase12_JPEG_First/03_Photoshop_ACR_LUTs_33/HOANG_FL_inspired_v4_Signature_RAWMatch_33.cube",
+      "size_bytes": 1078392,
+      "sha256": "9dd07b5f3a15982b893d6c90f47cd907e0a038df18d0053b935d2c3b9a07d583",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/HOANG_CREATIVE_LOOKS/Photoshop_LUTs_33/HOANG_FL_inspired_study_02_sRGB_33.cube",
+      "size_bytes": 1078426,
+      "sha256": "00834c8fdc021634cb7dbdcc6a1e42535dfd9ffc912412e17cc737f6fabd5c1b",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/candidates_03/HOANG_FL_inspired_study_03_Balanced_sRGB_33.cube",
+      "size_bytes": 1078390,
+      "sha256": "9df95163554f98bc792cee26cd293a76d6e16f138237a0d38fb80ce139fc0001",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/candidates_03/HOANG_FL_inspired_study_03_Signature_sRGB_33.cube",
+      "size_bytes": 1078392,
+      "sha256": "ab8f705637459070d5889d20c2f6e5e0b2f7534a597395b10c451b0b148db51a",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/candidates_03/HOANG_FL_inspired_study_03_Subtle_sRGB_33.cube",
+      "size_bytes": 1078386,
+      "sha256": "65bdf4de06fc36079cfb25da640b2a00ae3e738964387874ae82225025c12835",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/HOANG_FL_inspired_research_01_sRGB.cube",
+      "size_bytes": 147597,
+      "sha256": "668a995236425353006f30b530d83072af2b7c69c6c35b0442672cccd7c0d34e",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/HOANG_FL_inspired_study_02_sRGB.cube",
+      "size_bytes": 147706,
+      "sha256": "ee040ce7a211c8fae5f507ba7c2f3cd0b36ad8332aa5c321f98a969913c5bf50",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/HOANG_FL_inspired_study_02_sRGB_33.cube",
+      "size_bytes": 1078426,
+      "sha256": "00834c8fdc021634cb7dbdcc6a1e42535dfd9ffc912412e17cc737f6fabd5c1b",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Balanced_JPEG_33.cube",
+      "size_bytes": 1078382,
+      "sha256": "e34eb3494c7ea4c95896781fa182f17ad08caec7b4d8d4793bb67f2409deca42",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Balanced_RAWMatch_33.cube",
+      "size_bytes": 1078390,
+      "sha256": "701c38b2cc5bae83294db2f74f3ec9ff3ed7e285dfa2eb75d3005da953902f18",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Commercial_JPEG_33.cube",
+      "size_bytes": 1078386,
+      "sha256": "cbe41a06d9ffb435b5297df3613f9bdf7665c719c55198c485f8e48aafb7c690",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Commercial_RAWMatch_33.cube",
+      "size_bytes": 1078394,
+      "sha256": "faa8178d53969d9421bff912cd28e0198240e6596a425a9080c74e47f6a60d10",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Signature_JPEG_33.cube",
+      "size_bytes": 1078384,
+      "sha256": "61f04fa70fc5d510b6669515beb42c6d1f9cc135c11f27f8d26ce2e2e57638a4",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/jpeg_first_04/HOANG_FL_inspired_v4_Signature_RAWMatch_33.cube",
+      "size_bytes": 1078392,
+      "sha256": "9dd07b5f3a15982b893d6c90f47cd907e0a038df18d0053b935d2c3b9a07d583",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/v5_candidates/HOANG_FL_v5_NostalgicFilm_JPEG_33.cube",
+      "size_bytes": 1078388,
+      "sha256": "bc8ae70004a8b8edae0f2054133d2fefd7c42ae4cb040db0489d35f13c8d469c",
+      "role": "fl_v5_other_candidate"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/v5_candidates/HOANG_FL_v5_SoftFilm_JPEG_33.cube",
+      "size_bytes": 1078378,
+      "sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395",
+      "role": "frozen_fl_v5_softfilm_cube"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/lut/FL_INSPIRED/v5_candidates/HOANG_FL_v5_SonyFLRef_JPEG_33.cube",
+      "size_bytes": 1078380,
+      "sha256": "c01188da2f1fe09270cb99a165e51b304595e7e6ef866189ff324e155e30c4a2",
+      "role": "fl_v5_other_candidate"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/offline-builds/a7c_203_experimental/HOANG_FL_INSPIRED_A7C203_EXPERIMENTAL.mod",
+      "size_bytes": 7264,
+      "sha256": "a85967df2cb5d2ef2cde0dfcdfaf657f766991708f6bf4d91b085f320dae2c18",
+      "role": "experimental_mod_quarantined_do_not_use"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/offline-builds/a7c_203_experimental/HOANG_FL_INSPIRED_A7C203_tables.json",
+      "size_bytes": 30906,
+      "sha256": "42742c3210997305b1ca1b32fd9cac77f8e50b2757d83041388a615121f52e3a",
+      "role": "other"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/tests/test_phase14_fl_v5.py",
+      "size_bytes": 9125,
+      "sha256": "e3aa93ea1e2a724ab11bec00930e6f6420ae7136c236fa917f55cb4e4587abe4",
+      "role": "code_or_test"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/tools/build_phase14_fl_v5_gallery.py",
+      "size_bytes": 45417,
+      "sha256": "329d7d80137bb2605e1f343ce9e3cb0f41ebd6331fd379e61a041236641e921a",
+      "role": "code_or_test"
+    },
+    {
+      "rel_path": "outputs/Sony-A7C-Custom-Look/tools/phase14_fl_v5_engine.py",
+      "size_bytes": 36145,
+      "sha256": "06de7abc09d053837d1f5b1ba45f24dec3ee98458e9160895953068165615329",
+      "role": "code_or_test"
+    },
+    {
+      "rel_path": "work/phase15-bzlook-trial/fl_tables.json",
+      "size_bytes": 31136,
+      "sha256": "e7e461d59288d3d31465095bad121aad59740bceea6570228c5094578b91e909",
+      "role": "other"
+    },
+    {
+      "rel_path": "work/phase15-bzlook-trial/inputs/HOANG_FL_v5_SoftFilm_JPEG_33.cube",
+      "size_bytes": 1078378,
+      "sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395",
+      "role": "legacy_fl_cube"
+    },
+    {
+      "rel_path": "work/phase15-bzlook-trial/presets/hoang_fl_v5_softfilm.bzlook",
+      "size_bytes": 445473,
+      "sha256": "5d339c8279e346795a96bda7e729c372b154056d869c29955ab8a94d2d074921",
+      "role": "bzlook_trial_preset"
+    },
+    {
+      "rel_path": "work/REVIEW_PHASE14_FL_V5/isp_tables/FL_v4_Balanced_a7c_203_tables.json",
+      "size_bytes": 16551,
+      "sha256": "cee4b4c79e004a3b537a45e31c6e6d7752a3ce21fad28cc1a441a1a4c0ec4ca9",
+      "role": "other"
+    },
+    {
+      "rel_path": "work/REVIEW_PHASE14_FL_V5/isp_tables/FL_v5_NostalgicFilm_a7c_203_tables.json",
+      "size_bytes": 16600,
+      "sha256": "cba6a0e8aabba672c1908d229e7d6971ead50a0e929c4f215632277dfbef8a71",
+      "role": "other"
+    },
+    {
+      "rel_path": "work/REVIEW_PHASE14_FL_V5/isp_tables/FL_v5_SoftFilm_a7c_203_tables.json",
+      "size_bytes": 16500,
+      "sha256": "52db48f9ee386d2f393be5b0a189d68c544532431c454de18d5e23629412b474",
+      "role": "other"
+    },
+    {
+      "rel_path": "work/REVIEW_PHASE14_FL_V5/isp_tables/FL_v5_SonyFLRef_a7c_203_tables.json",
+      "size_bytes": 16484,
+      "sha256": "e81d589c0de98838268c35c573360f4525e7f4df85239dd22e2f8218d30a51a2",
+      "role": "other"
+    },
+    {
+      "rel_path": "work/REVIEW_PHASE14_FL_V5/phase14_fl_v5_metrics.json",
+      "size_bytes": 487063,
+      "sha256": "ef2579195a6cf33e280970059ad6ca153bc499fae800d6c0093d6bf18da86970",
+      "role": "other"
+    },
+    {
+      "rel_path": "work/PHASE17D_COLOR_PIPELINE/profiles/HOANG_FL_v5_SoftFilm_RAW.xmp",
+      "size_bytes": 220573,
+      "sha256": "c92c60780536fadc034c44485dacd429fcf80f323225396a64d96d16b750f4b3",
+      "role": "phase17d_new_fl_v5_softfilm_raw_xmp"
+    }
+  ]
+}

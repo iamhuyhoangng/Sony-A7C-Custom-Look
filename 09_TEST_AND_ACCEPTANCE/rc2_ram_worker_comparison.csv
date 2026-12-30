@@ -1,0 +1,9 @@
+workers,strip_rows,tone,sample_count,render_median_ms,e2e_disk_to_jpeg_median_ms,e2e_disk_to_jpeg_p95_ms,rss_end_mb_windows_only,peak_wset_mb_windows_only,output_sha256,pixel_mae_vs_1w,pixel_max_diff_vs_1w,ram_note
+1,32,OFF,3,12829.863,13581.794,13913.257,48.54,411.23,b2234a31c92b7464c5df80e77e473831f0d989332dcf0c1fd0e6e96c4d597bc0,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)
+2,32,OFF,3,6334.817,6981.134,7735.223,47.01,444.07,b2234a31c92b7464c5df80e77e473831f0d989332dcf0c1fd0e6e96c4d597bc0,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)
+4,32,OFF,3,3510.752,3991.543,5209.203,50.38,504.21,b2234a31c92b7464c5df80e77e473831f0d989332dcf0c1fd0e6e96c4d597bc0,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)
+4,64,OFF,3,4069.704,4708.68,5601.581,48.97,632.52,b2234a31c92b7464c5df80e77e473831f0d989332dcf0c1fd0e6e96c4d597bc0,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)
+1,32,ON,3,17817.866,18609.534,18898.83,53.89,414.22,df90fa944361a47d9e5e47f98ea3e4b3081d6c3c2dc3b1a343eead7cca45061c,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)
+2,32,ON,3,10333.866,11137.731,11139.149,52.23,441.41,df90fa944361a47d9e5e47f98ea3e4b3081d6c3c2dc3b1a343eead7cca45061c,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)
+4,32,ON,3,5864.996,6531.591,7076.142,43.61,504.75,df90fa944361a47d9e5e47f98ea3e4b3081d6c3c2dc3b1a343eead7cca45061c,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)
+4,64,ON,3,6439.661,7103.945,7566.544,47.36,634.96,df90fa944361a47d9e5e47f98ea3e4b3081d6c3c2dc3b1a343eead7cca45061c,0.0,0,Windows-only RSS/PeakWSet (!= BIONZ X RAM)

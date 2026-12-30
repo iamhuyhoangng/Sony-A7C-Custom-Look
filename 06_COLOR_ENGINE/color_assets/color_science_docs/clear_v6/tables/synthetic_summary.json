@@ -1,0 +1,286 @@
+{
+ "verify": {
+  "v5": {
+   "gray_max_abs_a": 1.6666666158293708e-05,
+   "gray_max_abs_b": 6.666666463317483e-06,
+   "black": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "white": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "finite": true,
+   "range": [
+    0.0,
+    1.0
+   ],
+   "own_channel_mono_violations": 0,
+   "worst_own_step": 0,
+   "max_neighbor_delta": 0.07117220000000002,
+   "clipped_nodes": 1551
+  },
+  "v6A": {
+   "gray_max_abs_a": 1.6666666158293708e-05,
+   "gray_max_abs_b": 6.666666463317483e-06,
+   "black": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "white": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "finite": true,
+   "range": [
+    0.0,
+    1.0
+   ],
+   "own_channel_mono_violations": 0,
+   "worst_own_step": 0,
+   "max_neighbor_delta": 0.057798775372402356,
+   "clipped_nodes": 150
+  },
+  "v6B": {
+   "gray_max_abs_a": 1.6666666158293708e-05,
+   "gray_max_abs_b": 6.666666463317483e-06,
+   "black": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "white": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "finite": true,
+   "range": [
+    0.0,
+    1.0
+   ],
+   "own_channel_mono_violations": 0,
+   "worst_own_step": 0,
+   "max_neighbor_delta": 0.05673883071014074,
+   "clipped_nodes": 163
+  },
+  "v6C": {
+   "gray_max_abs_a": 1.6666666158293708e-05,
+   "gray_max_abs_b": 6.666666463317483e-06,
+   "black": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "white": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "finite": true,
+   "range": [
+    0.0,
+    1.0
+   ],
+   "own_channel_mono_violations": 0,
+   "worst_own_step": 0,
+   "max_neighbor_delta": 0.05682235639520333,
+   "clipped_nodes": 175
+  }
+ },
+ "anatomy": [
+  {
+   "band": "green 110-170",
+   "nodes": 9374,
+   "dC_mean": 6.97,
+   "dC_p90": 16.01,
+   "dC_max": 21.4,
+   "da_mean": -9.51,
+   "db_mean": 1.14,
+   "db_min": -7.91
+  },
+  {
+   "band": "green 110-170 C>35",
+   "nodes": 8299,
+   "dC_mean": 7.25,
+   "dC_p90": 16.48,
+   "dC_max": 21.4,
+   "da_mean": -10.0,
+   "db_mean": 1.11,
+   "db_min": -7.91
+  },
+  {
+   "band": "cyan-green 170-205",
+   "nodes": 1759,
+   "dC_mean": 2.07,
+   "dC_p90": 4.64,
+   "dC_max": 6.6,
+   "da_mean": -2.13,
+   "db_mean": -0.77,
+   "db_min": -6.06
+  },
+  {
+   "band": "cyan-green 170-205 C>35",
+   "nodes": 1058,
+   "dC_mean": 1.52,
+   "dC_p90": 3.62,
+   "dC_max": 6.42,
+   "da_mean": -1.63,
+   "db_mean": -1.08,
+   "db_min": -6.06
+  },
+  {
+   "band": "cyan/blue 205-270",
+   "nodes": 2636,
+   "dC_mean": 1.51,
+   "dC_p90": 5.0,
+   "dC_max": 11.71,
+   "da_mean": -5.33,
+   "db_mean": 0.07,
+   "db_min": -11.8
+  },
+  {
+   "band": "cyan/blue 205-270 C>35",
+   "nodes": 1217,
+   "dC_mean": -0.41,
+   "dC_p90": 3.26,
+   "dC_max": 9.84,
+   "da_mean": -7.82,
+   "db_mean": 2.47,
+   "db_min": -10.13
+  },
+  {
+   "band": "blue/violet 270-320",
+   "nodes": 6363,
+   "dC_mean": 7.36,
+   "dC_p90": 18.53,
+   "dC_max": 26.7,
+   "da_mean": 2.58,
+   "db_mean": -6.55,
+   "db_min": -24.97
+  },
+  {
+   "band": "blue/violet 270-320 C>35",
+   "nodes": 5704,
+   "dC_mean": 7.41,
+   "dC_p90": 19.02,
+   "dC_max": 26.7,
+   "da_mean": 2.72,
+   "db_mean": -6.54,
+   "db_min": -24.97
+  },
+  {
+   "band": "magenta/purple 320-360",
+   "nodes": 4886,
+   "dC_mean": 11.96,
+   "dC_p90": 19.8,
+   "dC_max": 24.59,
+   "da_mean": 9.45,
+   "db_mean": -8.88,
+   "db_min": -23.97
+  },
+  {
+   "band": "magenta/purple 320-360 C>35",
+   "nodes": 4369,
+   "dC_mean": 12.48,
+   "dC_p90": 20.05,
+   "dC_max": 24.59,
+   "da_mean": 9.78,
+   "db_mean": -9.51,
+   "db_min": -23.97
+  },
+  {
+   "band": "red/skin 0-70",
+   "nodes": 5013,
+   "dC_mean": 6.97,
+   "dC_p90": 16.1,
+   "dC_max": 20.93,
+   "da_mean": 7.1,
+   "db_mean": 1.78,
+   "db_min": -14.07
+  },
+  {
+   "band": "red/skin 0-70 C>35",
+   "nodes": 4163,
+   "dC_mean": 7.38,
+   "dC_p90": 16.65,
+   "dC_max": 20.93,
+   "da_mean": 7.31,
+   "db_mean": 2.18,
+   "db_min": -14.07
+  },
+  {
+   "band": "low-mid chroma L20-40",
+   "nodes": 1407,
+   "dC_mean": 5.44,
+   "dC_p90": 11.62,
+   "dC_max": 19.28,
+   "da_mean": 1.04,
+   "db_mean": -0.95,
+   "db_min": -18.91
+  },
+  {
+   "band": "low-mid chroma L40-60",
+   "nodes": 2036,
+   "dC_mean": 6.48,
+   "dC_p90": 13.38,
+   "dC_max": 19.48,
+   "da_mean": -0.14,
+   "db_mean": -1.93,
+   "db_min": -19.43
+  },
+  {
+   "band": "low-mid chroma L60-80",
+   "nodes": 2276,
+   "dC_mean": 2.53,
+   "dC_p90": 6.46,
+   "dC_max": 14.64,
+   "da_mean": -1.9,
+   "db_mean": -0.89,
+   "db_min": -10.59
+  }
+ ],
+ "scene": [
+  {
+   "lut": "v5",
+   "weighted_dE00_vs_input": 5.07,
+   "weighted_dE00_vs_v5": 0.0,
+   "warm_chroma_retention_pct": 100.0,
+   "pine_chroma_retention_pct": 100.0,
+   "skin_da": 2.01,
+   "skin_db": -2.08
+  },
+  {
+   "lut": "v6A",
+   "weighted_dE00_vs_input": 4.62,
+   "weighted_dE00_vs_v5": 1.01,
+   "warm_chroma_retention_pct": 102.0,
+   "pine_chroma_retention_pct": 85.5,
+   "skin_da": 1.03,
+   "skin_db": -1.09
+  },
+  {
+   "lut": "v6B",
+   "weighted_dE00_vs_input": 4.34,
+   "weighted_dE00_vs_v5": 1.77,
+   "warm_chroma_retention_pct": 103.8,
+   "pine_chroma_retention_pct": 76.9,
+   "skin_da": 0.33,
+   "skin_db": -0.38
+  },
+  {
+   "lut": "v6C",
+   "weighted_dE00_vs_input": 4.33,
+   "weighted_dE00_vs_v5": 1.8,
+   "warm_chroma_retention_pct": 103.5,
+   "pine_chroma_retention_pct": 76.8,
+   "skin_da": 0.18,
+   "skin_db": -0.45
+  }
+ ]
+}

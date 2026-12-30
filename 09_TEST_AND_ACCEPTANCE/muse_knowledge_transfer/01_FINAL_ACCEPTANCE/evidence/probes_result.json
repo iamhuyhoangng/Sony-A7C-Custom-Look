@@ -1,0 +1,461 @@
+{
+  "zip": {
+    "size": 4133794,
+    "sha256": "e80ef33386600bc21aece8aed89639adbad40c2045098c0b58f70ca98600d4ee",
+    "entries": 126,
+    "testzip": null,
+    "duplicates": 0,
+    "traversal": [],
+    "symlinks": [],
+    "crc_ok": 126,
+    "extensions": {
+      ".py": 85,
+      ".mp4": 1,
+      ".png": 11,
+      ".md": 11,
+      ".csv": 2,
+      ".txt": 8,
+      ".json": 4,
+      ".diff": 2,
+      ".sha256": 1,
+      ".sh": 1
+    }
+  },
+  "manifest": {
+    "entries": 125,
+    "ok": 125,
+    "mismatch": [],
+    "extra_on_disk": [
+      "MANIFEST_SHA256.txt"
+    ],
+    "missing": []
+  },
+  "source_file_counts": {
+    "py": 85,
+    "py_json_sh_sha256": 91,
+    "non_media_non_doc": 91
+  },
+  "has_git": false,
+  "checkpoint_table": {
+    "rows": 14,
+    "match": 14,
+    "detail": [
+      {
+        "path": "s8_integration/portable_lock.py",
+        "claimed_bytes": 15554,
+        "disk_bytes": 15554,
+        "claimed_sha256": "c46fd3c1599d6aceeb1e77bb962d4063272f7d6f6b6bc0e815a014b84009586f",
+        "disk_sha256": "c46fd3c1599d6aceeb1e77bb962d4063272f7d6f6b6bc0e815a014b84009586f",
+        "match": true
+      },
+      {
+        "path": "s8_integration/patch_authorization.py",
+        "claimed_bytes": 18174,
+        "disk_bytes": 18174,
+        "claimed_sha256": "067002beca36cb358122f29f2d3de9cf73705f600adc97a5e202152fd417a592",
+        "disk_sha256": "067002beca36cb358122f29f2d3de9cf73705f600adc97a5e202152fd417a592",
+        "match": true
+      },
+      {
+        "path": "s8_integration/AUTHORIZED_PATCH_POLICY.json",
+        "claimed_bytes": 2220,
+        "disk_bytes": 2220,
+        "claimed_sha256": "232e245f37008075374768928b67dad1a7c3106d0469c4ed48ef1240b050594c",
+        "disk_sha256": "232e245f37008075374768928b67dad1a7c3106d0469c4ed48ef1240b050594c",
+        "match": true
+      },
+      {
+        "path": "s8_integration/applied_inventory.py",
+        "claimed_bytes": 45248,
+        "disk_bytes": 45248,
+        "claimed_sha256": "a46f7765193f88703fe39a64aef998c289a4dfbe42bcb30430cb469680e2dbdd",
+        "disk_sha256": "a46f7765193f88703fe39a64aef998c289a4dfbe42bcb30430cb469680e2dbdd",
+        "match": true
+      },
+      {
+        "path": "s8_integration/CANDIDATE_APPLIED_MANIFEST.json",
+        "claimed_bytes": 8149,
+        "disk_bytes": 8149,
+        "claimed_sha256": "f5c561c3b12bfc7f23cfde0208378d46afb1cbe57702f04f3d490745af78e0a2",
+        "disk_sha256": "f5c561c3b12bfc7f23cfde0208378d46afb1cbe57702f04f3d490745af78e0a2",
+        "match": true
+      },
+      {
+        "path": "s8_integration/staging_164_manifest.json",
+        "claimed_bytes": 17214,
+        "disk_bytes": 17214,
+        "claimed_sha256": "5d5d4931aa0f98abfddf51e3fa375bedcb7c79fc9fe7a97e49c1fe45c561bc92",
+        "disk_sha256": "5d5d4931aa0f98abfddf51e3fa375bedcb7c79fc9fe7a97e49c1fe45c561bc92",
+        "match": true
+      },
+      {
+        "path": "s8_integration/staging_integrated/MANIFEST.sha256",
+        "claimed_bytes": 15623,
+        "disk_bytes": 15623,
+        "claimed_sha256": "01a91a934b83d61a444f3319c828e521d6f073acc8d3cd76dc0b3a852f4e173b",
+        "disk_sha256": "01a91a934b83d61a444f3319c828e521d6f073acc8d3cd76dc0b3a852f4e173b",
+        "match": true
+      },
+      {
+        "path": "s8_integration/staging_integrated/shot_store.py",
+        "claimed_bytes": 86122,
+        "disk_bytes": 86122,
+        "claimed_sha256": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d",
+        "disk_sha256": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d",
+        "match": true
+      },
+      {
+        "path": "s8_integration/staging_integrated/capture_candidate.py",
+        "claimed_bytes": 179382,
+        "disk_bytes": 179382,
+        "claimed_sha256": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954",
+        "disk_sha256": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954",
+        "match": true
+      },
+      {
+        "path": "s8_integration/staging_integrated/integrated.py",
+        "claimed_bytes": 45453,
+        "disk_bytes": 45453,
+        "claimed_sha256": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc",
+        "disk_sha256": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc",
+        "match": true
+      },
+      {
+        "path": "s8_integration/staging_integrated/tests/test_critic_s0_patch2.py",
+        "claimed_bytes": 14332,
+        "disk_bytes": 14332,
+        "claimed_sha256": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14",
+        "disk_sha256": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14",
+        "match": true
+      },
+      {
+        "path": "s8_integration/staging_integrated/tests/test_staging_new.py",
+        "claimed_bytes": 28586,
+        "disk_bytes": 28586,
+        "claimed_sha256": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f",
+        "disk_sha256": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f",
+        "match": true
+      },
+      {
+        "path": "s8_integration/test_rc21_hotfix_b7_integrated.py",
+        "claimed_bytes": 11243,
+        "disk_bytes": 11243,
+        "claimed_sha256": "bb2ad88cdfc41838c20b81a95a626b87adfd30f8990227501aa910a0a22d33c7",
+        "disk_sha256": "bb2ad88cdfc41838c20b81a95a626b87adfd30f8990227501aa910a0a22d33c7",
+        "match": true
+      },
+      {
+        "path": "s8_integration/test_rc21_hotfix_patch_auth.py",
+        "claimed_bytes": 8748,
+        "disk_bytes": 8748,
+        "claimed_sha256": "45f5bdad55636d2a259686035da3eb98033dc6204ce534dee67be0788ed4feec",
+        "disk_sha256": "45f5bdad55636d2a259686035da3eb98033dc6204ce534dee67be0788ed4feec",
+        "match": true
+      }
+    ]
+  },
+  "provenance_strings": {
+    "source_e6f68dce": true,
+    "head_9e04ba93": false,
+    "tag": true,
+    "base_5c0f1327": true
+  },
+  "diff": {
+    "disk_bytes": 83652,
+    "claimed_bytes_in_checkpoint": 85496,
+    "files_in_diff": 9,
+    "diff_paths": [
+      "s8_integration/CANDIDATE_APPLIED_MANIFEST.json",
+      "s8_integration/applied_inventory.py",
+      "s8_integration/patch_authorization.py",
+      "s8_integration/portable_lock.py",
+      "s8_integration/staging_integrated/capture_candidate.py",
+      "s8_integration/staging_integrated/integrated.py",
+      "s8_integration/staging_integrated/shot_store.py",
+      "s8_integration/test_rc21_hotfix_b7_integrated.py",
+      "s8_integration/test_rc21_hotfix_patch_auth.py"
+    ]
+  },
+  "vs_rc21_tree": {
+    "common": 115,
+    "identical": 78,
+    "changed": [
+      "04_LCD_SIMULATOR/__init__.py",
+      "04_LCD_SIMULATOR/a7c_lcd_simulator.py",
+      "04_LCD_SIMULATOR/benchmark_rc1_12stages.py",
+      "04_LCD_SIMULATOR/benchmark_rc2_matrix.py",
+      "04_LCD_SIMULATOR/color_pipeline.py",
+      "04_LCD_SIMULATOR/generate_rc2_visual_evidence.py",
+      "04_LCD_SIMULATOR/input_dispatch.py",
+      "04_LCD_SIMULATOR/lcd_renderer.py",
+      "04_LCD_SIMULATOR/lut_importer.py",
+      "04_LCD_SIMULATOR/session_storage.py",
+      "04_LCD_SIMULATOR/simulator_state.py",
+      "04_LCD_SIMULATOR/smoke_test_phase20.py",
+      "04_LCD_SIMULATOR/stress_soak_rc1.py",
+      "04_LCD_SIMULATOR/test_dec29_product_core.py",
+      "04_LCD_SIMULATOR/test_rc1_ux_touch_recovery.py",
+      "04_LCD_SIMULATOR/test_rc2_safety_state_ux.py",
+      "HOANG_A7C_DEC29_PRODUCT_RC21/02_GIT_CHECKPOINT.md",
+      "HOANG_A7C_DEC29_PRODUCT_RC21/source_diff_rc2_to_rc21.diff",
+      "MANIFEST_SHA256.txt",
+      "app/__init__.py",
+      "app/core.py",
+      "rc2_preflight.py",
+      "s8_integration/CANDIDATE_APPLIED_MANIFEST.json",
+      "s8_integration/adapters/app_core_s8_adapter.py",
+      "s8_integration/applied_inventory.py",
+      "s8_integration/intake_sandbox/intake_gate02_runner.py",
+      "s8_integration/intake_sandbox/test_verify_sandbox.py",
+      "s8_integration/intake_sandbox/verify_real_arw_jpg_pair.py",
+      "s8_integration/portable_lock.py",
+      "s8_integration/rollback_s8_staging.py",
+      "s8_integration/staging_integrated/capture_candidate.py",
+      "s8_integration/staging_integrated/integrated.py",
+      "s8_integration/staging_integrated/shot_store.py",
+      "s8_integration/test_rc1_s8_reconciliation.py",
+      "s8_integration/test_rc2_s8_safety.py",
+      "s8_integration/tests/test_adapter_and_rollback.py",
+      "tools/hoang_dual_look_engine.py"
+    ],
+    "only_hotfix": [
+      "HOANG_A7C_RC21_HOTFIX_FINAL/01_HOTFIX_REPORT_VI.md",
+      "HOANG_A7C_RC21_HOTFIX_FINAL/02_GIT_CHECKPOINT.md",
+      "HOANG_A7C_RC21_HOTFIX_FINAL/03_ROLLBACK_GUIDE.md",
+      "HOANG_A7C_RC21_HOTFIX_FINAL/evidence/b7_integrated_write_evidence.txt",
+      "HOANG_A7C_RC21_HOTFIX_FINAL/evidence/hotfix_full_regression.txt",
+      "HOANG_A7C_RC21_HOTFIX_FINAL/evidence/patch_authorization_evidence.txt",
+      "HOANG_A7C_RC21_HOTFIX_FINAL/source_diff_rc21_to_hotfix.diff",
+      "s8_integration/AUTHORIZED_PATCH_POLICY.json",
+      "s8_integration/patch_authorization.py",
+      "s8_integration/test_rc21_hotfix_b7_integrated.py",
+      "s8_integration/test_rc21_hotfix_patch_auth.py"
+    ],
+    "only_rc21": []
+  },
+  "golden": {
+    "entries": 164,
+    "manifest_sha256_file_hash": "01a91a934b83d61a444f3319c828e521d6f073acc8d3cd76dc0b3a852f4e173b",
+    "staging164_file_hash": "5d5d4931aa0f98abfddf51e3fa375bedcb7c79fc9fe7a97e49c1fe45c561bc92"
+  },
+  "policy": {
+    "paths": [
+      "capture_candidate.py",
+      "integrated.py",
+      "shot_store.py",
+      "tests/test_critic_s0_patch2.py",
+      "tests/test_staging_new.py"
+    ],
+    "count": 5,
+    "max": 5,
+    "approval_source": "ASTRA_RC21_HOTFIX_BOUNDED_ALLOWLIST",
+    "policy_sha256_claimed": "b6ab3a917d56dc663f571d2128a3f2d939fedf9c340e11b1dc0fa68f66410a48",
+    "policy_sha256_recomputed": "b6ab3a917d56dc663f571d2128a3f2d939fedf9c340e11b1dc0fa68f66410a48",
+    "policy_file_sha256": "232e245f37008075374768928b67dad1a7c3106d0469c4ed48ef1240b050594c",
+    "golden_manifest_sha256_in_policy": "01a91a934b83d61a444f3319c828e521d6f073acc8d3cd76dc0b3a852f4e173b",
+    "golden_json_sha256_in_policy": "5d5d4931aa0f98abfddf51e3fa375bedcb7c79fc9fe7a97e49c1fe45c561bc92",
+    "strict_allowlist_in_code": [
+      "capture_candidate.py",
+      "integrated.py",
+      "shot_store.py",
+      "tests/test_critic_s0_patch2.py",
+      "tests/test_staging_new.py"
+    ],
+    "detail": [
+      {
+        "path": "capture_candidate.py",
+        "golden_in_policy": "3927e863e230f932e1a7538bda060121d9c3b25253509880abcad769d5fa7ea6",
+        "golden_in_manifest": "3927e863e230f932e1a7538bda060121d9c3b25253509880abcad769d5fa7ea6",
+        "golden_match": true,
+        "authorized": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954",
+        "disk": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954",
+        "authorized_match_disk": true,
+        "candidate_applied": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954",
+        "candidate_intentional": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954"
+      },
+      {
+        "path": "integrated.py",
+        "golden_in_policy": "9b223cfd2ab87119433c3c6304cb55ab3978764b192d1016d7af2268cd995a6f",
+        "golden_in_manifest": "9b223cfd2ab87119433c3c6304cb55ab3978764b192d1016d7af2268cd995a6f",
+        "golden_match": true,
+        "authorized": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc",
+        "disk": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc",
+        "authorized_match_disk": true,
+        "candidate_applied": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc",
+        "candidate_intentional": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc"
+      },
+      {
+        "path": "shot_store.py",
+        "golden_in_policy": "1a58f152c883316bbc84ebe5cafc1d3392df3c0c576fee0400eef46ece79875b",
+        "golden_in_manifest": "1a58f152c883316bbc84ebe5cafc1d3392df3c0c576fee0400eef46ece79875b",
+        "golden_match": true,
+        "authorized": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d",
+        "disk": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d",
+        "authorized_match_disk": true,
+        "candidate_applied": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d",
+        "candidate_intentional": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d"
+      },
+      {
+        "path": "tests/test_critic_s0_patch2.py",
+        "golden_in_policy": "8de9c380cf1d88a29adddc2695eb781c732d425732135533768d97d4fa3a4694",
+        "golden_in_manifest": "8de9c380cf1d88a29adddc2695eb781c732d425732135533768d97d4fa3a4694",
+        "golden_match": true,
+        "authorized": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14",
+        "disk": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14",
+        "authorized_match_disk": true,
+        "candidate_applied": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14",
+        "candidate_intentional": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14"
+      },
+      {
+        "path": "tests/test_staging_new.py",
+        "golden_in_policy": "d0db537de3cb67af4a80daec87d891131e29af011a10117d1d5129ca55d9b43b",
+        "golden_in_manifest": "d0db537de3cb67af4a80daec87d891131e29af011a10117d1d5129ca55d9b43b",
+        "golden_match": true,
+        "authorized": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f",
+        "disk": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f",
+        "authorized_match_disk": true,
+        "candidate_applied": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f",
+        "candidate_intentional": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f"
+      }
+    ],
+    "candidate_manifest_sha256_claimed": "e6360d25ce346850103b370ee8be1537e8f86ea970628df5eb007f9f1ee56962",
+    "candidate_manifest_sha256_recomputed": "e6360d25ce346850103b370ee8be1537e8f86ea970628df5eb007f9f1ee56962",
+    "candidate_applied_count": 54,
+    "candidate_intentional_count": 5
+  },
+  "a16_build": {
+    "reconciled": true,
+    "patch_authorization_verified": true,
+    "counts": {
+      "golden_total": 164,
+      "excluded_count": 111,
+      "included_golden_count": 53,
+      "extra_applied_count": 1,
+      "applied_total": 54,
+      "intentional_patches_count": 5,
+      "modified_from_golden_count": 0,
+      "missing_from_staging_count": 0,
+      "anomaly_total": 0
+    },
+    "anomalies": {}
+  },
+  "a16_apply_verify": {
+    "verify_ok": true,
+    "anomaly_total": 0,
+    "files_on_disk": 54
+  },
+  "a16_tamper_rollback": {
+    "verify_ok": false,
+    "rollback_ok": false,
+    "removed": 53,
+    "tampered_preserved": true,
+    "unknown_preserved": true
+  },
+  "a16_clean_rollback": {
+    "ok": true,
+    "removed": 54,
+    "dest_gone": true
+  },
+  "probe_sixth_self_declared": {
+    "reconciled": false,
+    "auth_verified": false,
+    "unknown_provenance": [
+      "candidate intentional_patches count (6) exceeds max_authorized_files (5)",
+      "out-of-scope content change in unpatched file strict_json.py (got 5644491e9cbb, golden 638bbd2708a3)",
+      "out-of-scope on-disk content change in unpatched file strict_json.py",
+      "unauthorized self-declared patch path(s) rejected by independent policy: ['strict_json.py']"
+    ]
+  },
+  "probe_policy_edit_resign_authorized_hash": {
+    "reconciled": true,
+    "auth_verified": true,
+    "note": "policy file itself edited+self-digest recomputed; external pin (zip/checkpoint hash) is the anchor"
+  },
+  "probe_policy_add_sixth_resign": {
+    "reconciled": false,
+    "auth_verified": false,
+    "unknown_provenance": [
+      "candidate intentional_patches count (6) exceeds max_authorized_files (5)",
+      "patch policy contains unauthorized path(s) outside strict 5-file allowlist: ['strict_json.py']",
+      "patch policy exceeds max_authorized_files (6 > 5)"
+    ]
+  },
+  "readiness": {
+    "rows": 19,
+    "cols": [
+      10
+    ],
+    "ids": [
+      "ID01",
+      "ID02",
+      "ID03",
+      "ID04",
+      "ID05",
+      "ID06",
+      "ID07",
+      "ID08",
+      "ID09",
+      "ID10",
+      "ID11",
+      "ID12",
+      "ID13",
+      "ID14",
+      "ID15",
+      "ID16",
+      "ID17",
+      "ID18"
+    ],
+    "offline_status": {
+      "ID01": "PASS_OFFLINE",
+      "ID02": "UNVERIFIED_IN_STANDALONE_ZIP",
+      "ID03": "PASS_OFFLINE",
+      "ID04": "PASS_OFFLINE",
+      "ID05": "PARTIAL",
+      "ID06": "PARTIAL",
+      "ID07": "PASS_OFFLINE",
+      "ID08": "PASS_OFFLINE",
+      "ID09": "DEFERRED",
+      "ID10": "DEFERRED",
+      "ID11": "PARTIAL",
+      "ID12": "PARTIAL",
+      "ID13": "PARTIAL",
+      "ID14": "PASS_OFFLINE",
+      "ID15": "PASS_OFFLINE",
+      "ID16": "PARTIAL",
+      "ID17": "PARTIAL",
+      "ID18": "BLOCKED"
+    },
+    "body_status": {
+      "ID01": "UNVERIFIED",
+      "ID02": "UNVERIFIED",
+      "ID03": "UNVERIFIED",
+      "ID04": "UNVERIFIED",
+      "ID05": "UNVERIFIED",
+      "ID06": "UNVERIFIED",
+      "ID07": "UNVERIFIED",
+      "ID08": "UNVERIFIED",
+      "ID09": "UNVERIFIED",
+      "ID10": "UNVERIFIED",
+      "ID11": "UNVERIFIED",
+      "ID12": "UNVERIFIED",
+      "ID13": "UNVERIFIED",
+      "ID14": "UNVERIFIED",
+      "ID15": "UNVERIFIED",
+      "ID16": "UNVERIFIED",
+      "ID17": "UNVERIFIED",
+      "ID18": "UNVERIFIED"
+    },
+    "counts": {
+      "BLOCKED": 1,
+      "DEFERRED": 2,
+      "PARTIAL": 7,
+      "PASS_OFFLINE": 7,
+      "UNVERIFIED_IN_STANDALONE_ZIP": 1
+    }
+  },
+  "preflight": {
+    "exit": 2,
+    "stdout_tail": "  \"resolved_path\": \"<extracted>/frozen/FINAL_ACCEPTED_METRICS.json\",\n        \"expected_sha256\": \"8891819414cc04e018af72d0bb634769df0f4ec01f0265f341a187a3d4631028\",\n        \"actual_sha256\": null,\n        \"ok\": false,\n        \"reason\": \"missing\"\n      }\n    ],\n    \"mismatched\": []\n  },\n  \"blockers\": [\n    \"missing_required_packages=1\",\n    \"distributable_files_invalid=3\",\n    \"external_frozen_assets_invalid=14 (supply valid --frozen-dir pointing to local frozen/ tree)\"\n  ]\n}\n",
+    "stderr_tail": ""
+  }
+}

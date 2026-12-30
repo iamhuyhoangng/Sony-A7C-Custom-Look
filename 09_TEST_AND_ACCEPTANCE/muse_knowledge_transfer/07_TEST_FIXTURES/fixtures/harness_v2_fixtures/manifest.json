@@ -1,0 +1,126 @@
+{
+  "note": "Valid 17/32/33/65 LUTs are generated deterministically by harness_v2.fixtures.make_cube; sha256/byte_len here pin the generation. Small invalid fixtures and identity_17 are also materialised as .cube files beside this manifest.",
+  "materialised_files": [
+    "malformed_bad_token.cube",
+    "malformed_two_columns.cube",
+    "malformed_missing_header.cube",
+    "malformed_extra_rows.cube",
+    "malformed_short_rows.cube",
+    "nan_value.cube",
+    "inf_value.cube",
+    "neg_inf_value.cube",
+    "out_of_range_value.cube",
+    "partial_truncated.cube",
+    "empty.cube",
+    "grid_unsupported_66.cube",
+    "grid_unsupported_1.cube",
+    "identity_17.cube"
+  ],
+  "fixtures": {
+    "identity_17": {
+      "sha256": "73447f6a0bb59b87dc55a44bc5fabb9f2f7179f3685df308caf8f91bc61ae38a",
+      "byte_len": 132740,
+      "recipe": "make_cube(17, 'identity')"
+    },
+    "shifted_17": {
+      "sha256": "f855245b8c2708f34e9a795c5b35e3032a0d52f56e3361f962842ac0784143d4",
+      "byte_len": 132739,
+      "recipe": "make_cube(17, 'shifted')"
+    },
+    "identity_32": {
+      "sha256": "ac74c2aa1b6762595d06999b561dd109fe3587b9d297adfe8a117956eecba1be",
+      "byte_len": 884825,
+      "recipe": "make_cube(32, 'identity')"
+    },
+    "shifted_32": {
+      "sha256": "9044f79380cf4b454adcfb84a90a7830e2f9704d6bb900b4a241fce7ef39aa0c",
+      "byte_len": 884824,
+      "recipe": "make_cube(32, 'shifted')"
+    },
+    "identity_33": {
+      "sha256": "aaea12030c100bff1a8b120a895b3ebc70ca84b556cfc165a1732f7e9b13f51e",
+      "byte_len": 970388,
+      "recipe": "make_cube(33, 'identity')"
+    },
+    "shifted_33": {
+      "sha256": "79b2380f1522c3797bcce4bf1a7bdcd1ceacfde9932dc21303889cfc64291ac1",
+      "byte_len": 970387,
+      "recipe": "make_cube(33, 'shifted')"
+    },
+    "identity_65": {
+      "sha256": "e623fc6923efff9a802be54a0ed0a2f27fb7365a0d8c01e2f4322d1a3439b627",
+      "byte_len": 7414964,
+      "recipe": "make_cube(65, 'identity')"
+    },
+    "shifted_65": {
+      "sha256": "37d6ea5728f4942c87e2d1783fa5f7dee4a2c5e5394ad852bc44682c19f10092",
+      "byte_len": 7414963,
+      "recipe": "make_cube(65, 'shifted')"
+    },
+    "malformed_bad_token": {
+      "sha256": "e27d164196733bd9b697d94a6a71880c90f664ca1653b034c11e8ff348568d4a",
+      "byte_len": 132735,
+      "recipe": "fixture_bytes('malformed_bad_token')"
+    },
+    "malformed_two_columns": {
+      "sha256": "96ab2b54dc6831791d1f5718a68c816803a2f791e6939bc7036092fa1beb8d6d",
+      "byte_len": 132731,
+      "recipe": "fixture_bytes('malformed_two_columns')"
+    },
+    "malformed_missing_header": {
+      "sha256": "7f69c781b640fbf0f1b99a9d3b043e29d07ad4aefdb7b513f58d15bf3da35eec",
+      "byte_len": 36,
+      "recipe": "fixture_bytes('malformed_missing_header')"
+    },
+    "malformed_extra_rows": {
+      "sha256": "7bcf90e55b5d393f8cc261a5f6dc465e7b7d89bc1ae2370f7cd24f63d546cf1b",
+      "byte_len": 132767,
+      "recipe": "fixture_bytes('malformed_extra_rows')"
+    },
+    "malformed_short_rows": {
+      "sha256": "d5443f388fb6eccc8b2165795e6342a1cf91d79f6e1fbcb52f41e23563b286db",
+      "byte_len": 2681,
+      "recipe": "fixture_bytes('malformed_short_rows')"
+    },
+    "nan_value": {
+      "sha256": "052eedbc7fb44ebec354395634eafb72652b566424f4a214106244be51202f22",
+      "byte_len": 132735,
+      "recipe": "fixture_bytes('nan_value')"
+    },
+    "inf_value": {
+      "sha256": "17fff5e6dc10efecb0498cedbe30fc37a1320e24765b4479faa3678b4dce34ba",
+      "byte_len": 132735,
+      "recipe": "fixture_bytes('inf_value')"
+    },
+    "neg_inf_value": {
+      "sha256": "6491e7684c0f96820f2eda8f526cd2c69c761f1b7d9c02774c318e2b3a8f6b7a",
+      "byte_len": 132736,
+      "recipe": "fixture_bytes('neg_inf_value')"
+    },
+    "out_of_range_value": {
+      "sha256": "6c0aec6bb31e2ea76cd3e087fedcf484f1ad12b5eb72020bf5f75b1df93773d6",
+      "byte_len": 132740,
+      "recipe": "fixture_bytes('out_of_range_value')"
+    },
+    "partial_truncated": {
+      "sha256": "0142716a31d17882eb6697fd8f47fd9fc40869249da1bddb853595552cb8e210",
+      "byte_len": 66377,
+      "recipe": "fixture_bytes('partial_truncated')"
+    },
+    "empty": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_len": 0,
+      "recipe": "fixture_bytes('empty')"
+    },
+    "grid_unsupported_66": {
+      "sha256": "6f8ab06490d28aa3d6cd5066f63b5ffbe25c21a96c5de6a23eacfbf8810bebef",
+      "byte_len": 66,
+      "recipe": "fixture_bytes('grid_unsupported_66')"
+    },
+    "grid_unsupported_1": {
+      "sha256": "d9cfddc1b2d20ae203c8074c67577d3bff71a7ce1d5e7bc29ab50e55afe79bc3",
+      "byte_len": 64,
+      "recipe": "fixture_bytes('grid_unsupported_1')"
+    }
+  }
+}

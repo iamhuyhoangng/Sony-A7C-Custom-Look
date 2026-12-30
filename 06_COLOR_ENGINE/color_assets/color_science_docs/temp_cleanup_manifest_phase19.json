@@ -1,0 +1,86 @@
+{
+  "schema_version": "phase19-temp-cleanup-manifest/1.0",
+  "cleaned_at_utc": "2026-12-21T23:33:51.533616+00:00",
+  "policy": "Removed ONLY 6 verified project-created temporary test/IPC directories. Zero backups, checkpoints, presets, rollback scripts, original images, frozen/, CameraRaw/, or ZIPs touched.",
+  "total_directories_removed": 6,
+  "total_files_removed": 204,
+  "total_bytes_freed": 125982855,
+  "total_mb_freed": 120.15,
+  "directories": [
+    {
+      "rel_path": "work\\PHASE17B_RAW_ACCEPTANCE\\test_catalog",
+      "existed": true,
+      "removed": true,
+      "files_removed": 30,
+      "bytes_freed": 38104236,
+      "mb_freed": 36.339
+    },
+    {
+      "rel_path": "work\\PHASE17B_RAW_ACCEPTANCE\\lr_ipc",
+      "existed": true,
+      "removed": true,
+      "files_removed": 12,
+      "bytes_freed": 108448,
+      "mb_freed": 0.1034
+    },
+    {
+      "rel_path": "work\\PHASE17C_VALIDATION\\catalog_a",
+      "existed": true,
+      "removed": true,
+      "files_removed": 89,
+      "bytes_freed": 49586086,
+      "mb_freed": 47.289
+    },
+    {
+      "rel_path": "work\\PHASE17C_VALIDATION\\catalog_b",
+      "existed": true,
+      "removed": true,
+      "files_removed": 28,
+      "bytes_freed": 38049553,
+      "mb_freed": 36.2869
+    },
+    {
+      "rel_path": "work\\PHASE17C_VALIDATION\\lr_ipc",
+      "existed": true,
+      "removed": true,
+      "files_removed": 21,
+      "bytes_freed": 70922,
+      "mb_freed": 0.0676
+    },
+    {
+      "rel_path": "work\\PHASE17D_COLOR_PIPELINE\\lr_ipc",
+      "existed": true,
+      "removed": true,
+      "files_removed": 24,
+      "bytes_freed": 63610,
+      "mb_freed": 0.0607
+    }
+  ],
+  "git_checkpoints_preserved": [
+    {
+      "short": "8c48f4fc",
+      "sha": "8c48f4fce8e63e769a3797b3686a270318133aba",
+      "subject": "chore(phase15-closeout): add detailed bzlook metrics, offline A-E viewer & intake helper, and sanitized English community handoff"
+    },
+    {
+      "short": "18797d05",
+      "sha": "18797d05a809f0f6f34d6eca06127dda22591235",
+      "subject": "fix(phase16-codex-fix3): atomic source+ticket bind, RenderCancelledError, drop token image refs"
+    },
+    {
+      "short": "00d0bca9",
+      "sha": "00d0bca988560db9eb87ec5f0796407f85229eaa",
+      "subject": "feat(app): add HOANG CREATIVE LOOK desktop app (CLEAR default 75%, FL XMP note)"
+    },
+    {
+      "short": "8b1bf0ba",
+      "sha": "8b1bf0babf7e1f5b9fbed0a9b1c15e6f96402d6a",
+      "subject": "feat(phase17d-18): sync fl_v5 supports_raw_xmp in app layer preserving sealed Phase 16 engine"
+    },
+    {
+      "short": "af1e98d8",
+      "sha": "af1e98d8a79d1b43fa68fa10184432f5538d7c77",
+      "subject": "fix(phase19): harden app cube validation, batch cancel, zoom 100%, GUI shortcuts and tests"
+    }
+  ]
+}

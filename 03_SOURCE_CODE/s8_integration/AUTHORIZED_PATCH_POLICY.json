@@ -1,0 +1,37 @@
+{
+  "approval_source": "ASTRA_RC21_HOTFIX_BOUNDED_ALLOWLIST",
+  "authorized_patches": {
+    "capture_candidate.py": {
+      "authorized_sha256": "3cc165bf28bfd46519d4c6f323034e072a16d76fbf8067bedd3a1be3093bc954",
+      "golden_sha256": "3927e863e230f932e1a7538bda060121d9c3b25253509880abcad769d5fa7ea6",
+      "scope_reason": "Cross-platform portable_lock + pre-replace lock/CAS verification for SafeExporter."
+    },
+    "integrated.py": {
+      "authorized_sha256": "86e9d076408481f92c4189031562fc8bdb0c47cca7579bfe33bdf47aef8c14fc",
+      "golden_sha256": "9b223cfd2ab87119433c3c6304cb55ab3978764b192d1016d7af2268cd995a6f",
+      "scope_reason": "Cross-platform portable_lock + pre-commit lock verification for S8 integrated lock."
+    },
+    "shot_store.py": {
+      "authorized_sha256": "6a82dafe960d67baa6ac3ccdbb3b52877556e89e1e3fffe3f225f238418eae4d",
+      "golden_sha256": "1a58f152c883316bbc84ebe5cafc1d3392df3c0c576fee0400eef46ece79875b",
+      "scope_reason": "Cross-platform portable_lock + pre-replace lock/CAS verification closing B7 lost-update gap in ShotStore."
+    },
+    "tests/test_critic_s0_patch2.py": {
+      "authorized_sha256": "8b0b24d352c009200039405978a27d1877b61dc06105a35ee70ae3df43aa3d14",
+      "golden_sha256": "8de9c380cf1d88a29adddc2695eb781c732d425732135533768d97d4fa3a4694",
+      "scope_reason": "Use portable_lock instead of POSIX-only fcntl in lock contention test."
+    },
+    "tests/test_staging_new.py": {
+      "authorized_sha256": "45e28415a5e25717bd2f1d7f3734cd84d2532b7ccd0e0818f725cc9e3b44828f",
+      "golden_sha256": "d0db537de3cb67af4a80daec87d891131e29af011a10117d1d5129ca55d9b43b",
+      "scope_reason": "Use portable_lock instead of POSIX-only fcntl in SafeExporter lock contention test."
+    }
+  },
+  "golden_manifest": "MANIFEST.sha256",
+  "golden_manifest_json": "staging_164_manifest.json",
+  "golden_manifest_json_sha256": "5d5d4931aa0f98abfddf51e3fa375bedcb7c79fc9fe7a97e49c1fe45c561bc92",
+  "golden_manifest_sha256": "01a91a934b83d61a444f3319c828e521d6f073acc8d3cd76dc0b3a852f4e173b",
+  "max_authorized_files": 5,
+  "policy_sha256": "b6ab3a917d56dc663f571d2128a3f2d939fedf9c340e11b1dc0fa68f66410a48",
+  "schema_version": "rc21-authorized-patch-policy-v1"
+}

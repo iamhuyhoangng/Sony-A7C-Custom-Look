@@ -1,0 +1,358 @@
+{
+  "phase": "PHASE19_LIVE_E2E",
+  "repo_head": "af1e98d8a79d1b43fa68fa10184432f5538d7c77",
+  "overall_pass": true,
+  "video_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\PHASE19_LIVE_E2E\\hoang_creative_look_live_demo.mp4",
+  "video_verification": {
+    "ffprobe_rc": 0,
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "width": 1576,
+    "height": 958,
+    "r_frame_rate": "15/1",
+    "nb_frames": "1202",
+    "duration_sec": 80.133,
+    "size_bytes": 3171536,
+    "size_mb": 3.02,
+    "pass": true
+  },
+  "ffmpeg_exit_code": 0,
+  "frames_written": 1202,
+  "capture_ok_count": 603,
+  "capture_fail_count": 0,
+  "wall_duration_sec": 80.22,
+  "fg_before": {
+    "hwnd": 1121500,
+    "pid": 26780,
+    "title": "<UNRELATED_SESSION.psd> @ 16.7% (<UNRELATED_APP_SESSION> - Chuy\u1ec3n \u0111\u1ed9ng, RGB/16*)"
+  },
+  "fg_after": {
+    "hwnd": 1121500,
+    "pid": 26780,
+    "title": "<UNRELATED_SESSION.psd> @ 16.7% (<UNRELATED_APP_SESSION> - Chuy\u1ec3n \u0111\u1ed9ng, RGB/16*)"
+  },
+  "proof_frames": [
+    {
+      "sec": 15,
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\PHASE19_LIVE_E2E\\frame_15s.png",
+      "rc": 0,
+      "exists": true
+    },
+    {
+      "sec": 38,
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\PHASE19_LIVE_E2E\\frame_38s.png",
+      "rc": 0,
+      "exists": true
+    },
+    {
+      "sec": 60,
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\PHASE19_LIVE_E2E\\frame_60s.png",
+      "rc": 0,
+      "exists": true
+    }
+  ],
+  "visual_inspection_notes": {
+    "e2e_01_vbs_launch.png": "PASS - Crisp dark neutral Vietnamese UI, zero console, welcome screen, 1576x959.",
+    "frame_15s.png": "PASS - Crisp Side-by-Side A/B view (S01, A: STOCK vs B: FL Film 100%).",
+    "frame_38s.png": "PASS - Crisp Split View (A: STOCK vs B: FL Film 84%); caught transient async render swap (listbox S06 while S05 canvas frame finished updating, settled at 40.42s with token_match=True).",
+    "frame_60s.png": "PASS - Crisp Split View of S06 sunset portrait with live amber status bar showing Batch Export 2/6 running.",
+    "_check_21s_zoom.png": "PASS (inspected then cleaned) - Crisp true 1:1 native pixel 100% zoom with Split View divider across skin/lips.",
+    "_check_78s_reopen.png": "PASS (inspected then cleaned) - Reopened App2 displaying restored CLEAR 62%, FL 84%, Split mode, green status confirmation."
+  },
+  "steps": {
+    "vbs_1click_launch": {
+      "pass": true,
+      "app_exe": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\pythonw.exe",
+      "app_pid": 10260,
+      "zero_console_window": true,
+      "width": 1576,
+      "height": 959,
+      "dims_ok": true,
+      "launch_to_capture_sec": 3.422,
+      "print_window_ok": true,
+      "wm_close_clean_exit": true,
+      "fg_restored": true,
+      "screenshot_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\PHASE19_LIVE_E2E\\e2e_01_vbs_launch.png"
+    },
+    "load_folder": {
+      "pass": true,
+      "photo_count": 6,
+      "first_photo": "P17B_S01_ooc.jpg",
+      "native_dims": [
+        4000,
+        6000
+      ]
+    },
+    "clear_and_fl_controls": {
+      "pass": true,
+      "clear_init": 75,
+      "clear_50": 50,
+      "clear_100": 100,
+      "clear_reset": 75,
+      "fl_init": 100
+    },
+    "ab_and_split": {
+      "pass": true,
+      "split_min": 0.25,
+      "split_max": 0.75,
+      "split_end": 0.5,
+      "side_by_side_mode": "side_by_side",
+      "before_mode": "before"
+    },
+    "zoom_100_and_pan": {
+      "pass": true,
+      "zoom_is_100": true,
+      "pan_visited": [
+        [
+          -360.0,
+          -320.0
+        ],
+        [
+          340.0,
+          -240.0
+        ],
+        [
+          200.0,
+          180.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "fit_restored": true
+    },
+    "continuous_switch": {
+      "pass": true,
+      "checks": [
+        {
+          "expected": "P17B_S02_ooc.jpg",
+          "actual": "P17B_S02_ooc.jpg",
+          "look_id": "clear_v5",
+          "amount": 75,
+          "token_match": true,
+          "pass": true
+        },
+        {
+          "expected": "P17B_S03_ooc.jpg",
+          "actual": "P17B_S03_ooc.jpg",
+          "look_id": "fl_v5",
+          "amount": 100,
+          "token_match": true,
+          "pass": true
+        },
+        {
+          "expected": "P17B_S04_ooc.jpg",
+          "actual": "P17B_S04_ooc.jpg",
+          "look_id": "clear_v5",
+          "amount": 62,
+          "token_match": true,
+          "pass": true
+        },
+        {
+          "expected": "P17B_S05_ooc.jpg",
+          "actual": "P17B_S05_ooc.jpg",
+          "look_id": "fl_v5",
+          "amount": 84,
+          "token_match": true,
+          "pass": true
+        },
+        {
+          "expected": "P17B_S06_ooc.jpg",
+          "actual": "P17B_S06_ooc.jpg",
+          "look_id": "fl_v5",
+          "amount": 84,
+          "token_match": true,
+          "pass": true
+        }
+      ]
+    },
+    "batch_export_cancel": {
+      "pass": true,
+      "cancelled": true,
+      "succeeded": 2,
+      "total": 6,
+      "failed": 0,
+      "tmp_files": [],
+      "exported_jpegs": [
+        {
+          "name": "P17B_S01_ooc_FL_84.jpg",
+          "size_bytes": 9091686,
+          "dims": [
+            4000,
+            6000
+          ],
+          "has_icc": true
+        },
+        {
+          "name": "P17B_S02_ooc_FL_84.jpg",
+          "size_bytes": 7009903,
+          "dims": [
+            4000,
+            6000
+          ],
+          "has_icc": true
+        }
+      ]
+    },
+    "close_reopen_persistence": {
+      "pass": true,
+      "app1_closed": true,
+      "restored_look_id": "fl_v5",
+      "restored_clear_amount": 62,
+      "restored_fl_amount": 84,
+      "restored_compare_mode": "split",
+      "settings_json_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\HOANG_CREATIVE_LOOK_NEXT\\03_TEST_EVIDENCE\\PHASE19_LIVE_E2E\\test_settings\\settings.json",
+      "settings_json": {
+        "schema_version": 1,
+        "last_look_id": "fl_v5",
+        "look_amounts": {
+          "stock": 0,
+          "clear_v5": 62,
+          "fl_v5": 84
+        },
+        "custom_luts": [],
+        "last_export_dir": "",
+        "last_export_format": "jpeg",
+        "preserve_exif": true,
+        "compare_mode": "split",
+        "compare_a_look": "stock"
+      }
+    },
+    "source_sha256_intact": {
+      "pass": true,
+      "matched": 6,
+      "total": 6,
+      "files": {
+        "P17B_S01_ooc.jpg": {
+          "pre": "e2c04947e0a28679531b077fa45c6275f1fbc6dbcf3bc135052a21e223a03304",
+          "post": "e2c04947e0a28679531b077fa45c6275f1fbc6dbcf3bc135052a21e223a03304",
+          "match": true
+        },
+        "P17B_S02_ooc.jpg": {
+          "pre": "0abb1dfad13293e9a765fd64550a78b719bda75777029409b488478ece7ce5dc",
+          "post": "0abb1dfad13293e9a765fd64550a78b719bda75777029409b488478ece7ce5dc",
+          "match": true
+        },
+        "P17B_S03_ooc.jpg": {
+          "pre": "61b454fa8a39aa5c2af5916fe10fdd664574e7e345af3bb753c68c7e20a2ba77",
+          "post": "61b454fa8a39aa5c2af5916fe10fdd664574e7e345af3bb753c68c7e20a2ba77",
+          "match": true
+        },
+        "P17B_S04_ooc.jpg": {
+          "pre": "bd624314682c6814ac708726ab9f561eb3e2ab67aac1d90b1bacbcbc52145b68",
+          "post": "bd624314682c6814ac708726ab9f561eb3e2ab67aac1d90b1bacbcbc52145b68",
+          "match": true
+        },
+        "P17B_S05_ooc.jpg": {
+          "pre": "46f2e1f68ee7a62e046933335923c5114a55fff7d4a0b82ff8abd4a10acf5088",
+          "post": "46f2e1f68ee7a62e046933335923c5114a55fff7d4a0b82ff8abd4a10acf5088",
+          "match": true
+        },
+        "P17B_S06_ooc.jpg": {
+          "pre": "cc0adf4628d0ebf12fdea86506c1a3261a32a1e2524e683229b21c5810182e1a",
+          "post": "cc0adf4628d0ebf12fdea86506c1a3261a32a1e2524e683229b21c5810182e1a",
+          "match": true
+        }
+      }
+    }
+  },
+  "timeline_events": [
+    {
+      "t": 0.0,
+      "event": "App open (welcome screen)"
+    },
+    {
+      "t": 2.33,
+      "event": "Loaded folder: 6 photos, S01 rendered=True"
+    },
+    {
+      "t": 3.92,
+      "event": "Selected HOANG CLEAR (75%)"
+    },
+    {
+      "t": 5.5,
+      "event": "CLEAR swept to 50%"
+    },
+    {
+      "t": 6.98,
+      "event": "CLEAR swept to 100%"
+    },
+    {
+      "t": 7.77,
+      "event": "CLEAR reset to 75%"
+    },
+    {
+      "t": 8.45,
+      "event": "Selected HOANG FL Soft Film (100%)"
+    },
+    {
+      "t": 10.14,
+      "event": "Split View mode active (0.50)"
+    },
+    {
+      "t": 14.91,
+      "event": "Split drag done: 0.50 -> 0.25 -> 0.75 -> 0.5"
+    },
+    {
+      "t": 14.98,
+      "event": "Side-by-Side A/B active"
+    },
+    {
+      "t": 16.61,
+      "event": "Before / After (Original) active"
+    },
+    {
+      "t": 18.78,
+      "event": "Zoom 100% active (zoom=1.00, is_fit=False)"
+    },
+    {
+      "t": 24.86,
+      "event": "Pan waypoints visited: [(-360.0, -320.0), (340.0, -240.0), (200.0, 180.0), (0.0, 0.0)]"
+    },
+    {
+      "t": 25.02,
+      "event": "Fit restored (is_fit=True, zoom=0.137)"
+    },
+    {
+      "t": 28.56,
+      "event": "Switch -> P17B_S02_ooc.jpg (clear_v5 75%) match=True"
+    },
+    {
+      "t": 31.52,
+      "event": "Switch -> P17B_S03_ooc.jpg (fl_v5 100%) match=True"
+    },
+    {
+      "t": 34.36,
+      "event": "Switch -> P17B_S04_ooc.jpg (clear_v5 62%) match=True"
+    },
+    {
+      "t": 37.41,
+      "event": "Switch -> P17B_S05_ooc.jpg (fl_v5 84%) match=True"
+    },
+    {
+      "t": 40.42,
+      "event": "Switch -> P17B_S06_ooc.jpg (fl_v5 84%) match=True"
+    },
+    {
+      "t": 40.97,
+      "event": "Starting real Batch Export with mid-batch cancel at photo 3/6"
+    },
+    {
+      "t": 72.86,
+      "event": "Batch cancel done: cancelled=True, succeeded=2/6, tmp=0"
+    },
+    {
+      "t": 74.39,
+      "event": "Closing App1 cleanly via on_close()"
+    },
+    {
+      "t": 76.84,
+      "event": "Reopened App2! look=fl_v5, CLEAR=62%, FL=84%, mode=split, pass=True"
+    },
+    {
+      "t": 80.08,
+      "event": "Closed App2 cleanly"
+    }
+  ]
+}

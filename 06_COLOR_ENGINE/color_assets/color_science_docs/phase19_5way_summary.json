@@ -1,0 +1,2123 @@
+{
+  "schema_version": "phase19-5way-comparison/1.0",
+  "generated_at_utc": "2026-12-21T23:32:12.434454+00:00",
+  "elapsed_sec": 597.14,
+  "governance": {
+    "color_design_freeze": "ACTIVE",
+    "firmware_engineering": "FROZEN",
+    "real_camera_deployment": "NO-GO",
+    "isp_sync_gate": 0,
+    "new_color_research": false,
+    "auto_brightness_or_normalization": false
+  },
+  "columns": {
+    "A": "JPEG goc Sony (P17B_S01..S08_ooc.jpg, EXIF-transposed)",
+    "B": "CLEAR v5.1 RAW Lightroom 100% (V5_RGBTbl075_S01..S08_amt100.jpg, MAE=0.0 vs final v5.1@100%)",
+    "C": "CLEAR JPEG Engine 75% (P17D_S01..S08_clear_jpeg_075.jpg)",
+    "D": "FL tu RAW Lightroom 100% (FL_S01..S08_amt100.jpg, FL-inspired Soft Film XMP)",
+    "E": "FL JPEG Engine 100% (P19_S01..S08_fl_jpeg_100.jpg, HOANGDualLookEngine fl_v5@100%)"
+  },
+  "color_management": {
+    "icc_profile_name": "sRGB IEC61966-2.1",
+    "icc_profile_bytes": 3144,
+    "icc_profile_sha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+    "all_generated_jpegs_and_pngs_embedded": true,
+    "scene_board_format": "JPEG Q94 4:4:4 (3+2 layout on #1C1C1E matte)",
+    "crop_sheet_format": "PNG lossless native 1:1 (480x480 px/tile, integer radial shift only)"
+  },
+  "alignment_method": "Exact Phase 17C 4-param radial lens registration (eval stride=4 on valid intersection; integer-pixel shift only on 1:1 PNG crops)",
+  "aggregate": {
+    "B_vs_C_clear_raw_vs_clear_jpeg_75": {
+      "whole_8scenes_mean_de00": 4.1165,
+      "whole_8scenes_mean_p95_de00": 8.5865,
+      "whole_8scenes_mean_de00_chroma_eqL": 2.4444,
+      "whole_8scenes_mean_abs_dL": 3.5397,
+      "whole_8scenes_mean_signed_dL_eng_minus_raw": 3.1317,
+      "skin_12rois": {
+        "count": 12,
+        "mean_de00": 4.7593,
+        "mean_p95_de00": 6.4696,
+        "mean_de00_chroma_eqL": 3.49,
+        "mean_abs_dL": 3.1666,
+        "mean_signed_dL_eng_minus_raw": 2.8516,
+        "mean_dC_eng_minus_raw": -5.3355,
+        "mean_abs_dh_ab_deg": 5.267,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.0396
+      },
+      "white_dress_5rois": {
+        "count": 5,
+        "mean_de00": 3.3173,
+        "mean_p95_de00": 4.7677,
+        "mean_de00_chroma_eqL": 1.7522,
+        "mean_abs_dL": 2.9766,
+        "mean_signed_dL_eng_minus_raw": 2.2002,
+        "mean_dC_eng_minus_raw": -0.2858,
+        "mean_abs_dh_ab_deg": 6.844,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.0011
+      },
+      "neutral_wall_1roi": {
+        "count": 1,
+        "mean_de00": 1.4207,
+        "mean_p95_de00": 3.6365,
+        "mean_de00_chroma_eqL": 1.1914,
+        "mean_abs_dL": 0.8921,
+        "mean_signed_dL_eng_minus_raw": 0.8122,
+        "mean_dC_eng_minus_raw": -0.205,
+        "mean_abs_dh_ab_deg": 7.37,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.0
+      },
+      "foliage_5rois": {
+        "count": 5,
+        "mean_de00": 4.6727,
+        "mean_p95_de00": 7.0841,
+        "mean_de00_chroma_eqL": 1.7253,
+        "mean_abs_dL": 4.787,
+        "mean_signed_dL_eng_minus_raw": 4.7091,
+        "mean_dC_eng_minus_raw": 0.3832,
+        "mean_abs_dh_ab_deg": 0.874,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 1.8268
+      },
+      "sky_cloud_night_3rois": {
+        "count": 3,
+        "mean_de00": 2.5411,
+        "mean_p95_de00": 4.459,
+        "mean_de00_chroma_eqL": 1.6685,
+        "mean_abs_dL": 1.8438,
+        "mean_signed_dL_eng_minus_raw": 1.7274,
+        "mean_dC_eng_minus_raw": -0.394,
+        "mean_abs_dh_ab_deg": 3.823,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.005
+      },
+      "highlight_halo_clean_2rois": {
+        "count": 2,
+        "mean_de00": 3.1297,
+        "mean_p95_de00": 6.5796,
+        "mean_de00_chroma_eqL": 2.8846,
+        "mean_abs_dL": 1.496,
+        "mean_signed_dL_eng_minus_raw": -0.2071,
+        "mean_dC_eng_minus_raw": 1.409,
+        "mean_abs_dh_ab_deg": 2.865,
+        "max_clip_clean_masked_eng_pct": 20.193,
+        "max_clip_unmasked_box_eng_pct": 53.4669
+      },
+      "highlight_core_unmasked_probe_1roi": {
+        "count": 1,
+        "mean_de00": 0.9613,
+        "mean_p95_de00": 6.7483,
+        "mean_de00_chroma_eqL": 0.9368,
+        "mean_abs_dL": 0.2222,
+        "mean_signed_dL_eng_minus_raw": 0.1252,
+        "mean_dC_eng_minus_raw": 0.792,
+        "mean_abs_dh_ab_deg": 12.47,
+        "max_clip_clean_masked_eng_pct": 82.8479,
+        "max_clip_unmasked_box_eng_pct": 82.8479
+      },
+      "all_29_rois_mean_de00": 3.9078,
+      "all_29_rois_mean_de00_chroma_eqL": 2.4886
+    },
+    "D_vs_E_fl_raw_vs_fl_jpeg_100": {
+      "whole_8scenes_mean_de00": 3.3881,
+      "whole_8scenes_mean_p95_de00": 7.2771,
+      "whole_8scenes_mean_de00_chroma_eqL": 2.2576,
+      "whole_8scenes_mean_abs_dL": 2.6322,
+      "whole_8scenes_mean_signed_dL_eng_minus_raw": 1.4542,
+      "skin_12rois": {
+        "count": 12,
+        "mean_de00": 3.3111,
+        "mean_p95_de00": 4.9436,
+        "mean_de00_chroma_eqL": 2.2443,
+        "mean_abs_dL": 2.355,
+        "mean_signed_dL_eng_minus_raw": 0.7164,
+        "mean_dC_eng_minus_raw": -2.4758,
+        "mean_abs_dh_ab_deg": 4.515,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.0271
+      },
+      "white_dress_5rois": {
+        "count": 5,
+        "mean_de00": 2.9187,
+        "mean_p95_de00": 4.3251,
+        "mean_de00_chroma_eqL": 1.8934,
+        "mean_abs_dL": 2.273,
+        "mean_signed_dL_eng_minus_raw": 1.02,
+        "mean_dC_eng_minus_raw": -0.0558,
+        "mean_abs_dh_ab_deg": 8.916,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.0011
+      },
+      "neutral_wall_1roi": {
+        "count": 1,
+        "mean_de00": 1.4176,
+        "mean_p95_de00": 2.858,
+        "mean_de00_chroma_eqL": 1.3078,
+        "mean_abs_dL": 0.4803,
+        "mean_signed_dL_eng_minus_raw": -0.2509,
+        "mean_dC_eng_minus_raw": 0.132,
+        "mean_abs_dh_ab_deg": 8.04,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.0
+      },
+      "foliage_5rois": {
+        "count": 5,
+        "mean_de00": 3.1763,
+        "mean_p95_de00": 4.98,
+        "mean_de00_chroma_eqL": 1.3846,
+        "mean_abs_dL": 3.1772,
+        "mean_signed_dL_eng_minus_raw": 2.7746,
+        "mean_dC_eng_minus_raw": 1.3144,
+        "mean_abs_dh_ab_deg": 0.958,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 1.7928
+      },
+      "sky_cloud_night_3rois": {
+        "count": 3,
+        "mean_de00": 2.4121,
+        "mean_p95_de00": 4.1016,
+        "mean_de00_chroma_eqL": 1.7867,
+        "mean_abs_dL": 1.5963,
+        "mean_signed_dL_eng_minus_raw": -0.267,
+        "mean_dC_eng_minus_raw": 0.522,
+        "mean_abs_dh_ab_deg": 4.253,
+        "max_clip_clean_masked_eng_pct": 0.0,
+        "max_clip_unmasked_box_eng_pct": 0.0034
+      },
+      "highlight_halo_clean_2rois": {
+        "count": 2,
+        "mean_de00": 3.3841,
+        "mean_p95_de00": 7.1285,
+        "mean_de00_chroma_eqL": 3.0175,
+        "mean_abs_dL": 1.818,
+        "mean_signed_dL_eng_minus_raw": -0.5232,
+        "mean_dC_eng_minus_raw": 2.2845,
+        "mean_abs_dh_ab_deg": 5.53,
+        "max_clip_clean_masked_eng_pct": 17.5812,
+        "max_clip_unmasked_box_eng_pct": 52.5954
+      },
+      "highlight_core_unmasked_probe_1roi": {
+        "count": 1,
+        "mean_de00": 0.9334,
+        "mean_p95_de00": 6.596,
+        "mean_de00_chroma_eqL": 0.9004,
+        "mean_abs_dL": 0.2409,
+        "mean_signed_dL_eng_minus_raw": 0.1144,
+        "mean_dC_eng_minus_raw": 0.811,
+        "mean_abs_dh_ab_deg": 10.1,
+        "max_clip_clean_masked_eng_pct": 82.3122,
+        "max_clip_unmasked_box_eng_pct": 82.3122
+      },
+      "all_29_rois_mean_de00": 2.985,
+      "all_29_rois_mean_de00_chroma_eqL": 1.9629
+    },
+    "context_pairs_8scenes": {
+      "A_vs_B": {
+        "mean_de00": 4.7152,
+        "mean_de00_chroma_eqL": 3.6174,
+        "mean_abs_dL": 3.2326
+      },
+      "A_vs_C": {
+        "mean_de00": 4.2441,
+        "mean_de00_chroma_eqL": 2.3696,
+        "mean_abs_dL": 3.8314
+      },
+      "A_vs_D": {
+        "mean_de00": 4.9663,
+        "mean_de00_chroma_eqL": 3.969,
+        "mean_abs_dL": 3.0463
+      },
+      "A_vs_E": {
+        "mean_de00": 3.1686,
+        "mean_de00_chroma_eqL": 2.5067,
+        "mean_abs_dL": 1.604
+      },
+      "B_vs_D": {
+        "mean_de00": 2.5842,
+        "mean_de00_chroma_eqL": 2.288,
+        "mean_abs_dL": 1.2132
+      },
+      "C_vs_E": {
+        "mean_de00": 3.1544,
+        "mean_de00_chroma_eqL": 2.0889,
+        "mean_abs_dL": 2.5839
+      }
+    }
+  },
+  "highlight_clip_separation_S06": {
+    "S06.highlight_sunstar_core_clip_probe": {
+      "category": "highlight_core",
+      "is_clip_probe": true,
+      "clean_masked_clip_pct": {
+        "B": 81.1951,
+        "C": 82.8479,
+        "D": 78.6422,
+        "E": 82.3122
+      },
+      "unmasked_box_clip_pct": {
+        "A": 99.7295,
+        "B": 81.1951,
+        "C": 82.8479,
+        "D": 78.6422,
+        "E": 82.3122
+      },
+      "B_vs_C_de00": 0.9613,
+      "D_vs_E_de00": 0.9334
+    },
+    "S06.highlight_halo_unclipped": {
+      "category": "highlight_halo",
+      "is_clip_probe": false,
+      "clean_masked_clip_pct": {
+        "B": 7.627,
+        "C": 15.5305,
+        "D": 1.6157,
+        "E": 14.0391
+      },
+      "unmasked_box_clip_pct": {
+        "A": 78.9732,
+        "B": 51.6196,
+        "C": 53.4669,
+        "D": 48.7301,
+        "E": 52.5954
+      },
+      "B_vs_C_de00": 4.5807,
+      "D_vs_E_de00": 4.8942
+    },
+    "S06.sky_upper_highlight_clean": {
+      "category": "highlight_halo",
+      "is_clip_probe": false,
+      "clean_masked_clip_pct": {
+        "B": 0.0946,
+        "C": 20.193,
+        "D": 0.0291,
+        "E": 17.5812
+      },
+      "unmasked_box_clip_pct": {
+        "A": 40.588,
+        "B": 0.6971,
+        "C": 20.6568,
+        "D": 0.5994,
+        "E": 18.066
+      },
+      "B_vs_C_de00": 1.6787,
+      "D_vs_E_de00": 1.8741
+    }
+  },
+  "skin_12_roi_keys": [
+    "S01.skin_cheek_left_clean",
+    "S01.skin_cheek_right_clean",
+    "S01.skin_forehead_clean",
+    "S02.skin_chin_jaw_clean",
+    "S03.skin_cheek_left_clean",
+    "S03.skin_cheek_right_clean",
+    "S04.skin_left_girl_cheek",
+    "S04.skin_right_girl_cheek",
+    "S04.skin_right_girl_forehead",
+    "S06.skin_cheek_backlit_clean",
+    "S07.skin_cheek_profile_clean",
+    "S07.skin_jaw_clean"
+  ],
+  "clean_roi_count": 29,
+  "evidence_backed_causes_of_raw_vs_jpeg_difference": [
+    "ACR Camera Portrait (scene-referred, ProcessVersion 15.4, DRO=Auto ignored) differs from Sony BIONZ X OOC JPEG (Creative Style Portrait -1/+1/0 with DRO=Auto active lifting shadows/midtones across all 8 scenes).",
+    "Auto WB interpretation differs between Adobe Camera Raw (As Shot) and Sony BIONZ X OOC JPEG across scenes (measured via neutral-region a*/b* shift in Phase 17C).",
+    "Lens distortion correction differs between ACR and Sony in-camera processing on Tamron E 28-75mm F2.8 A063 (S03..S08: translation-only RMSE 15.07-54.60 px reduced to radial 4-param RMSE 2.04-4.76 px); Viltrox 85mm F2.0 FE (S01-S02) is negligible (<0.33 px).",
+    "For D vs E specifically, the FL-inspired Soft Film XMP applies the same frozen FL-inspired 33^3 cube (resampled 32^3, gamut=1, primaries=0, gamma=1) over ACR Camera Portrait base, whereas E applies it over Sony BIONZ X OOC JPEG — inheriting the exact same upstream ACR-vs-BIONZ-X tone, WB, and DRO delta.",
+    "No claim is made that FL-inspired Soft Film equals official Sony FL, nor that un-normalized PC differences measure camera hardware performance."
+  ],
+  "fl_jpeg_engine_outputs": {
+    "S01": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S01_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 4000,
+      "height": 6000,
+      "bytes": 9133165,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "c5f7b4bd2585230573761379ee8a5829764c1026eff2c85334c6e4bf5b6817a1"
+    },
+    "S02": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S02_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 4000,
+      "height": 6000,
+      "bytes": 6991547,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "19928d12243ea7a4baa90f630f7e3ef146af3dee4a77869d1f58db584d4e6098"
+    },
+    "S03": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S03_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 4000,
+      "height": 6000,
+      "bytes": 5805690,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "30d9e087ea6bb9add47773dd55544d94f60da9fd17988c1f25e4b635f3347efa"
+    },
+    "S04": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S04_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 4000,
+      "height": 6000,
+      "bytes": 5644622,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "8ed26a1c4c8da3181e67e67f4cca1a79ea0ff20aa71f9899a1586227d7c2fd84"
+    },
+    "S05": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S05_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 4000,
+      "height": 6000,
+      "bytes": 6376097,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "6d989ed8e8e3dacc3e16c1dca788c56cc021086d9c6e1b9995f559e54324fdc1"
+    },
+    "S06": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S06_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 4000,
+      "height": 6000,
+      "bytes": 6260024,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "f2c60a63f9af9be8eb0461f4e8b512abcc3e589de40ec7fb2e670d78e3166e72"
+    },
+    "S07": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S07_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 6000,
+      "height": 4000,
+      "bytes": 4085005,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "b59409d3c0914b2c0aad8c4368fcb89ea49ddc098b80f1a7c7c5ae21c6b0a0ae"
+    },
+    "S08": {
+      "path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_PRODUCT_COMPLETION\\fl_jpeg_engine\\P19_S08_fl_jpeg_100.jpg",
+      "reused_existing": false,
+      "width": 6000,
+      "height": 4000,
+      "bytes": 6233918,
+      "icc_bytes": 3144,
+      "input_color_space": "sRGB (untagged)",
+      "sha256": "d6030b7611d17f8286b7cfb35f48f57afaec21a6175fbbd00848e0418be880f7"
+    }
+  },
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "manifest_id": "T12",
+      "title_vn": "Chân dung ánh sáng tự nhiên & rừng thông",
+      "resolution_wh": [
+        4000,
+        6000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:12:07 14:46:04",
+        "lens": "Viltrox 85mm F2.0 FE",
+        "focal_length": "85mm",
+        "iso": 100,
+        "shutter": "1/80s",
+        "aperture": "F4.5",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": 0
+        },
+        "dro_mode": "Auto",
+        "orientation": 8,
+        "scene_tags": [
+          "portrait",
+          "pine_forest",
+          "foliage"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 0.233,
+        "rmse_rad_px": 0.21,
+        "overlap_pct": 99.833,
+        "global_dx_px": -0.021,
+        "global_dy_px": 0.057
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 3.8247,
+          "de00_p95": 6.9073,
+          "de00_max": 46.5438,
+          "de00_chroma_eqL_mean": 2.7422,
+          "abs_dL_mean": 2.7947,
+          "signed_dL_eng_minus_raw": 2.5425
+        },
+        "D_vs_E": {
+          "de00_mean": 3.0448,
+          "de00_p95": 6.4355,
+          "de00_max": 41.2138,
+          "de00_chroma_eqL_mean": 2.5624,
+          "abs_dL_mean": 1.6409,
+          "signed_dL_eng_minus_raw": 0.6731
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 4.3152,
+            "de00_p95": 7.9194,
+            "de00_max": 36.9704,
+            "de00_chroma_eqL_mean": 3.4476,
+            "abs_dL_mean": 2.674,
+            "signed_dL_eng_minus_raw": -1.2654
+          },
+          "A_vs_C": {
+            "de00_mean": 4.1557,
+            "de00_p95": 7.3879,
+            "de00_max": 12.3471,
+            "de00_chroma_eqL_mean": 2.2023,
+            "abs_dL_mean": 3.8295,
+            "signed_dL_eng_minus_raw": 3.8079
+          },
+          "A_vs_D": {
+            "de00_mean": 4.3099,
+            "de00_p95": 8.088,
+            "de00_max": 36.9349,
+            "de00_chroma_eqL_mean": 3.588,
+            "abs_dL_mean": 2.4096,
+            "signed_dL_eng_minus_raw": -0.612
+          },
+          "A_vs_E": {
+            "de00_mean": 2.7378,
+            "de00_p95": 5.5821,
+            "de00_max": 12.1064,
+            "de00_chroma_eqL_mean": 2.0164,
+            "abs_dL_mean": 1.6655,
+            "signed_dL_eng_minus_raw": 1.2851
+          },
+          "B_vs_D": {
+            "de00_mean": 2.335,
+            "de00_p95": 6.1567,
+            "de00_max": 11.045,
+            "de00_chroma_eqL_mean": 2.1437,
+            "abs_dL_mean": 0.896,
+            "signed_dL_eng_minus_raw": -0.6534
+          },
+          "C_vs_E": {
+            "de00_mean": 3.0379,
+            "de00_p95": 6.8546,
+            "de00_max": 11.21,
+            "de00_chroma_eqL_mean": 2.0098,
+            "abs_dL_mean": 2.5255,
+            "signed_dL_eng_minus_raw": -2.5228
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 0.0263,
+          "B": 0.0084,
+          "C": 0.0204,
+          "D": 0.0058,
+          "E": 0.0189
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 0.0249,
+          "B": 0.0089,
+          "C": 0.0175,
+          "D": 0.0065,
+          "E": 0.0163
+        },
+        "whole_L_star": {
+          "A": 40.405,
+          "B": 41.671,
+          "C": 44.213,
+          "D": 41.017,
+          "E": 41.69
+        }
+      }
+    },
+    {
+      "scene_id": "S02",
+      "manifest_id": "T13",
+      "title_vn": "Chân dung ngược sáng & tán rừng thông",
+      "resolution_wh": [
+        4000,
+        6000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:12:07 14:53:34",
+        "lens": "Viltrox 85mm F2.0 FE",
+        "focal_length": "85mm",
+        "iso": 100,
+        "shutter": "1/200s",
+        "aperture": "F2.5",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": 0
+        },
+        "dro_mode": "Auto",
+        "orientation": 8,
+        "scene_tags": [
+          "portrait",
+          "backlight",
+          "foliage",
+          "pine_forest"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 0.323,
+        "rmse_rad_px": 0.321,
+        "overlap_pct": 99.833,
+        "global_dx_px": -0.014,
+        "global_dy_px": 0.041
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 3.1361,
+          "de00_p95": 6.2569,
+          "de00_max": 38.4663,
+          "de00_chroma_eqL_mean": 2.3357,
+          "abs_dL_mean": 2.0428,
+          "signed_dL_eng_minus_raw": 1.8258
+        },
+        "D_vs_E": {
+          "de00_mean": 2.4597,
+          "de00_p95": 5.7638,
+          "de00_max": 35.9524,
+          "de00_chroma_eqL_mean": 2.0901,
+          "abs_dL_mean": 1.2809,
+          "signed_dL_eng_minus_raw": 0.2804
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 5.3702,
+            "de00_p95": 11.106,
+            "de00_max": 32.6674,
+            "de00_chroma_eqL_mean": 4.4819,
+            "abs_dL_mean": 3.148,
+            "signed_dL_eng_minus_raw": -2.2337
+          },
+          "A_vs_C": {
+            "de00_mean": 4.8688,
+            "de00_p95": 10.782,
+            "de00_max": 12.8382,
+            "de00_chroma_eqL_mean": 3.0852,
+            "abs_dL_mean": 4.0884,
+            "signed_dL_eng_minus_raw": 4.0595
+          },
+          "A_vs_D": {
+            "de00_mean": 4.9097,
+            "de00_p95": 8.8192,
+            "de00_max": 33.6622,
+            "de00_chroma_eqL_mean": 4.4774,
+            "abs_dL_mean": 1.8075,
+            "signed_dL_eng_minus_raw": -0.2896
+          },
+          "A_vs_E": {
+            "de00_mean": 3.5544,
+            "de00_p95": 7.8828,
+            "de00_max": 11.6404,
+            "de00_chroma_eqL_mean": 3.1366,
+            "abs_dL_mean": 1.1688,
+            "signed_dL_eng_minus_raw": 0.57
+          },
+          "B_vs_D": {
+            "de00_mean": 3.8523,
+            "de00_p95": 9.469,
+            "de00_max": 11.5455,
+            "de00_chroma_eqL_mean": 3.4035,
+            "abs_dL_mean": 2.0329,
+            "signed_dL_eng_minus_raw": -1.9441
+          },
+          "C_vs_E": {
+            "de00_mean": 4.2756,
+            "de00_p95": 9.0995,
+            "de00_max": 11.4099,
+            "de00_chroma_eqL_mean": 3.0011,
+            "abs_dL_mean": 3.4919,
+            "signed_dL_eng_minus_raw": -3.4895
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 1.1413,
+          "B": 0.2175,
+          "C": 0.7428,
+          "D": 0.2044,
+          "E": 0.6819
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 1.1056,
+          "B": 0.2156,
+          "C": 0.7004,
+          "D": 0.2037,
+          "E": 0.6564
+        },
+        "whole_L_star": {
+          "A": 46.776,
+          "B": 49.01,
+          "C": 50.836,
+          "D": 47.066,
+          "E": 47.346
+        }
+      }
+    },
+    {
+      "scene_id": "S03",
+      "manifest_id": "T01",
+      "title_vn": "Da sáng, váy trắng & cỏ xanh ngoài trời",
+      "resolution_wh": [
+        4000,
+        6000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:10:11 09:03:34",
+        "lens": "E 28-75mm F2.8 A063",
+        "focal_length": "28mm",
+        "iso": 100,
+        "shutter": "1/1250s",
+        "aperture": "F2.8",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": 0
+        },
+        "dro_mode": "Auto",
+        "orientation": 8,
+        "scene_tags": [
+          "portrait",
+          "white_dress",
+          "foliage",
+          "overcast"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 16.326,
+        "rmse_rad_px": 3.183,
+        "overlap_pct": 97.687,
+        "global_dx_px": 5.043,
+        "global_dy_px": -5.635
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 6.7924,
+          "de00_p95": 12.5846,
+          "de00_max": 67.5913,
+          "de00_chroma_eqL_mean": 2.5324,
+          "abs_dL_mean": 7.0584,
+          "signed_dL_eng_minus_raw": 6.8926
+        },
+        "D_vs_E": {
+          "de00_mean": 5.2944,
+          "de00_p95": 9.905,
+          "de00_max": 64.4862,
+          "de00_chroma_eqL_mean": 2.1879,
+          "abs_dL_mean": 5.3807,
+          "signed_dL_eng_minus_raw": 5.0853
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 4.9952,
+            "de00_p95": 9.3163,
+            "de00_max": 63.7548,
+            "de00_chroma_eqL_mean": 3.7512,
+            "abs_dL_mean": 3.414,
+            "signed_dL_eng_minus_raw": 2.6937
+          },
+          "A_vs_C": {
+            "de00_mean": 4.8546,
+            "de00_p95": 10.9752,
+            "de00_max": 12.4812,
+            "de00_chroma_eqL_mean": 3.0057,
+            "abs_dL_mean": 4.2055,
+            "signed_dL_eng_minus_raw": 4.1988
+          },
+          "A_vs_D": {
+            "de00_mean": 5.9105,
+            "de00_p95": 12.1813,
+            "de00_max": 65.4901,
+            "de00_chroma_eqL_mean": 4.0931,
+            "abs_dL_mean": 4.7129,
+            "signed_dL_eng_minus_raw": 4.4007
+          },
+          "A_vs_E": {
+            "de00_mean": 3.3924,
+            "de00_p95": 7.4548,
+            "de00_max": 11.7805,
+            "de00_chroma_eqL_mean": 2.9001,
+            "abs_dL_mean": 1.2312,
+            "signed_dL_eng_minus_raw": 0.6846
+          },
+          "B_vs_D": {
+            "de00_mean": 3.3123,
+            "de00_p95": 8.8146,
+            "de00_max": 12.2884,
+            "de00_chroma_eqL_mean": 2.8572,
+            "abs_dL_mean": 1.7842,
+            "signed_dL_eng_minus_raw": -1.7069
+          },
+          "C_vs_E": {
+            "de00_mean": 4.1707,
+            "de00_p95": 9.5864,
+            "de00_max": 11.528,
+            "de00_chroma_eqL_mean": 2.8177,
+            "abs_dL_mean": 3.5145,
+            "signed_dL_eng_minus_raw": -3.5143
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 0.0008,
+          "B": 0.0024,
+          "C": 0.0007,
+          "D": 0.0017,
+          "E": 0.0006
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 0.0006,
+          "B": 0.0026,
+          "C": 0.0005,
+          "D": 0.0016,
+          "E": 0.0005
+        },
+        "whole_L_star": {
+          "A": 56.347,
+          "B": 53.653,
+          "C": 60.545,
+          "D": 51.946,
+          "E": 57.031
+        }
+      }
+    },
+    {
+      "scene_id": "S04",
+      "manifest_id": "V02",
+      "title_vn": "Da trong bóng râm & cỏ xanh nền",
+      "resolution_wh": [
+        4000,
+        6000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:10:25 16:08:32",
+        "lens": "E 28-75mm F2.8 A063",
+        "focal_length": "58mm",
+        "iso": 160,
+        "shutter": "1/1000s",
+        "aperture": "F2.8",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": 0
+        },
+        "dro_mode": "Auto",
+        "orientation": 8,
+        "scene_tags": [
+          "portrait",
+          "foliage"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 53.051,
+        "rmse_rad_px": 3.453,
+        "overlap_pct": 96.856,
+        "global_dx_px": -28.255,
+        "global_dy_px": 3.603
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 2.9476,
+          "de00_p95": 5.4231,
+          "de00_max": 66.5615,
+          "de00_chroma_eqL_mean": 1.8842,
+          "abs_dL_mean": 2.3924,
+          "signed_dL_eng_minus_raw": 2.1069
+        },
+        "D_vs_E": {
+          "de00_mean": 2.1483,
+          "de00_p95": 4.6176,
+          "de00_max": 68.2615,
+          "de00_chroma_eqL_mean": 1.5576,
+          "abs_dL_mean": 1.5678,
+          "signed_dL_eng_minus_raw": 0.3762
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 4.5488,
+            "de00_p95": 8.2611,
+            "de00_max": 67.5496,
+            "de00_chroma_eqL_mean": 3.3191,
+            "abs_dL_mean": 3.2059,
+            "signed_dL_eng_minus_raw": -2.0463
+          },
+          "A_vs_C": {
+            "de00_mean": 4.4585,
+            "de00_p95": 8.1684,
+            "de00_max": 12.1449,
+            "de00_chroma_eqL_mean": 2.4045,
+            "abs_dL_mean": 4.1677,
+            "signed_dL_eng_minus_raw": 4.1532
+          },
+          "A_vs_D": {
+            "de00_mean": 3.9265,
+            "de00_p95": 7.3419,
+            "de00_max": 67.4342,
+            "de00_chroma_eqL_mean": 2.8894,
+            "abs_dL_mean": 2.7055,
+            "signed_dL_eng_minus_raw": -0.6999
+          },
+          "A_vs_E": {
+            "de00_mean": 2.8179,
+            "de00_p95": 6.058,
+            "de00_max": 13.8097,
+            "de00_chroma_eqL_mean": 2.0718,
+            "abs_dL_mean": 1.545,
+            "signed_dL_eng_minus_raw": 1.0761
+          },
+          "B_vs_D": {
+            "de00_mean": 3.0726,
+            "de00_p95": 8.0691,
+            "de00_max": 11.5499,
+            "de00_chroma_eqL_mean": 2.7437,
+            "abs_dL_mean": 1.4554,
+            "signed_dL_eng_minus_raw": -1.3465
+          },
+          "C_vs_E": {
+            "de00_mean": 3.6432,
+            "de00_p95": 8.1891,
+            "de00_max": 11.1082,
+            "de00_chroma_eqL_mean": 2.4498,
+            "abs_dL_mean": 3.0774,
+            "signed_dL_eng_minus_raw": -3.0771
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 0.0236,
+          "B": 0.2133,
+          "C": 0.0111,
+          "D": 0.1981,
+          "E": 0.0091
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 0.019,
+          "B": 0.2156,
+          "C": 0.0067,
+          "D": 0.201,
+          "E": 0.0061
+        },
+        "whole_L_star": {
+          "A": 42.06,
+          "B": 44.106,
+          "C": 46.213,
+          "D": 42.76,
+          "E": 43.136
+        }
+      }
+    },
+    {
+      "scene_id": "S05",
+      "manifest_id": "T10",
+      "title_vn": "Trời xanh, biển mây & tán cây",
+      "resolution_wh": [
+        4000,
+        6000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:12:05 08:45:54",
+        "lens": "E 28-75mm F2.8 A063",
+        "focal_length": "28mm",
+        "iso": 125,
+        "shutter": "1/800s",
+        "aperture": "F6.3",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": 0
+        },
+        "dro_mode": "Auto",
+        "orientation": 8,
+        "scene_tags": [
+          "sky",
+          "cloud_sea",
+          "foliage"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 17.064,
+        "rmse_rad_px": 2.327,
+        "overlap_pct": 97.363,
+        "global_dx_px": -0.828,
+        "global_dy_px": -10.045
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 2.6326,
+          "de00_p95": 8.8282,
+          "de00_max": 54.5073,
+          "de00_chroma_eqL_mean": 1.6081,
+          "abs_dL_mean": 2.2132,
+          "signed_dL_eng_minus_raw": 1.4723
+        },
+        "D_vs_E": {
+          "de00_mean": 2.7314,
+          "de00_p95": 7.7442,
+          "de00_max": 49.5448,
+          "de00_chroma_eqL_mean": 1.7454,
+          "abs_dL_mean": 2.29,
+          "signed_dL_eng_minus_raw": -0.2729
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 6.347,
+            "de00_p95": 9.8111,
+            "de00_max": 48.6268,
+            "de00_chroma_eqL_mean": 5.1074,
+            "abs_dL_mean": 4.0878,
+            "signed_dL_eng_minus_raw": -2.4286
+          },
+          "A_vs_C": {
+            "de00_mean": 5.7878,
+            "de00_p95": 8.864,
+            "de00_max": 11.9847,
+            "de00_chroma_eqL_mean": 4.4973,
+            "abs_dL_mean": 3.9129,
+            "signed_dL_eng_minus_raw": 3.9009
+          },
+          "A_vs_D": {
+            "de00_mean": 8.5139,
+            "de00_p95": 13.9262,
+            "de00_max": 48.8877,
+            "de00_chroma_eqL_mean": 7.3705,
+            "abs_dL_mean": 4.4501,
+            "signed_dL_eng_minus_raw": -2.7131
+          },
+          "A_vs_E": {
+            "de00_mean": 6.9707,
+            "de00_p95": 12.4062,
+            "de00_max": 14.0692,
+            "de00_chroma_eqL_mean": 6.426,
+            "abs_dL_mean": 2.6038,
+            "signed_dL_eng_minus_raw": 2.4402
+          },
+          "B_vs_D": {
+            "de00_mean": 3.6338,
+            "de00_p95": 6.0366,
+            "de00_max": 10.4544,
+            "de00_chroma_eqL_mean": 3.4986,
+            "abs_dL_mean": 0.9506,
+            "signed_dL_eng_minus_raw": 0.2845
+          },
+          "C_vs_E": {
+            "de00_mean": 3.5385,
+            "de00_p95": 5.6894,
+            "de00_max": 10.4474,
+            "de00_chroma_eqL_mean": 3.1739,
+            "abs_dL_mean": 1.4639,
+            "signed_dL_eng_minus_raw": -1.4607
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 0.0,
+          "B": 0.0001,
+          "C": 0.0,
+          "D": 0.0,
+          "E": 0.0
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 0.0,
+          "B": 0.0001,
+          "C": 0.0,
+          "D": 0.0,
+          "E": 0.0
+        },
+        "whole_L_star": {
+          "A": 45.179,
+          "B": 47.607,
+          "C": 49.08,
+          "D": 47.892,
+          "E": 47.619
+        }
+      }
+    },
+    {
+      "scene_id": "S06",
+      "manifest_id": "T06",
+      "title_vn": "Hoàng hôn ngược sáng & sunstar F18",
+      "resolution_wh": [
+        4000,
+        6000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:11:14 17:10:09",
+        "lens": "E 28-75mm F2.8 A063",
+        "focal_length": "68mm",
+        "iso": 100,
+        "shutter": "1/6s",
+        "aperture": "F18",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": -1
+        },
+        "dro_mode": "Auto",
+        "orientation": 8,
+        "scene_tags": [
+          "portrait",
+          "ethnic_attire",
+          "backlight",
+          "harsh_sun",
+          "sunset"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 54.602,
+        "rmse_rad_px": 4.762,
+        "overlap_pct": 96.587,
+        "global_dx_px": -10.002,
+        "global_dy_px": -8.476
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 5.2531,
+          "de00_p95": 10.6657,
+          "de00_max": 66.6307,
+          "de00_chroma_eqL_mean": 3.524,
+          "abs_dL_mean": 4.679,
+          "signed_dL_eng_minus_raw": 3.8507
+        },
+        "D_vs_E": {
+          "de00_mean": 4.6985,
+          "de00_p95": 9.485,
+          "de00_max": 67.577,
+          "de00_chroma_eqL_mean": 3.2918,
+          "abs_dL_mean": 4.0662,
+          "signed_dL_eng_minus_raw": 2.8199
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 4.5052,
+            "de00_p95": 9.4043,
+            "de00_max": 63.2142,
+            "de00_chroma_eqL_mean": 3.1554,
+            "abs_dL_mean": 3.9571,
+            "signed_dL_eng_minus_raw": 1.6821
+          },
+          "A_vs_C": {
+            "de00_mean": 2.5061,
+            "de00_p95": 6.1087,
+            "de00_max": 11.7427,
+            "de00_chroma_eqL_mean": 1.4968,
+            "abs_dL_mean": 2.2069,
+            "signed_dL_eng_minus_raw": 2.1686
+          },
+          "A_vs_D": {
+            "de00_mean": 4.8061,
+            "de00_p95": 10.2349,
+            "de00_max": 64.4366,
+            "de00_chroma_eqL_mean": 3.5837,
+            "abs_dL_mean": 3.9054,
+            "signed_dL_eng_minus_raw": 2.2005
+          },
+          "A_vs_E": {
+            "de00_mean": 1.6995,
+            "de00_p95": 4.1136,
+            "de00_max": 13.6588,
+            "de00_chroma_eqL_mean": 1.2374,
+            "abs_dL_mean": 1.0863,
+            "signed_dL_eng_minus_raw": 0.6194
+          },
+          "B_vs_D": {
+            "de00_mean": 1.3795,
+            "de00_p95": 3.4687,
+            "de00_max": 10.4359,
+            "de00_chroma_eqL_mean": 1.2007,
+            "abs_dL_mean": 0.6655,
+            "signed_dL_eng_minus_raw": -0.5184
+          },
+          "C_vs_E": {
+            "de00_mean": 1.8919,
+            "de00_p95": 3.9266,
+            "de00_max": 9.0911,
+            "de00_chroma_eqL_mean": 1.3294,
+            "abs_dL_mean": 1.5506,
+            "signed_dL_eng_minus_raw": -1.5492
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 13.4738,
+          "B": 5.9135,
+          "C": 10.258,
+          "D": 5.5442,
+          "E": 9.7839
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 13.2326,
+          "B": 6.0921,
+          "C": 9.8003,
+          "D": 5.7151,
+          "E": 9.4981
+        },
+        "whole_L_star": {
+          "A": 48.265,
+          "B": 46.583,
+          "C": 50.434,
+          "D": 46.065,
+          "E": 48.885
+        }
+      }
+    },
+    {
+      "scene_id": "S07",
+      "manifest_id": "T03",
+      "title_vn": "Trong nhà ánh sáng mềm, váy hoa & tường trắng",
+      "resolution_wh": [
+        6000,
+        4000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:10:27 09:03:04",
+        "lens": "E 28-75mm F2.8 A063",
+        "focal_length": "28mm",
+        "iso": 640,
+        "shutter": "1/160s",
+        "aperture": "F2.8",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": 0
+        },
+        "dro_mode": "Auto",
+        "orientation": 1,
+        "scene_tags": [
+          "portrait",
+          "white_dress",
+          "flowers"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 15.073,
+        "rmse_rad_px": 2.553,
+        "overlap_pct": 97.735,
+        "global_dx_px": 4.611,
+        "global_dy_px": -6.143
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 3.8103,
+          "de00_p95": 9.7738,
+          "de00_max": 60.9841,
+          "de00_chroma_eqL_mean": 2.0086,
+          "abs_dL_mean": 3.651,
+          "signed_dL_eng_minus_raw": 3.5466
+        },
+        "D_vs_E": {
+          "de00_mean": 2.9021,
+          "de00_p95": 7.5392,
+          "de00_max": 57.2897,
+          "de00_chroma_eqL_mean": 1.839,
+          "abs_dL_mean": 2.2409,
+          "signed_dL_eng_minus_raw": 1.8337
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 3.1835,
+            "de00_p95": 6.3461,
+            "de00_max": 54.8535,
+            "de00_chroma_eqL_mean": 2.2735,
+            "abs_dL_mean": 2.5211,
+            "signed_dL_eng_minus_raw": -1.0394
+          },
+          "A_vs_C": {
+            "de00_mean": 3.7783,
+            "de00_p95": 6.0011,
+            "de00_max": 11.432,
+            "de00_chroma_eqL_mean": 1.2208,
+            "abs_dL_mean": 4.5875,
+            "signed_dL_eng_minus_raw": 4.586
+          },
+          "A_vs_D": {
+            "de00_mean": 3.2072,
+            "de00_p95": 6.3817,
+            "de00_max": 54.3642,
+            "de00_chroma_eqL_mean": 2.6379,
+            "abs_dL_mean": 1.6901,
+            "signed_dL_eng_minus_raw": 0.2835
+          },
+          "A_vs_E": {
+            "de00_mean": 2.249,
+            "de00_p95": 3.9576,
+            "de00_max": 10.0772,
+            "de00_chroma_eqL_mean": 1.4797,
+            "abs_dL_mean": 1.8376,
+            "signed_dL_eng_minus_raw": 1.5501
+          },
+          "B_vs_D": {
+            "de00_mean": 1.7629,
+            "de00_p95": 3.1568,
+            "de00_max": 11.3433,
+            "de00_chroma_eqL_mean": 1.2944,
+            "abs_dL_mean": 1.3657,
+            "signed_dL_eng_minus_raw": -1.323
+          },
+          "C_vs_E": {
+            "de00_mean": 2.5623,
+            "de00_p95": 3.5613,
+            "de00_max": 10.8078,
+            "de00_chroma_eqL_mean": 1.0175,
+            "abs_dL_mean": 3.0359,
+            "signed_dL_eng_minus_raw": -3.0359
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 0.0,
+          "B": 0.0052,
+          "C": 0.0001,
+          "D": 0.0023,
+          "E": 0.0
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 0.0,
+          "B": 0.0028,
+          "C": 0.0,
+          "D": 0.0005,
+          "E": 0.0
+        },
+        "whole_L_star": {
+          "A": 69.927,
+          "B": 70.966,
+          "C": 74.513,
+          "D": 69.643,
+          "E": 71.477
+        }
+      }
+    },
+    {
+      "scene_id": "S08",
+      "manifest_id": "T11",
+      "title_vn": "Cảnh đêm đèn mái ấm & trời sao (30s)",
+      "resolution_wh": [
+        6000,
+        4000
+      ],
+      "exif": {
+        "camera_model": "ILCE-7C",
+        "software": "ILCE-7C v2.00",
+        "datetime": "2026:12:05 21:14:04",
+        "lens": "E 28-75mm F2.8 A063",
+        "focal_length": "28mm",
+        "iso": 3200,
+        "shutter": "30s",
+        "aperture": "F2.8",
+        "ev_comp": 0.0,
+        "wb_mode": "Auto",
+        "creative_style": "Portrait",
+        "creative_style_params": {
+          "contrast": -1,
+          "saturation": 1,
+          "sharpness": 0
+        },
+        "dro_mode": "Auto",
+        "orientation": 1,
+        "scene_tags": [
+          "high_iso",
+          "sky",
+          "foliage"
+        ]
+      },
+      "registration": {
+        "reg_mode": "radial_4param",
+        "rmse_trans_px": 17.205,
+        "rmse_rad_px": 2.041,
+        "overlap_pct": 97.57,
+        "global_dx_px": 7.559,
+        "global_dy_px": 5.518
+      },
+      "wb_neutral_diagnostic": {},
+      "whole_image_registered": {
+        "B_vs_C": {
+          "de00_mean": 4.5348,
+          "de00_p95": 8.2522,
+          "de00_max": 72.6169,
+          "de00_chroma_eqL_mean": 2.9204,
+          "abs_dL_mean": 3.4864,
+          "signed_dL_eng_minus_raw": 2.8162
+        },
+        "D_vs_E": {
+          "de00_mean": 3.8254,
+          "de00_p95": 6.7262,
+          "de00_max": 72.5259,
+          "de00_chroma_eqL_mean": 2.7869,
+          "abs_dL_mean": 2.59,
+          "signed_dL_eng_minus_raw": 0.8381
+        },
+        "context_pairs": {
+          "A_vs_B": {
+            "de00_mean": 4.4568,
+            "de00_p95": 8.1272,
+            "de00_max": 72.4695,
+            "de00_chroma_eqL_mean": 3.403,
+            "abs_dL_mean": 2.8527,
+            "signed_dL_eng_minus_raw": -0.8245
+          },
+          "A_vs_C": {
+            "de00_mean": 3.543,
+            "de00_p95": 5.8313,
+            "de00_max": 12.2977,
+            "de00_chroma_eqL_mean": 1.0443,
+            "abs_dL_mean": 3.653,
+            "signed_dL_eng_minus_raw": 3.6408
+          },
+          "A_vs_D": {
+            "de00_mean": 4.1465,
+            "de00_p95": 8.0617,
+            "de00_max": 72.8686,
+            "de00_chroma_eqL_mean": 3.1121,
+            "abs_dL_mean": 2.6894,
+            "signed_dL_eng_minus_raw": -0.7917
+          },
+          "A_vs_E": {
+            "de00_mean": 1.9274,
+            "de00_p95": 3.41,
+            "de00_max": 11.2263,
+            "de00_chroma_eqL_mean": 0.7852,
+            "abs_dL_mean": 1.6935,
+            "signed_dL_eng_minus_raw": 1.6298
+          },
+          "B_vs_D": {
+            "de00_mean": 1.3251,
+            "de00_p95": 3.3619,
+            "de00_max": 13.7145,
+            "de00_chroma_eqL_mean": 1.1624,
+            "abs_dL_mean": 0.5553,
+            "signed_dL_eng_minus_raw": -0.0328
+          },
+          "C_vs_E": {
+            "de00_mean": 2.1149,
+            "de00_p95": 3.4468,
+            "de00_max": 10.1001,
+            "de00_chroma_eqL_mean": 0.912,
+            "abs_dL_mean": 2.0115,
+            "signed_dL_eng_minus_raw": -2.0109
+          }
+        },
+        "whole_clip_any254_pct": {
+          "A": 2.3305,
+          "B": 1.2003,
+          "C": 1.5052,
+          "D": 1.1713,
+          "E": 1.3967
+        },
+        "whole_clip_valid_intersection_pct": {
+          "A": 2.1726,
+          "B": 1.2077,
+          "C": 1.2654,
+          "D": 1.1756,
+          "E": 1.2146
+        },
+        "whole_L_star": {
+          "A": 40.593,
+          "B": 41.418,
+          "C": 44.234,
+          "D": 41.385,
+          "E": 42.223
+        }
+      }
+    }
+  ],
+  "visual_proof": {
+    "scene_boards_count": 8,
+    "scene_boards": [
+      {
+        "scene_id": "S01",
+        "path": "01_scenes/S01_5way_AE.jpg",
+        "width": 2248,
+        "height": 2432,
+        "tile_size_wh": [
+          720,
+          1080
+        ],
+        "bytes": 2083668,
+        "icc_bytes": 3144,
+        "sha256": "432090e9e2ec20c4ce0bbfc7cdef5230dc66321af3fc5d4d43d20ff8cb1e9770"
+      },
+      {
+        "scene_id": "S02",
+        "path": "01_scenes/S02_5way_AE.jpg",
+        "width": 2248,
+        "height": 2432,
+        "tile_size_wh": [
+          720,
+          1080
+        ],
+        "bytes": 1988481,
+        "icc_bytes": 3144,
+        "sha256": "6d0c49dfce37c79c76c487948fa2846e4a7463a74f18b8b2b54bcdbbce5ab5bf"
+      },
+      {
+        "scene_id": "S03",
+        "path": "01_scenes/S03_5way_AE.jpg",
+        "width": 2248,
+        "height": 2432,
+        "tile_size_wh": [
+          720,
+          1080
+        ],
+        "bytes": 2034875,
+        "icc_bytes": 3144,
+        "sha256": "469b5374566754c1a526010a9123619659004381962d9dd5b955fedfbb684ebd"
+      },
+      {
+        "scene_id": "S04",
+        "path": "01_scenes/S04_5way_AE.jpg",
+        "width": 2248,
+        "height": 2432,
+        "tile_size_wh": [
+          720,
+          1080
+        ],
+        "bytes": 1853954,
+        "icc_bytes": 3144,
+        "sha256": "cc8bd4b73ef5a14ca7dfdb3b219a0f567c8d3fc41eac5c05800a5c6ecbcfc9b8"
+      },
+      {
+        "scene_id": "S05",
+        "path": "01_scenes/S05_5way_AE.jpg",
+        "width": 2248,
+        "height": 2432,
+        "tile_size_wh": [
+          720,
+          1080
+        ],
+        "bytes": 1720739,
+        "icc_bytes": 3144,
+        "sha256": "742dd86068474f7149116afde66ac0352c39d9dacd7864ad789db091c947118b"
+      },
+      {
+        "scene_id": "S06",
+        "path": "01_scenes/S06_5way_AE.jpg",
+        "width": 2248,
+        "height": 2432,
+        "tile_size_wh": [
+          720,
+          1080
+        ],
+        "bytes": 2375882,
+        "icc_bytes": 3144,
+        "sha256": "285f23bc78a98d7608e6e87901f0ae2774530d9a43cf8f7e8d9aaef7d856acd5"
+      },
+      {
+        "scene_id": "S07",
+        "path": "01_scenes/S07_5way_AE.jpg",
+        "width": 2968,
+        "height": 1552,
+        "tile_size_wh": [
+          960,
+          640
+        ],
+        "bytes": 1099099,
+        "icc_bytes": 3144,
+        "sha256": "5bd435a173725060ffd8de39781e3122053fbe4afa635fdbea795678f26729dc"
+      },
+      {
+        "scene_id": "S08",
+        "path": "01_scenes/S08_5way_AE.jpg",
+        "width": 2968,
+        "height": 1552,
+        "tile_size_wh": [
+          960,
+          640
+        ],
+        "bytes": 1218912,
+        "icc_bytes": 3144,
+        "sha256": "5d34f049f46ed7a7d922c097fc7acf1854959b5a0baed95138393934e45d3cd5"
+      }
+    ],
+    "crop_sheets_count": 6,
+    "total_1to1_tiles_verified": 95,
+    "global_1to1_max_abs_diff": 0,
+    "crop_sheets": [
+      {
+        "filename": "crop_01_face_skin_1to1.png",
+        "path": "02_crops_1to1/crop_01_face_skin_1to1.png",
+        "width": 2496,
+        "height": 2282,
+        "bytes": 6746917,
+        "icc_bytes": 3144,
+        "sha256": "ff42fd0e8eab89e0cf559cdd3c1a6f19832de7b69e791109514f8ab525a5767f",
+        "tiles_verified": 20,
+        "max_abs_diff": 0,
+        "rows": [
+          {
+            "scene_id": "S01",
+            "label": "S01 · Da mặt ánh sáng tự nhiên (Viltrox 85mm · ISO 100)",
+            "roi_bd_xywh": [
+              2160,
+              1860,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2160,
+              1860,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              -0.01,
+              -0.007
+            ]
+          },
+          {
+            "scene_id": "S03",
+            "label": "S03 · Da mặt sáng ngoài trời (Tamron 28mm · ISO 100)",
+            "roi_bd_xywh": [
+              2400,
+              2400,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2393,
+              2403,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              -7,
+              3
+            ],
+            "raw_radial_shift_px": [
+              -6.767,
+              3.391
+            ]
+          },
+          {
+            "scene_id": "S04",
+            "label": "S04 · Da mặt trong bóng râm (Tamron 58mm · ISO 160)",
+            "roi_bd_xywh": [
+              1560,
+              1440,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              1553,
+              1390,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              -7,
+              -50
+            ],
+            "raw_radial_shift_px": [
+              -7.425,
+              -50.402
+            ]
+          },
+          {
+            "scene_id": "S07",
+            "label": "S07 · Da mặt trong nhà ánh sáng mềm (Tamron 28mm · ISO 640)",
+            "roi_bd_xywh": [
+              2460,
+              1560,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2464,
+              1562,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              4,
+              2
+            ],
+            "raw_radial_shift_px": [
+              4.053,
+              2.341
+            ]
+          }
+        ]
+      },
+      {
+        "filename": "crop_02_hair_eyes_1to1.png",
+        "path": "02_crops_1to1/crop_02_hair_eyes_1to1.png",
+        "width": 2496,
+        "height": 2282,
+        "bytes": 7114807,
+        "icc_bytes": 3144,
+        "sha256": "c3f1e75f0d6d1257c4e688622496ee4de8f129d14d1e7fdbd16fb036846225bd",
+        "tiles_verified": 20,
+        "max_abs_diff": 0,
+        "rows": [
+          {
+            "scene_id": "S01",
+            "label": "S01 · Mắt, lông mi & kết cấu da (Viltrox 85mm)",
+            "roi_bd_xywh": [
+              2160,
+              1860,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2160,
+              1860,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              -0.01,
+              -0.007
+            ]
+          },
+          {
+            "scene_id": "S01",
+            "label": "S01 · Chân tóc & bokeh rừng thông (Viltrox 85mm)",
+            "roi_bd_xywh": [
+              2800,
+              1800,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2800,
+              1800,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              -0.014,
+              -0.016
+            ]
+          },
+          {
+            "scene_id": "S02",
+            "label": "S02 · Góc nghiêng & viền tóc ngược sáng (Viltrox 85mm)",
+            "roi_bd_xywh": [
+              2080,
+              2400,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2080,
+              2400,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              -0.083,
+              0.003
+            ]
+          },
+          {
+            "scene_id": "S02",
+            "label": "S02 · Tóc ngược sáng rim-light (Viltrox 85mm)",
+            "roi_bd_xywh": [
+              2720,
+              2640,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2720,
+              2640,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              -0.096,
+              -0.004
+            ]
+          }
+        ]
+      },
+      {
+        "filename": "crop_03_white_dress_1to1.png",
+        "path": "02_crops_1to1/crop_03_white_dress_1to1.png",
+        "width": 2496,
+        "height": 1748,
+        "bytes": 2652089,
+        "icc_bytes": 3144,
+        "sha256": "e71af5c883694e9bbfbe0de28842c27310c0e45ff4f166a3a6c1c035fd8f9e5d",
+        "tiles_verified": 15,
+        "max_abs_diff": 0,
+        "rows": [
+          {
+            "scene_id": "S03",
+            "label": "S03 · Nếp váy trắng ngoài trời (Tamron 28mm · ISO 100)",
+            "roi_bd_xywh": [
+              3160,
+              3720,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              3155,
+              3716,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              -5,
+              -4
+            ],
+            "raw_radial_shift_px": [
+              -5.499,
+              -3.984
+            ]
+          },
+          {
+            "scene_id": "S07",
+            "label": "S07 · Váy hoa trắng trong nhà (Tamron 28mm · ISO 640)",
+            "roi_bd_xywh": [
+              2760,
+              3200,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2761,
+              3192,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              1,
+              -8
+            ],
+            "raw_radial_shift_px": [
+              0.871,
+              -7.644
+            ]
+          },
+          {
+            "scene_id": "S07",
+            "label": "S07 · Tường trắng trung tính kiểm WB (Tamron 28mm · ISO 640)",
+            "roi_bd_xywh": [
+              4020,
+              1440,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              4013,
+              1442,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              -7,
+              2
+            ],
+            "raw_radial_shift_px": [
+              -7.29,
+              2.293
+            ]
+          }
+        ]
+      },
+      {
+        "filename": "crop_04_pine_foliage_1to1.png",
+        "path": "02_crops_1to1/crop_04_pine_foliage_1to1.png",
+        "width": 2496,
+        "height": 1748,
+        "bytes": 3361607,
+        "icc_bytes": 3144,
+        "sha256": "b72071ee4d0afe23291b7943fd32c6434ef5930da00287b1876929cbef5128f3",
+        "tiles_verified": 15,
+        "max_abs_diff": 0,
+        "rows": [
+          {
+            "scene_id": "S01",
+            "label": "S01 · Lá rừng thông bokeh (Viltrox 85mm)",
+            "roi_bd_xywh": [
+              3160,
+              720,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              3160,
+              720,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              0.043,
+              -0.092
+            ]
+          },
+          {
+            "scene_id": "S02",
+            "label": "S02 · Tán thông ngược sáng (Viltrox 85mm)",
+            "roi_bd_xywh": [
+              1280,
+              960,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              1280,
+              960,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              -0.07,
+              0.006
+            ]
+          },
+          {
+            "scene_id": "S04",
+            "label": "S04 · Cỏ xanh nền ngoài trời (Tamron 58mm)",
+            "roi_bd_xywh": [
+              3360,
+              1440,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              3408,
+              1401,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              48,
+              -39
+            ],
+            "raw_radial_shift_px": [
+              48.264,
+              -39.17
+            ]
+          }
+        ]
+      },
+      {
+        "filename": "crop_05_sky_1to1.png",
+        "path": "02_crops_1to1/crop_05_sky_1to1.png",
+        "width": 2496,
+        "height": 1214,
+        "bytes": 2161819,
+        "icc_bytes": 3144,
+        "sha256": "d96c9066957fc864305911ccecb6cb6200631bf5f52d4c1b788da83f5dd6ce46",
+        "tiles_verified": 10,
+        "max_abs_diff": 0,
+        "rows": [
+          {
+            "scene_id": "S05",
+            "label": "S05 · Chuyển sắc trời xanh thuần — soi banding (Tamron 28mm)",
+            "roi_bd_xywh": [
+              960,
+              720,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              958,
+              716,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              -2,
+              -4
+            ],
+            "raw_radial_shift_px": [
+              -1.71,
+              -4.448
+            ]
+          },
+          {
+            "scene_id": "S05",
+            "label": "S05 · Biển mây & đường chân trời (Tamron 28mm)",
+            "roi_bd_xywh": [
+              560,
+              3480,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              568,
+              3476,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              8,
+              -4
+            ],
+            "raw_radial_shift_px": [
+              7.878,
+              -4.486
+            ]
+          }
+        ]
+      },
+      {
+        "filename": "crop_06_backlight_highlights_1to1.png",
+        "path": "02_crops_1to1/crop_06_backlight_highlights_1to1.png",
+        "width": 2496,
+        "height": 1748,
+        "bytes": 2603137,
+        "icc_bytes": 3144,
+        "sha256": "c66b8efb28e6db8ff6d0ce5cff41936a0b892260f301992db9126ea1d6499134",
+        "tiles_verified": 15,
+        "max_abs_diff": 0,
+        "rows": [
+          {
+            "scene_id": "S06",
+            "label": "S06 · Hoàng hôn ngược sáng F18 — sunstar & viền tóc (Tamron 68mm)",
+            "roi_bd_xywh": [
+              2240,
+              1920,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2258,
+              1885,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              18,
+              -35
+            ],
+            "raw_radial_shift_px": [
+              18.48,
+              -34.778
+            ]
+          },
+          {
+            "scene_id": "S02",
+            "label": "S02 · Tán lá ngược sáng & đĩa bokeh sáng (Viltrox 85mm)",
+            "roi_bd_xywh": [
+              2160,
+              720,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              2160,
+              720,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              0,
+              0
+            ],
+            "raw_radial_shift_px": [
+              -0.075,
+              -0.003
+            ]
+          },
+          {
+            "scene_id": "S06",
+            "label": "S06 · Vùng trời hoàng hôn highlight (Tamron 68mm)",
+            "roi_bd_xywh": [
+              760,
+              300,
+              480,
+              480
+            ],
+            "roi_ace_xywh": [
+              737,
+              246,
+              480,
+              480
+            ],
+            "int_shift_px": [
+              -23,
+              -54
+            ],
+            "raw_radial_shift_px": [
+              -23.042,
+              -53.67
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "csv_path": "phase19_5way_metrics.csv",
+  "csv_row_count": 74
+}

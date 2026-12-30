@@ -1,0 +1,1047 @@
+{
+  "schema": "phase22c-manifest-v2",
+  "evidence_level": "B",
+  "status": "CANDIDATE",
+  "preprocessing": {
+    "auto_exposure": false,
+    "auto_wb": false,
+    "histogram_stretch": false,
+    "resize": false
+  },
+  "locked_before_scoring": true,
+  "roi_lock_basis": "Reference panels visually inspected; absent categories null",
+  "panel_extraction": {
+    "strip_panel_width_px": 460,
+    "gap_px": 10,
+    "header_plus_label_px": 102,
+    "panel_order": [
+      "stock",
+      "baseline",
+      "candidate",
+      "reference"
+    ],
+    "excluded_bottom_px_all_roles": 30,
+    "reason": "exclude Level-B watermark pill uniformly; no resize/colour correction"
+  },
+  "icc_note": "PNG strips/panels carry no embedded ICC; declared sRGB from optimizer RGB pipeline, byte-verified absent ICC",
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "split": "tuning",
+      "rois": {
+        "face_skin": [
+          0.38,
+          0.25,
+          0.56,
+          0.44
+        ],
+        "eyes_hair": [
+          0.3,
+          0.17,
+          0.65,
+          0.5
+        ],
+        "white_dress": null,
+        "greenery_pine_forest": [
+          0.02,
+          0.02,
+          0.25,
+          0.3
+        ],
+        "sky": null,
+        "backlight": [
+          0.65,
+          0.05,
+          0.95,
+          0.35
+        ],
+        "highlight": [
+          0.68,
+          0.08,
+          0.92,
+          0.28
+        ],
+        "shadow": [
+          0.0,
+          0.0,
+          0.12,
+          0.25
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S01_reference.png",
+            "sha256": "f3458fc658a0dd937dbf17d9f68257b8ebef49065882e5c87dd1d1bd369c1dec",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S01_baseline.png",
+            "sha256": "6b07494d813b22b3d2e78c2f8cdbf7db4e488e49d1c58bf574a06e6f7c3a7f4a",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S01_candidate.png",
+            "sha256": "729d100958f378fc021741f07dc1c77356fb2919b564edb304b13d8a34669be0",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S01_reference.png",
+            "sha256": "bd7f98ce3f74bee5dbb0a2aa67298b7a98479c522770c072825833e02e9598b5",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S01_baseline.png",
+            "sha256": "6b07494d813b22b3d2e78c2f8cdbf7db4e488e49d1c58bf574a06e6f7c3a7f4a",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S01_candidate.png",
+            "sha256": "4925d12e9c67a0b6b3a64b028e65e005acd151e2e832ac0260d98b81a91140c5",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S01_tuning_compare.png",
+        "FL": "antigravity/renders/FL_S01_tuning_compare.png"
+      }
+    },
+    {
+      "scene_id": "S02",
+      "split": "tuning",
+      "rois": {
+        "face_skin": [
+          0.68,
+          0.4,
+          0.76,
+          0.5
+        ],
+        "eyes_hair": [
+          0.68,
+          0.35,
+          0.9,
+          0.64
+        ],
+        "white_dress": null,
+        "greenery_pine_forest": [
+          0.05,
+          0.1,
+          0.45,
+          0.45
+        ],
+        "sky": null,
+        "backlight": [
+          0.05,
+          0.05,
+          0.55,
+          0.45
+        ],
+        "highlight": [
+          0.15,
+          0.12,
+          0.45,
+          0.35
+        ],
+        "shadow": [
+          0.82,
+          0.02,
+          0.98,
+          0.35
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S02_reference.png",
+            "sha256": "0973b5213dfe25b9435307f90d2b01744ad4ebc6391de73aeb6c93604efa1746",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S02_baseline.png",
+            "sha256": "c48740d4c438efb6ad5ac12114292529b4a06317d13c89ce92a1a1f50f9f096c",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S02_candidate.png",
+            "sha256": "a247d0259cca8825f44d1722b5369a345a4be6777f762673ffc1b476a61d54fa",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S02_reference.png",
+            "sha256": "b88e7bd1d306c0a7950511269370f437a8c2a161cecf8a7fe4c8bb2d2c1beef2",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S02_baseline.png",
+            "sha256": "c48740d4c438efb6ad5ac12114292529b4a06317d13c89ce92a1a1f50f9f096c",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S02_candidate.png",
+            "sha256": "513b48477c0639ba4058804075aecd64fbc70179821dc71cb4d76dec6c72a2bc",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S02_tuning_compare.png",
+        "FL": "antigravity/renders/FL_S02_tuning_compare.png"
+      }
+    },
+    {
+      "scene_id": "S03",
+      "split": "tuning",
+      "rois": {
+        "face_skin": [
+          0.34,
+          0.42,
+          0.44,
+          0.52
+        ],
+        "eyes_hair": [
+          0.33,
+          0.4,
+          0.48,
+          0.6
+        ],
+        "white_dress": [
+          0.36,
+          0.56,
+          0.52,
+          0.82
+        ],
+        "greenery_pine_forest": [
+          0.02,
+          0.78,
+          0.3,
+          0.97
+        ],
+        "sky": [
+          0.45,
+          0.02,
+          0.75,
+          0.25
+        ],
+        "backlight": [
+          0.45,
+          0.05,
+          0.8,
+          0.35
+        ],
+        "highlight": [
+          0.08,
+          0.5,
+          0.3,
+          0.68
+        ],
+        "shadow": [
+          0.02,
+          0.3,
+          0.15,
+          0.45
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S03_reference.png",
+            "sha256": "8e80bfd232de2432da2b185156262551cf3117f8442efd468e1923c089cdd78e",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S03_baseline.png",
+            "sha256": "4fe11ed98b48a06488991a0f3065bbc479395aba8342148e52e1ad82c93674fe",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S03_candidate.png",
+            "sha256": "32b7375d9b9eabaa5427e1736d730946b9389f4ef92526a1570a9cd2a7a06305",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S03_reference.png",
+            "sha256": "ddbe91c99226ea90fa9de080fbba319154c31cdcb47b1d9acad0b83de2c08a26",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S03_baseline.png",
+            "sha256": "4fe11ed98b48a06488991a0f3065bbc479395aba8342148e52e1ad82c93674fe",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S03_candidate.png",
+            "sha256": "dccd95aaf5433c19585c4d71de593a2b9dc1f28e80076a1fc037eeb42efb63a2",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S03_tuning_compare.png",
+        "FL": "antigravity/renders/FL_S03_tuning_compare.png"
+      }
+    },
+    {
+      "scene_id": "S04",
+      "split": "holdout",
+      "rois": {
+        "face_skin": [
+          0.62,
+          0.22,
+          0.72,
+          0.36
+        ],
+        "eyes_hair": [
+          0.58,
+          0.18,
+          0.75,
+          0.55
+        ],
+        "white_dress": null,
+        "greenery_pine_forest": [
+          0.02,
+          0.18,
+          0.35,
+          0.38
+        ],
+        "sky": null,
+        "backlight": null,
+        "highlight": [
+          0.05,
+          0.75,
+          0.35,
+          0.92
+        ],
+        "shadow": [
+          0.02,
+          0.02,
+          0.3,
+          0.15
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S04_reference.png",
+            "sha256": "f88e019e9743a5da874f419c9189cd74d141d2f0fe106f23d35c32f4390488aa",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S04_baseline.png",
+            "sha256": "f65a713dd0dce8e965ddefa67079654bab26867ea7cc06911f8263f85edf951c",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S04_candidate.png",
+            "sha256": "c44a946952b2dfe1645f453441cc34fb130146e10be460618cf16fc111ca446a",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S04_reference.png",
+            "sha256": "33b6ec93ce952f85b13d3d480a02c91194901a7400018cb195404fd600b1603a",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S04_baseline.png",
+            "sha256": "f65a713dd0dce8e965ddefa67079654bab26867ea7cc06911f8263f85edf951c",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S04_candidate.png",
+            "sha256": "1aeb071d1d634707d5724329bba4c8a8e902ba1afee0ad8de00346b1e73fd9cb",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S04_holdout_compare.png",
+        "FL": "antigravity/renders/FL_S04_holdout_compare.png"
+      }
+    },
+    {
+      "scene_id": "S05",
+      "split": "tuning",
+      "rois": {
+        "face_skin": [
+          0.25,
+          0.71,
+          0.3,
+          0.77
+        ],
+        "eyes_hair": [
+          0.24,
+          0.7,
+          0.34,
+          0.84
+        ],
+        "white_dress": [
+          0.2,
+          0.88,
+          0.34,
+          0.94
+        ],
+        "greenery_pine_forest": [
+          0.42,
+          0.38,
+          0.72,
+          0.62
+        ],
+        "sky": [
+          0.05,
+          0.03,
+          0.45,
+          0.3
+        ],
+        "backlight": [
+          0.02,
+          0.58,
+          0.3,
+          0.7
+        ],
+        "highlight": [
+          0.02,
+          0.74,
+          0.22,
+          0.84
+        ],
+        "shadow": [
+          0.02,
+          0.88,
+          0.18,
+          0.97
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S05_reference.png",
+            "sha256": "f5b270c2bdd82cc8e7145eb481968267c51660786992b6e016fb1bb1247013fc",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S05_baseline.png",
+            "sha256": "20ab37b895ddd068cae44ef63fadd3edce92dacd84b0ffec35651b0d911f551d",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S05_candidate.png",
+            "sha256": "506af229394298b674b5b3067e24b7fd6c9f723f0357612a65cca0f96a075786",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S05_reference.png",
+            "sha256": "bb1ec163454ae92a61782bc120ef518426b57414ceb0a31dc22e8935211a440c",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S05_baseline.png",
+            "sha256": "20ab37b895ddd068cae44ef63fadd3edce92dacd84b0ffec35651b0d911f551d",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S05_candidate.png",
+            "sha256": "2911f513521d68151ff154f6a7ef0a4614901fad9c148052e866a4b376c47105",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S05_tuning_compare.png",
+        "FL": "antigravity/renders/FL_S05_tuning_compare.png"
+      }
+    },
+    {
+      "scene_id": "S06",
+      "split": "tuning",
+      "rois": {
+        "face_skin": [
+          0.66,
+          0.4,
+          0.8,
+          0.56
+        ],
+        "eyes_hair": [
+          0.64,
+          0.3,
+          0.84,
+          0.58
+        ],
+        "white_dress": null,
+        "greenery_pine_forest": [
+          0.05,
+          0.18,
+          0.35,
+          0.55
+        ],
+        "sky": [
+          0.05,
+          0.02,
+          0.45,
+          0.18
+        ],
+        "backlight": [
+          0.78,
+          0.12,
+          0.99,
+          0.45
+        ],
+        "highlight": [
+          0.82,
+          0.18,
+          0.99,
+          0.4
+        ],
+        "shadow": [
+          0.55,
+          0.58,
+          0.7,
+          0.85
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S06_reference.png",
+            "sha256": "c8107c0cf3fda5d09537036376521af034b383f33caaac49216ee005d7244280",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S06_baseline.png",
+            "sha256": "f86ab9ff74511d6e55c8af5e1b44553613a1b05c1e6167b746d24124aeb1eb70",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S06_candidate.png",
+            "sha256": "27191c2d42085e17b29567bffea6189c02e04285cbba7d677e4e50727f9fc063",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S06_reference.png",
+            "sha256": "07b389e1116b674060fcec9e8bff3eb8d1575ecc790e88fac6bafc736ad94610",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S06_baseline.png",
+            "sha256": "f86ab9ff74511d6e55c8af5e1b44553613a1b05c1e6167b746d24124aeb1eb70",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S06_candidate.png",
+            "sha256": "783c2ef6cbf3c604e587d2051a331e5d102e0baa06429f62d63bab8fae4e00c1",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 660,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S06_tuning_compare.png",
+        "FL": "antigravity/renders/FL_S06_tuning_compare.png"
+      }
+    },
+    {
+      "scene_id": "S07",
+      "split": "holdout",
+      "rois": {
+        "face_skin": [
+          0.42,
+          0.42,
+          0.48,
+          0.58
+        ],
+        "eyes_hair": [
+          0.4,
+          0.38,
+          0.55,
+          0.75
+        ],
+        "white_dress": [
+          0.36,
+          0.75,
+          0.48,
+          0.99
+        ],
+        "greenery_pine_forest": [
+          0.12,
+          0.7,
+          0.22,
+          0.98
+        ],
+        "sky": null,
+        "backlight": null,
+        "highlight": [
+          0.55,
+          0.1,
+          0.75,
+          0.45
+        ],
+        "shadow": [
+          0.15,
+          0.78,
+          0.22,
+          0.98
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S07_reference.png",
+            "sha256": "fa27a8ebbdb6d1f3674cb4c09a519d65980985d426652c39540efdaaae19cdce",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S07_baseline.png",
+            "sha256": "140f7735838686d84aa4b3afdae08331e27f42e8bc3f7413aa62b333c486ca18",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S07_candidate.png",
+            "sha256": "63e2bcd9442d7f3136039ad63eeaa4f0b42c08b5509d80607829ad92ba7d20cd",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S07_reference.png",
+            "sha256": "9ebbd931d471f24646fc8739163e1bc39285827a52360de88389ae6f546017b9",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S07_baseline.png",
+            "sha256": "140f7735838686d84aa4b3afdae08331e27f42e8bc3f7413aa62b333c486ca18",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S07_candidate.png",
+            "sha256": "2f404057c71ebcb0d10a8dbffa5d39322d72ecf9dd605ba285588fa2ca480c46",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S07_holdout_compare.png",
+        "FL": "antigravity/renders/FL_S07_holdout_compare.png"
+      }
+    },
+    {
+      "scene_id": "S08",
+      "split": "holdout",
+      "rois": {
+        "face_skin": null,
+        "eyes_hair": null,
+        "white_dress": null,
+        "greenery_pine_forest": [
+          0.0,
+          0.88,
+          0.18,
+          1.0
+        ],
+        "sky": [
+          0.05,
+          0.03,
+          0.55,
+          0.35
+        ],
+        "backlight": null,
+        "highlight": [
+          0.82,
+          0.82,
+          0.99,
+          0.98
+        ],
+        "shadow": [
+          0.05,
+          0.62,
+          0.45,
+          0.82
+        ]
+      },
+      "looks": {
+        "CLEAR": {
+          "reference": {
+            "path": "panels/CLEAR_S08_reference.png",
+            "sha256": "606e08845722420167847122d79bbdd991e57f1edc05709c519106d322fa7d62",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/CLEAR_S08_baseline.png",
+            "sha256": "36424b3639c4b553c7d1e878cdb506f5b26054c005d3d2ef2399427c602974db",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/CLEAR_S08_candidate.png",
+            "sha256": "3805c53dbcf25cd514d341efccf6c26328e9bd13f1c6bc35f1aa00a67b4d598e",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          }
+        },
+        "FL": {
+          "reference": {
+            "path": "panels/FL_S08_reference.png",
+            "sha256": "a2a572ef7d4228f99587a354c3c9db5ee0dccb8aca9f3298b0e00fba9bb0baea",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "baseline": {
+            "path": "panels/FL_S08_baseline.png",
+            "sha256": "36424b3639c4b553c7d1e878cdb506f5b26054c005d3d2ef2399427c602974db",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          },
+          "candidate": {
+            "path": "panels/FL_S08_candidate.png",
+            "sha256": "204d24c03c94358252c829f27889c372b0dbff95d51390c3de15957d63580be6",
+            "icc_profile": "ABSENT_IN_PNG_PANEL",
+            "icc_present": false,
+            "icc_sha256": null,
+            "color_space": "sRGB",
+            "exif_orientation": 1,
+            "width": 460,
+            "height": 277,
+            "bit_depth": 8
+          }
+        }
+      },
+      "source_strips": {
+        "CLEAR": "antigravity/renders/CLEAR_S08_holdout_compare.png",
+        "FL": "antigravity/renders/FL_S08_holdout_compare.png"
+      }
+    }
+  ]
+}

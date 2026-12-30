@@ -1,0 +1,225 @@
+{
+  "schema_version": "phase17d-18-gap-closure/1.0",
+  "generated_at_utc": "2026-12-21T22:25:00Z",
+  "governance_invariants": {
+    "color_design_freeze": "ACTIVE",
+    "firmware_engineering": "FROZEN",
+    "real_camera_deployment": "NO-GO",
+    "isp_sync_gate": 0
+  },
+  "item1_fl_v5_supports_raw_xmp_sync": {
+    "status": "CLOSED",
+    "design_decision": "Synced in Phase 18 app layer (app/core.py LookEntry) WITHOUT modifying sealed Phase 16 engine tools/hoang_dual_look_engine.py, because HOANG_CREATIVE_LOOK_PC_v1.0/PHASE16_SHA256SUMS.txt cryptographically seals both tools/hoang_dual_look_engine.py and tests/test_phase16_dual_look_pc.py.",
+    "git_branch": "feat/phase17d-18-product-readiness",
+    "git_commit": "8b1bf0babf7e1f5b9fbed0a9b1c15e6f96402d6a",
+    "git_commit_short": "8b1bf0b",
+    "phase16_checkpoint_untouched": "18797d0",
+    "sealed_engine_fl_v5_supports_raw_xmp": false,
+    "sealed_engine_fl_v5_raw_lut_rel": null,
+    "app_layer_fl_v5_supports_raw_xmp": true,
+    "app_layer_fl_v5_engine_legacy_supports_raw_xmp": false,
+    "app_layer_fl_v5_raw_xmp_policy": "DERIVATIVE_RAW_XMP_FROM_FROZEN_JPEG_LUT_PHASE17D",
+    "app_layer_fl_v5_raw_xmp_rel": "HOANG_CREATIVE_LOOKS/Phase17D_Derived_XMP/HOANG_FL_v5_SoftFilm_RAW.xmp",
+    "app_layer_fl_v5_raw_xmp_sha256": "c92c60780536fadc034c44485dacd429fcf80f323225396a64d96d16b750f4b3",
+    "clear_v5_frozen_raw_xmp_sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15",
+    "files_committed": [
+      "app/core.py",
+      "tests/test_hoang_creative_look_app.py",
+      "HOANG_CREATIVE_LOOKS/Phase17D_Derived_XMP/HOANG_FL_v5_SoftFilm_RAW.xmp"
+    ],
+    "pytest_verification": {
+      "command": "pytest -q tests/test_hoang_creative_look_app.py tests/test_phase16_dual_look_pc.py tests/test_phase16_codex_hardening.py tests/test_phase16_codex_fix2.py tests/test_phase16_codex_fix3.py tests/test_color_design_freeze.py",
+      "passed": 42,
+      "failed": 0,
+      "duration_s": 27.53,
+      "exit_code": 0
+    }
+  },
+  "item2_v51_amount_133_vs_133333_empirical": {
+    "status": "CLOSED",
+    "note": "Prior Phase 17D JSON tested 133% vs 133.33% on PROBE_D (UUID 7A17D000...) and pre-baked v5.1; this closure tested FINAL HOANG_CLEAR_v5_1_Commercial_RAWMatch.xmp (UUID 7D7FBAEA..., crs:RGBTableAmount=0.75) directly in Lightroom Classic 15.4.1 on S01 (4000x6000 sRGB Q95) inside an isolated catalog copy.",
+    "lightroom_version": "15.4.1",
+    "profile_file": "HOANG_CLEAR_v5_1_Commercial_RAWMatch.xmp",
+    "profile_sha256": "0eff7efe8ed26a4b41254df726831083b6a1649a40e781bc9184f070d8696a65",
+    "profile_uuid": "7D7FBAEAD7F1581D845F05A5F0E9BEA2",
+    "profile_rgb_table_md5": "5627E9DA341E05922D042C665419EF0D",
+    "profile_rgb_table_amount": 0.75,
+    "readback": {
+      "requested_1_00": {
+        "look_amount_readback": 1,
+        "look_rgb_table_amount_readback": 0.75
+      },
+      "requested_1_33": {
+        "look_amount_readback": 1.33,
+        "saved_look_amount_attr": "1.33",
+        "saved_rgbtbl_amount_attr": "0.75",
+        "saved_xmp_bytes": 232317
+      },
+      "requested_1_333333": {
+        "look_amount_readback": 1.33,
+        "saved_look_amount_attr": "1.33",
+        "saved_rgbtbl_amount_attr": "0.75",
+        "saved_xmp_bytes": 232323,
+        "quantized_by_lightroom_to": 1.33
+      }
+    },
+    "pixel_comparisons_s01_4000x6000": {
+      "v51_100_vs_v5_075": {
+        "mae_u8": 0.0,
+        "max_abs_diff_u8": 0,
+        "nonzero_pixel_pct": 0.0,
+        "de00_mean": 0.0,
+        "de00_p95": 0.0,
+        "de00_max": 0.0
+      },
+      "v51_133_vs_v5_100": {
+        "mae_u8": 0.0,
+        "max_abs_diff_u8": 0,
+        "nonzero_pixel_pct": 0.0,
+        "de00_mean": 0.0,
+        "de00_p95": 0.0,
+        "de00_max": 0.0
+      },
+      "v51_133333_vs_v5_100": {
+        "mae_u8": 0.0,
+        "max_abs_diff_u8": 0,
+        "nonzero_pixel_pct": 0.0,
+        "de00_mean": 0.0,
+        "de00_p95": 0.0,
+        "de00_max": 0.0
+      },
+      "v51_133_vs_v51_133333": {
+        "mae_u8": 0.0,
+        "max_abs_diff_u8": 0,
+        "nonzero_pixel_pct": 0.0,
+        "de00_mean": 0.0,
+        "de00_p95": 0.0,
+        "de00_max": 0.0,
+        "note": "Decoded pixels are 100.0% identical (0 diff across all 24M pixels); JPEG file container differs by 6 bytes (17163465 vs 17163471) due to embedded XMP Amount metadata header."
+      },
+      "v51_133_vs_v5_075_sanity": {
+        "mae_u8": 2.04626,
+        "max_abs_diff_u8": 17,
+        "nonzero_pixel_pct": 88.4226,
+        "de00_mean": 1.18905,
+        "de00_p95": 2.31954,
+        "de00_max": 6.19054
+      },
+      "v51_133_vs_camera_portrait_sanity": {
+        "mae_u8": 7.40448,
+        "max_abs_diff_u8": 55,
+        "nonzero_pixel_pct": 97.3419,
+        "de00_mean": 3.7831,
+        "de00_p95": 7.99034,
+        "de00_max": 13.96889
+      }
+    },
+    "math_cross_check": {
+      "effective_scale_at_133": 0.9975,
+      "effective_scale_at_133333": 0.99999975,
+      "max_abs_v5_100_minus_cam_portrait_u8": 55.0,
+      "predicted_max_diff_from_0_0025_u8": 0.1375
+    },
+    "conclusion": "Lightroom Classic 15.4.1 quantizes crs:Amount=1.333333 directly to 1.33 in both getDevelopSettings().Look.Amount and saved XMP sidecar. Both 133% and 133.333% match v5 @ 100% bit-exact in 8-bit sRGB (MAE=0.0, max=0, ΔE00=0.0)."
+  },
+  "item3_v5_backward_compat_and_ui_hiding": {
+    "status": "CLOSED",
+    "catalog_access_mode": "SQLite URI mode=ro&immutable=1 (strictly read-only)",
+    "catalog_path": "D:\\Lightroom_Data\\Catalog\\Lightroom Catalog.lrcat",
+    "v5_uuid": "D55335C0A59B5A17A80FFC1E13891B3E",
+    "v5_rgb_table_md5": "5627E9DA341E05922D042C665419EF0D",
+    "v5_group": "HOANG CLEAR RAW-Match",
+    "v51_uuid": "7D7FBAEAD7F1581D845F05A5F0E9BEA2",
+    "fl_uuid": "B953DDD699CD50D48BCDA28A39D45B1B",
+    "v51_and_fl_group": "HOANG Creative Look",
+    "catalog_photos_referencing_v51": 0,
+    "catalog_photos_referencing_fl": 0,
+    "catalog_3dlut_table_row_count": 0,
+    "rgb_table_embedded_in_sqlite": false,
+    "v5_photos": [
+      {
+        "file_name": "DSC00341.ARW",
+        "look_name": "HOANG CLEAR Commercial [RAW-Match]",
+        "look_uuid": "D55335C0A59B5A17A80FFC1E13891B3E",
+        "look_amount": 1.0,
+        "camera_profile": "Camera Portrait",
+        "white_balance": "As Shot",
+        "temperature": 4500,
+        "tint": 15,
+        "exposure_2012": 0,
+        "text_len": 2608,
+        "embedded_rgb_table": false
+      },
+      {
+        "file_name": "DSC00412.ARW",
+        "look_name": "HOANG CLEAR Commercial [RAW-Match]",
+        "look_uuid": "D55335C0A59B5A17A80FFC1E13891B3E",
+        "look_amount": 1.0,
+        "camera_profile": "Camera Portrait",
+        "white_balance": "As Shot",
+        "temperature": 5000,
+        "tint": 20,
+        "exposure_2012": 0,
+        "text_len": 2608,
+        "embedded_rgb_table": false
+      },
+      {
+        "file_name": "DSC00788.ARW",
+        "look_name": "HOANG CLEAR Commercial [RAW-Match]",
+        "look_uuid": "D55335C0A59B5A17A80FFC1E13891B3E",
+        "look_amount": 1.0,
+        "camera_profile": "Camera Portrait",
+        "white_balance": "As Shot",
+        "temperature": 5850,
+        "tint": 17,
+        "exposure_2012": 0,
+        "text_len": 2608,
+        "embedded_rgb_table": false
+      },
+      {
+        "file_name": "DSC09705.ARW",
+        "look_name": "HOANG CLEAR Commercial [RAW-Match]",
+        "look_uuid": "D55335C0A59B5A17A80FFC1E13891B3E",
+        "look_amount": 1.04,
+        "camera_profile": "Camera Portrait",
+        "white_balance": "Custom",
+        "temperature": 4805,
+        "tint": 12.896,
+        "exposure_2012": 0.29,
+        "text_len": 2695,
+        "embedded_rgb_table": false
+      }
+    ],
+    "coexistence_impact_bytes_and_pixels": "0 bytes / 0 pixels (distinct UUID 7D7FBAEA... and distinct Group 'HOANG Creative Look'; v5 file unchanged at SHA-256 20e1be44...)",
+    "safe_ui_hiding_method": "Lightroom Classic Profile Browser -> Right-click group 'HOANG CLEAR RAW-Match' -> Manage Profiles... -> uncheck 'HOANG CLEAR RAW-Match' -> Save. Stored by Adobe in CameraRaw\\Defaults\\FavoriteStyles.xmp under <crs:HiddenProfileGroups2> (do NOT hand-edit XML because Adobe uses internal group IDs, not plain MD5 of group name). Undo via right-click -> Reset Hidden Profiles.",
+    "favorite_styles_untouched": true,
+    "favorite_styles_existing_hidden_profile_groups_count": 4,
+    "guide_path": "work/HOANG_CREATIVE_LOOK_NEXT/02_LIGHTROOM_PROFILES/CLEAR_V5_BACKCOMPAT_AND_HIDING_GUIDE.md"
+  },
+  "item4_acr_live_status": {
+    "status": "DEFERRED",
+    "reason": "Photoshop active with unsaved document and Muse.Root active; zero interaction performed per fixed safety invariant.",
+    "live_processes_before_and_after": [
+      { "pid": 400, "process_name": "Muse.ChromeHost", "title": "" },
+      { "pid": 13488, "process_name": "Muse.Root", "title": "Muse" },
+      { "pid": 10460, "process_name": "Photoshop", "title": "<UNRELATED_SESSION.psd> @ 16.7% (RGB/16*) *" }
+    ],
+    "photoshop_interacted": false,
+    "muse_interacted": false
+  },
+  "item5_preservation_verification": {
+    "frozen_sha256sums": "13/13",
+    "phase16_sha256sums": "23/23",
+    "codex_audit_zip_sha256": "bc246fccd6d08609d6dc21b579714dc2628dcf19ae76e550c13b362d64dd94a2",
+    "codex_audit_zip_untouched": true,
+    "cameraraw_settings_count": 16,
+    "cameraraw_settings_exact_match": true,
+    "v5_live_sha256": "20e1be443e317543c7787a416e5de357f4cf8ec1b821292395fd0956fef20f15",
+    "cameraraw_imported_settings_count": 217,
+    "cameraraw_imported_exact_match": true,
+    "main_catalog_sha256_unchanged": true,
+    "startup_prefs_restored_exact": true,
+    "temp_plugin_removed": true,
+    "lightroom_closed": true
+  }
+}

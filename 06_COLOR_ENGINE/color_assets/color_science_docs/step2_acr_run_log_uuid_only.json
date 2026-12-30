@@ -1,0 +1,93 @@
+{
+  "started_at_utc": "2026-12-22T03:45:37.273426+00:00",
+  "photoshop_info": {
+    "probe": [
+      "app.version=26.10.0",
+      "app.name=Adobe Photoshop",
+      "docs_open=0",
+      "has_CameraRAWOpenOptions=function",
+      "has_CameraRAWSettingsType=object",
+      "has_ColorSpaceType=object",
+      "SELECTEDIMAGE=CameraRAWSettingsType.SELECTEDIMAGE",
+      "CAMERA=CameraRAWSettingsType.CAMERA",
+      "SRGB=ColorSpaceType.SRGB",
+      "opts_keys=colorSpace,bitsPerChannel,size,resolution,settings,whiteBalance,temperature,tint,exposure,shadows,brightness,contrast,saturation,sharpness,luminanceSmoothing,colorNoiseReduction,chromaticAberrationRC,chromaticAberrationBY,vignettingAmount,vignettingMidpoint,shadowTint,redHue,redSaturation,greenHue,greenSaturation,blueHue,blueSaturation,typename"
+    ]
+  },
+  "acr_open_probe": {},
+  "jobs": [
+    {
+      "id": "S03_clear_v51_100",
+      "elapsed_sec": 3.75,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_clear_v51_100.jpg",
+      "jpg_bytes": 11762745,
+      "tif16": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_v51_16bit.tif",
+      "tif16_bytes": 144041528,
+      "psd16": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_v51_reopen.psd",
+      "psd16_bytes": 144040318
+    },
+    {
+      "id": "S03_v51_reopen_arw",
+      "elapsed_sec": 2.01,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_v51_after_reopen.jpg",
+      "jpg_bytes": 11762745
+    },
+    {
+      "id": "S03_v51_reopen_psd",
+      "elapsed_sec": 1.1,
+      "ps_result": "OK|w=4000|h=6000|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_v51_psd_after_reopen.jpg",
+      "jpg_bytes": 11763457
+    },
+    {
+      "id": "S06_clear_v51_100",
+      "elapsed_sec": 1.97,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S06_clear_v51_100.jpg",
+      "jpg_bytes": 10814563
+    },
+    {
+      "id": "S03_fl_100",
+      "elapsed_sec": 1.97,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_fl_100.jpg",
+      "jpg_bytes": 11762767
+    },
+    {
+      "id": "S06_fl_100",
+      "elapsed_sec": 1.83,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S06_fl_100.jpg",
+      "jpg_bytes": 10814585
+    },
+    {
+      "id": "S03_clear_v5_compat_100",
+      "elapsed_sec": 1.87,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_clear_v5_compat_100.jpg",
+      "jpg_bytes": 11762776
+    },
+    {
+      "id": "S03_reset_adobe_color",
+      "elapsed_sec": 2.05,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_reset_adobe_color.jpg",
+      "jpg_bytes": 11124911
+    },
+    {
+      "id": "S03_camera_portrait_base",
+      "elapsed_sec": 2.14,
+      "ps_result": "OK|w=4000|h=6000|res=240|preBits=BitsPerChannelType.SIXTEEN|preProf=sRGB IEC61966-2.1|postProf=sRGB IEC61966-2.1|xmp=ver=none pv=none temp=none tint=none cp=none tbl=none tblAmt=none look=NONE",
+      "jpg": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\work\\PHASE19_ACR_ACCEPTANCE\\acr_exports\\acr_S03_camera_portrait_base.jpg",
+      "jpg_bytes": 11762078
+    }
+  ],
+  "cleanup": {
+    "error": null,
+    "photoshop_procs_after": [],
+    "photoshop_count_after": 0
+  },
+  "finished_at_utc": "2026-12-22T03:46:02.890950+00:00"
+}

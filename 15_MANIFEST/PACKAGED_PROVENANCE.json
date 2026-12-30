@@ -1,0 +1,80 @@
+{
+  "schema_version": "a7c-master-handover-provenance-v1",
+  "generated_utc": "2026-12-29",
+  "official_checkpoint": {
+    "branch": "rc2.1/hotfix-final",
+    "doc_head": "9e04ba939d95e088ecb92b30b2c2e1f4f41affa8",
+    "source_commit": "e6f68dce2fab56e1c2a97ead294fe8a4e5070f6e",
+    "annotated_tag": "checkpoint-dec29-rc2.1-hotfix",
+    "tag_object_sha1": "e8836a05bc3f959bb7b8c6e296ad16fab295fd49",
+    "base_rc21_commit": "5c0f1327e71242cb6a2288e9a7b26d05085955fd",
+    "main_repo_head_untouched": "ee8c1db214455b1bde0da1ed654ed8a6a1f40f14"
+  },
+  "reference_hotfix_archive": {
+    "filename": "HOANG_A7C_RC21_HOTFIX_FINAL.zip",
+    "bytes": 4133794,
+    "entries": 126,
+    "sha256": "e80ef33386600bc21aece8aed89639adbad40c2045098c0b58f70ca98600d4ee"
+  },
+  "governance_locks": {
+    "color_design_freeze": "ACTIVE",
+    "firmware_engineering": "FROZEN",
+    "real_camera_deployment": "NO-GO",
+    "isp_sync_gate": 0,
+    "body_verified": "0/18",
+    "gate_02": "NO-GO",
+    "yichen": "HIBERNATED"
+  },
+  "delivery_option": "Owner-Authorized Full Development Handover (Pure-Python Source + 13 Frozen Assets + 238 Deduplicated Color Assets incl. 32 CLEAR v6 Candidate Assets + 102-File Merged Muse Knowledge Transfer; OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION)",
+  "muse_inbox_status": "MERGED_AND_VERIFIED",
+  "muse_knowledge_transfer": {
+    "source_archive": "HOANG_A7C_MUSE_KNOWLEDGE_TRANSFER.zip",
+    "bytes": 397901,
+    "sha256": "41047d5f3547dcf4e231835ac41f8f8ac6085f2a653e59a99d252763cbdf0e81",
+    "integrated_path": "09_TEST_AND_ACCEPTANCE/muse_knowledge_transfer",
+    "total_files": 102,
+    "offline_verdict": "PASS OFFLINE",
+    "residuals": ["H-1", "H-2", "H-3", "H-4"]
+  },
+  "owner_authorized_color_assets": {
+    "license_scope": "OWNER_AUTHORIZED_PROJECT_DEV_ONLY_NO_REDISTRIBUTION",
+    "frozen_assets_dir": "03_SOURCE_CODE/frozen",
+    "frozen_assets_count": 13,
+    "frozen_manifest_included": true,
+    "color_assets_dir": "06_COLOR_ENGINE/color_assets",
+    "color_assets_dedup_count": 238,
+    "color_assets_inventory": "06_COLOR_ENGINE/color_assets/COLOR_ASSETS_INVENTORY.csv",
+    "clear_v6_candidate_integration": {
+      "status": "VERIFIED_AND_INTEGRATED_CANDIDATE_ONLY",
+      "replaces_golden_v5_v51": false,
+      "color_design_freeze": "ACTIVE",
+      "source_archives": [
+        {
+          "filename": "HOANG_A7C_CLEAR_V6_ACR_READY.zip",
+          "bytes": 2684438,
+          "sha256": "1fdc153b30c7f8f382f7179c9b805271b80de04dab3bc5e97f4c30f1f2606168",
+          "internal_manifest_verified": "22/22"
+        },
+        {
+          "filename": "HOANG_A7C_CLEAR_V6_LAB.zip",
+          "bytes": 1370811,
+          "sha256": "9978a1794cb1bee16726c891fe39337cfdc171e5bb378a760f98b205adc3c0e4",
+          "internal_manifest_verified": "11/11"
+        }
+      ],
+      "added_unique_files": 32,
+      "duplicates_skipped_by_sha256": 3,
+      "breakdown": {
+        "profiles_xmp": 7,
+        "luts_cube": 3,
+        "color_tools": 6,
+        "color_science_docs": 16
+      },
+      "adobe_rules": {
+        "v6B_75_amount_100_equiv": "v6B Amount 75 (pixel-identical on measured ACR frame; do not double-attenuate)",
+        "lightroom_xmp_inheritance_workaround": "On first-time Lightroom import, select profile directly from Profile Browser if import-inherited XMP disables the Amount slider"
+      }
+    }
+  },
+  "verification_platform": "Windows PC verified (Python 3.12.10) + Linux QA Host verified (Muse Independent Acceptance: PASS OFFLINE)"
+}

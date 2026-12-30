@@ -1,0 +1,502 @@
+{
+  "schema": "phase6-color-conversion-metrics/1",
+  "model": "PC 3D .cube (trilinear sRGB) vs upstream bionz-fit decomposed BIONZ X ISP oracle_preset (a7c_203 integer EC/FC/A0/A1/B2/RefAdr derived)",
+  "dataset": "18 verified preview JPEGs (work/phase3-private/01..18.jpg)",
+  "hardware_verified": false,
+  "looks": {
+    "hoang_clear_study_02": {
+      "cube_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\outputs\\Sony-A7C-Custom-Look\\lut\\CLEAR\\HOANG_CLEAR_study_02_sRGB.cube",
+      "cube_sha256": "612d6e89cd582fcb21bb75dd219326460e2d78d2fd8587c6c7af0bb5321106a0",
+      "mod_sha256": "2ce6d88ab2cd29b67a4776512ed3be82bd8d769b5184f871236f976764392c41",
+      "rust_lattice_fit_report": {
+        "at_rail_nodes": 0,
+        "clamped_nodes": 0,
+        "max_de00": 3.4719355082496843,
+        "max_de76": 9.281884019678452,
+        "mean_de00": 0.4550094987187397,
+        "mean_de76": 0.9819950932059115,
+        "p95_de00": 1.2346143566762666,
+        "p95_de76": 2.7480016164405288
+      },
+      "python_lattice_mean_de00_check": 0.4550095,
+      "scenes_18": {
+        "overall": {
+          "n": 51480,
+          "mean": 0.5748,
+          "median": 0.4213,
+          "p95": 1.7624,
+          "max": 4.3915
+        },
+        "tamron_a063": {
+          "n": 42900,
+          "mean": 0.5541,
+          "median": 0.4156,
+          "p95": 1.6487,
+          "max": 4.3915
+        },
+        "viltrox_85": {
+          "n": 8580,
+          "mean": 0.6782,
+          "median": 0.4488,
+          "p95": 2.4073,
+          "max": 4.3915
+        },
+        "regions_de00": {
+          "skin": {
+            "n": 2689,
+            "mean": 0.5599,
+            "median": 0.512,
+            "p95": 0.9724,
+            "max": 1.4551
+          },
+          "foliage": {
+            "n": 9272,
+            "mean": 0.5055,
+            "median": 0.4337,
+            "p95": 1.2177,
+            "max": 3.1316
+          },
+          "sky": {
+            "n": 1291,
+            "mean": 0.9427,
+            "median": 0.8235,
+            "p95": 1.8628,
+            "max": 2.8137
+          },
+          "whites": {
+            "n": 6836,
+            "mean": 0.2874,
+            "median": 0.2129,
+            "p95": 0.8176,
+            "max": 1.8361
+          },
+          "highlights_max230": {
+            "n": 5173,
+            "mean": 0.3257,
+            "median": 0.2692,
+            "p95": 0.8134,
+            "max": 2.4823
+          },
+          "highlights_L75": {
+            "n": 9976,
+            "mean": 0.3915,
+            "median": 0.3036,
+            "p95": 1.0758,
+            "max": 1.9884
+          }
+        },
+        "per_image": [
+          {
+            "id": 1,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5579,
+            "median": 0.4366,
+            "p95": 1.5116,
+            "max": 4.3915
+          },
+          {
+            "id": 2,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5964,
+            "median": 0.4561,
+            "p95": 1.627,
+            "max": 4.383
+          },
+          {
+            "id": 3,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5522,
+            "median": 0.3365,
+            "p95": 1.7258,
+            "max": 3.5958
+          },
+          {
+            "id": 4,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5144,
+            "median": 0.4489,
+            "p95": 1.1351,
+            "max": 2.6371
+          },
+          {
+            "id": 5,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.9061,
+            "median": 0.5787,
+            "p95": 2.5669,
+            "max": 4.3466
+          },
+          {
+            "id": 6,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.542,
+            "median": 0.4732,
+            "p95": 1.2633,
+            "max": 3.1316
+          },
+          {
+            "id": 7,
+            "lens": "Viltrox 85mm F2.0 FE",
+            "n": 2860,
+            "mean": 0.5283,
+            "median": 0.447,
+            "p95": 1.2272,
+            "max": 3.9088
+          },
+          {
+            "id": 8,
+            "lens": "Viltrox 85mm F2.0 FE",
+            "n": 2860,
+            "mean": 0.6188,
+            "median": 0.4377,
+            "p95": 2.1822,
+            "max": 4.3915
+          },
+          {
+            "id": 9,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.3843,
+            "median": 0.2763,
+            "p95": 1.1738,
+            "max": 2.2606
+          },
+          {
+            "id": 10,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.466,
+            "median": 0.4016,
+            "p95": 1.1337,
+            "max": 2.81
+          },
+          {
+            "id": 11,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.7916,
+            "median": 0.4687,
+            "p95": 2.4601,
+            "max": 3.9389
+          },
+          {
+            "id": 12,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.6891,
+            "median": 0.5117,
+            "p95": 1.8057,
+            "max": 4.0458
+          },
+          {
+            "id": 13,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5081,
+            "median": 0.3933,
+            "p95": 1.2736,
+            "max": 2.7366
+          },
+          {
+            "id": 14,
+            "lens": "Viltrox 85mm F1.8",
+            "n": 2860,
+            "mean": 0.8874,
+            "median": 0.4653,
+            "p95": 2.8134,
+            "max": 4.3847
+          },
+          {
+            "id": 15,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4723,
+            "median": 0.405,
+            "p95": 1.0771,
+            "max": 3.7452
+          },
+          {
+            "id": 16,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4698,
+            "median": 0.3662,
+            "p95": 1.325,
+            "max": 4.0738
+          },
+          {
+            "id": 17,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4363,
+            "median": 0.3535,
+            "p95": 1.1278,
+            "max": 2.8781
+          },
+          {
+            "id": 18,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4251,
+            "median": 0.3048,
+            "p95": 1.3823,
+            "max": 3.7116
+          }
+        ]
+      }
+    },
+    "hoang_fl_inspired_research_01": {
+      "cube_path": "<WORKSPACE>\\2026-12-08\\files-pasted-by-the-user-project\\outputs\\Sony-A7C-Custom-Look\\lut\\FL_INSPIRED\\HOANG_FL_inspired_research_01_sRGB.cube",
+      "cube_sha256": "668a995236425353006f30b530d83072af2b7c69c6c35b0442672cccd7c0d34e",
+      "mod_sha256": "820ce0ba5e6b25f42bca6794d81612dc53ee871f624bc53b8681cd0cfeac33c5",
+      "rust_lattice_fit_report": {
+        "at_rail_nodes": 0,
+        "clamped_nodes": 0,
+        "max_de00": 1.8791396819905468,
+        "max_de76": 5.612904493340358,
+        "mean_de00": 0.4859754595158899,
+        "mean_de76": 1.0156837839122175,
+        "p95_de00": 1.1696540375671618,
+        "p95_de76": 2.3165622875889382
+      },
+      "python_lattice_mean_de00_check": 0.48597546,
+      "scenes_18": {
+        "overall": {
+          "n": 51480,
+          "mean": 0.5299,
+          "median": 0.4544,
+          "p95": 1.2135,
+          "max": 2.3433
+        },
+        "tamron_a063": {
+          "n": 42900,
+          "mean": 0.524,
+          "median": 0.4456,
+          "p95": 1.2234,
+          "max": 2.3433
+        },
+        "viltrox_85": {
+          "n": 8580,
+          "mean": 0.5596,
+          "median": 0.5078,
+          "p95": 1.1746,
+          "max": 1.9359
+        },
+        "regions_de00": {
+          "skin": {
+            "n": 2689,
+            "mean": 0.5981,
+            "median": 0.5294,
+            "p95": 1.247,
+            "max": 1.6353
+          },
+          "foliage": {
+            "n": 9272,
+            "mean": 0.5836,
+            "median": 0.5439,
+            "p95": 1.1484,
+            "max": 2.2103
+          },
+          "sky": {
+            "n": 1291,
+            "mean": 0.9711,
+            "median": 1.0099,
+            "p95": 1.6955,
+            "max": 2.0132
+          },
+          "whites": {
+            "n": 6836,
+            "mean": 0.4369,
+            "median": 0.283,
+            "p95": 1.4197,
+            "max": 2.3433
+          },
+          "highlights_max230": {
+            "n": 5173,
+            "mean": 0.2727,
+            "median": 0.1282,
+            "p95": 0.8943,
+            "max": 1.8409
+          },
+          "highlights_L75": {
+            "n": 9976,
+            "mean": 0.5439,
+            "median": 0.449,
+            "p95": 1.4312,
+            "max": 2.3433
+          }
+        },
+        "per_image": [
+          {
+            "id": 1,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5323,
+            "median": 0.4567,
+            "p95": 1.189,
+            "max": 2.1696
+          },
+          {
+            "id": 2,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5665,
+            "median": 0.5149,
+            "p95": 1.1646,
+            "max": 2.2464
+          },
+          {
+            "id": 3,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4428,
+            "median": 0.4081,
+            "p95": 0.9135,
+            "max": 1.4269
+          },
+          {
+            "id": 4,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4518,
+            "median": 0.3715,
+            "p95": 1.0347,
+            "max": 2.0848
+          },
+          {
+            "id": 5,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4691,
+            "median": 0.4228,
+            "p95": 1.0949,
+            "max": 2.2171
+          },
+          {
+            "id": 6,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5636,
+            "median": 0.4746,
+            "p95": 1.2772,
+            "max": 2.2103
+          },
+          {
+            "id": 7,
+            "lens": "Viltrox 85mm F2.0 FE",
+            "n": 2860,
+            "mean": 0.4765,
+            "median": 0.364,
+            "p95": 1.1668,
+            "max": 1.9359
+          },
+          {
+            "id": 8,
+            "lens": "Viltrox 85mm F2.0 FE",
+            "n": 2860,
+            "mean": 0.6247,
+            "median": 0.6103,
+            "p95": 1.1111,
+            "max": 1.7296
+          },
+          {
+            "id": 9,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4269,
+            "median": 0.3475,
+            "p95": 1.0858,
+            "max": 2.0851
+          },
+          {
+            "id": 10,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.448,
+            "median": 0.4099,
+            "p95": 1.0788,
+            "max": 2.3433
+          },
+          {
+            "id": 11,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.6394,
+            "median": 0.4969,
+            "p95": 1.5123,
+            "max": 2.1279
+          },
+          {
+            "id": 12,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.6557,
+            "median": 0.5806,
+            "p95": 1.4374,
+            "max": 2.072
+          },
+          {
+            "id": 13,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5716,
+            "median": 0.5269,
+            "p95": 1.2902,
+            "max": 1.8763
+          },
+          {
+            "id": 14,
+            "lens": "Viltrox 85mm F1.8",
+            "n": 2860,
+            "mean": 0.5776,
+            "median": 0.5295,
+            "p95": 1.2358,
+            "max": 1.902
+          },
+          {
+            "id": 15,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5703,
+            "median": 0.5024,
+            "p95": 1.2002,
+            "max": 1.9309
+          },
+          {
+            "id": 16,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.4446,
+            "median": 0.3756,
+            "p95": 1.0345,
+            "max": 2.2623
+          },
+          {
+            "id": 17,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5553,
+            "median": 0.5318,
+            "p95": 1.2038,
+            "max": 2.0873
+          },
+          {
+            "id": 18,
+            "lens": "E 28-75mm F2.8 A063",
+            "n": 2860,
+            "mean": 0.5224,
+            "median": 0.4436,
+            "p95": 1.2075,
+            "max": 2.0236
+          }
+        ]
+      }
+    }
+  }
+}

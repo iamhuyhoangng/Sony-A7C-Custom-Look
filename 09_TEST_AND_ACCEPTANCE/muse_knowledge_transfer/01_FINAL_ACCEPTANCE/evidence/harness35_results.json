@@ -1,0 +1,717 @@
+{
+  "label": "candidate",
+  "candidate_id": "HOANG_A7C_RC21_HOTFIX_FINAL zip-sha256:e80ef33386600bc21aece8aed89639adbad40c2045098c0b58f70ca98600d4ee",
+  "candidate_zip": "HOANG_A7C_RC21_HOTFIX_FINAL.zip",
+  "candidate_zip_sha256_recomputed": "e80ef33386600bc21aece8aed89639adbad40c2045098c0b58f70ca98600d4ee",
+  "candidate_source": "/tmp/candidate/04_LCD_SIMULATOR",
+  "harness": "<home>/workspace/HOANG_A7C_QA_FIX_DEC29/harness_v2",
+  "adapter": "<qa_tmp>/harness35/rc21_adapter.py",
+  "dependency_disclosure": {
+    "zip_self_contained": "partial: app/ + tools/ bundled (Option B), frozen/ external by design",
+    "standalone_import": "candidate tree only as repo_root; no repo-mirror deps; DualLookSession frozen init fails without frozen/ (freeze_ok=False, stock fallback), stock/custom contract surface unaffected",
+    "deps_supplied_from": "<extracted>",
+    "app_core_lf_sha256": "7eebd725e455999ffddc6a11c2cc9d126f62b91c774f327baac0abff209ad774",
+    "app_core_pinned_by_candidate": true
+  },
+  "locks": {
+    "color_firmware_freeze": "ACTIVE",
+    "real_camera": "NO-GO",
+    "isp_sync_gate": 0,
+    "body_verified": "0/18"
+  },
+  "started_at_utc": "2026-12-29T11:41:05+00:00",
+  "finished_at_utc": "2026-12-29T11:41:42+00:00",
+  "summary": {
+    "total": 35,
+    "executed": 35,
+    "PASS": 35,
+    "FAIL": 0,
+    "ERROR": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": 0
+  },
+  "acceptance_gate": {
+    "label": "candidate",
+    "verdict": "PASS",
+    "counts": {
+      "total": 35,
+      "executed": 35,
+      "PASS": 35,
+      "FAIL": 0,
+      "ERROR": 0,
+      "BLOCKED": 0,
+      "NOT_RUN": 0
+    },
+    "expected_count": 35,
+    "executed_count": 35,
+    "reasons": []
+  },
+  "results": [
+    {
+      "case_id": "HELLO-01",
+      "category": "contract",
+      "description": "hello reports contract version/capabilities",
+      "expected": "ok with contract_version and non-empty capabilities",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "adapter_name": "rc21-candidate-adapter",
+        "candidate_id": "HOANG_A7C_RC21_HOTFIX_FINAL zip-sha256:e80ef33386600bc21aece8aed89639adbad40c2045098c0b58f70ca98600d4ee",
+        "capabilities": [
+          "lut_import",
+          "processing_jobs",
+          "render_liveview_jpeg",
+          "resource_stats",
+          "rollback",
+          "snapshot",
+          "state_recovery",
+          "two_phase_import"
+        ]
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:05+00:00",
+      "finished_at": "2026-12-29T11:41:05+00:00",
+      "duration_s": 0.0002
+    },
+    {
+      "case_id": "LUT-VALID-17",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 17 imports",
+      "expected": "ok, grid_size=17, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "grid": 17,
+        "lut_sha256": "73447f6a0bb59b87dc55a44bc5fabb9f2f7179f3685df308caf8f91bc61ae38a",
+        "byte_len": 132740
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:05+00:00",
+      "finished_at": "2026-12-29T11:41:05+00:00",
+      "duration_s": 0.0893
+    },
+    {
+      "case_id": "LUT-VALID-32",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 32 imports",
+      "expected": "ok, grid_size=32, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "grid": 32,
+        "lut_sha256": "ac74c2aa1b6762595d06999b561dd109fe3587b9d297adfe8a117956eecba1be",
+        "byte_len": 884825
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:05+00:00",
+      "finished_at": "2026-12-29T11:41:06+00:00",
+      "duration_s": 0.5691
+    },
+    {
+      "case_id": "LUT-VALID-33",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 33 imports",
+      "expected": "ok, grid_size=33, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "grid": 33,
+        "lut_sha256": "aaea12030c100bff1a8b120a895b3ebc70ca84b556cfc165a1732f7e9b13f51e",
+        "byte_len": 970388
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:06+00:00",
+      "finished_at": "2026-12-29T11:41:07+00:00",
+      "duration_s": 0.5276
+    },
+    {
+      "case_id": "LUT-VALID-65",
+      "category": "lut_import",
+      "description": "valid identity LUT grid 65 imports",
+      "expected": "ok, grid_size=65, lut_sha256 matches bytes, generation=1",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "grid": 65,
+        "lut_sha256": "e623fc6923efff9a802be54a0ed0a2f27fb7365a0d8c01e2f4322d1a3439b627",
+        "byte_len": 7414964
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:07+00:00",
+      "finished_at": "2026-12-29T11:41:11+00:00",
+      "duration_s": 4.437
+    },
+    {
+      "case_id": "LUT-MALFORMED-TOKEN",
+      "category": "lut_import",
+      "description": "non-numeric token in LUT row",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "MALFORMED_LUT",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:11+00:00",
+      "finished_at": "2026-12-29T11:41:11+00:00",
+      "duration_s": 0.0927
+    },
+    {
+      "case_id": "LUT-MALFORMED-COLUMNS",
+      "category": "lut_import",
+      "description": "row with 2 columns",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "MALFORMED_LUT",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:11+00:00",
+      "finished_at": "2026-12-29T11:41:11+00:00",
+      "duration_s": 0.0947
+    },
+    {
+      "case_id": "LUT-MALFORMED-HEADER",
+      "category": "lut_import",
+      "description": "missing LUT_3D_SIZE header",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "MALFORMED_LUT",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:11+00:00",
+      "finished_at": "2026-12-29T11:41:11+00:00",
+      "duration_s": 0.0876
+    },
+    {
+      "case_id": "LUT-MALFORMED-EXTRA",
+      "category": "lut_import",
+      "description": "extra row beyond grid^3",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "MALFORMED_LUT",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:11+00:00",
+      "finished_at": "2026-12-29T11:41:11+00:00",
+      "duration_s": 0.1041
+    },
+    {
+      "case_id": "LUT-MALFORMED-SHORT",
+      "category": "lut_import",
+      "description": "far fewer rows than grid^3",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "MALFORMED_LUT",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:11+00:00",
+      "finished_at": "2026-12-29T11:41:11+00:00",
+      "duration_s": 0.1106
+    },
+    {
+      "case_id": "LUT-NAN",
+      "category": "lut_import",
+      "description": "NaN value in LUT",
+      "expected": "NON_FINITE_VALUE, state preserved",
+      "expected_error_code": "NON_FINITE_VALUE",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "NON_FINITE_VALUE",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:11+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.1052
+    },
+    {
+      "case_id": "LUT-INF",
+      "category": "lut_import",
+      "description": "+Inf value in LUT",
+      "expected": "NON_FINITE_VALUE, state preserved",
+      "expected_error_code": "NON_FINITE_VALUE",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "NON_FINITE_VALUE",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.0917
+    },
+    {
+      "case_id": "LUT-NEG-INF",
+      "category": "lut_import",
+      "description": "-Inf value in LUT",
+      "expected": "NON_FINITE_VALUE, state preserved",
+      "expected_error_code": "NON_FINITE_VALUE",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "NON_FINITE_VALUE",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.09
+    },
+    {
+      "case_id": "LUT-OUT-OF-RANGE",
+      "category": "lut_import",
+      "description": "value 1.5 outside [0,1]",
+      "expected": "VALUE_OUT_OF_RANGE, state preserved",
+      "expected_error_code": "VALUE_OUT_OF_RANGE",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "VALUE_OUT_OF_RANGE",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.0975
+    },
+    {
+      "case_id": "LUT-GRID-UNSUPPORTED-66",
+      "category": "lut_import",
+      "description": "grid 66 above maximum",
+      "expected": "GRID_SIZE_UNSUPPORTED, state preserved",
+      "expected_error_code": "GRID_SIZE_UNSUPPORTED",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "GRID_SIZE_UNSUPPORTED",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.1007
+    },
+    {
+      "case_id": "LUT-GRID-UNSUPPORTED-1",
+      "category": "lut_import",
+      "description": "grid 1 below minimum",
+      "expected": "GRID_SIZE_UNSUPPORTED, state preserved",
+      "expected_error_code": "GRID_SIZE_UNSUPPORTED",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "GRID_SIZE_UNSUPPORTED",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.0914
+    },
+    {
+      "case_id": "LUT-HASH-MISMATCH",
+      "category": "lut_import",
+      "description": "declared sha256 does not match LUT bytes",
+      "expected": "HASH_MISMATCH, state preserved",
+      "expected_error_code": "HASH_MISMATCH",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "HASH_MISMATCH",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.0991
+    },
+    {
+      "case_id": "LUT-GRID-MISMATCH",
+      "category": "lut_import",
+      "description": "declared grid 33 vs header grid 17 (hash correct)",
+      "expected": "GRID_MISMATCH, state preserved",
+      "expected_error_code": "GRID_MISMATCH",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "GRID_MISMATCH",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.1155
+    },
+    {
+      "case_id": "LUT-PARTIAL-TRUNCATED",
+      "category": "lut_import",
+      "description": "single-shot LUT truncated mid-row (hash of truncated bytes)",
+      "expected": "MALFORMED_LUT, state preserved",
+      "expected_error_code": "MALFORMED_LUT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "MALFORMED_LUT",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.0978
+    },
+    {
+      "case_id": "LUT-PARTIAL-EMPTY",
+      "category": "lut_import",
+      "description": "empty LUT file",
+      "expected": "PARTIAL_FILE, state preserved",
+      "expected_error_code": "PARTIAL_FILE",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "PARTIAL_FILE",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:12+00:00",
+      "duration_s": 0.0914
+    },
+    {
+      "case_id": "LUT-PARTIAL-TWO-PHASE",
+      "category": "lut_import",
+      "description": "two-phase commit with 2/3 of bytes missing",
+      "expected": "PARTIAL_FILE, state preserved",
+      "expected_error_code": "PARTIAL_FILE",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "PARTIAL_FILE",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:12+00:00",
+      "finished_at": "2026-12-29T11:41:13+00:00",
+      "duration_s": 0.1006
+    },
+    {
+      "case_id": "LUT-MUTATE-DURING-READ",
+      "category": "lut_import",
+      "description": "staged bytes rewritten with different content before commit",
+      "expected": "SOURCE_MUTATED_DURING_READ, state preserved; identical rewrite ok",
+      "expected_error_code": "SOURCE_MUTATED_DURING_READ",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "SOURCE_MUTATED_DURING_READ",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:13+00:00",
+      "finished_at": "2026-12-29T11:41:13+00:00",
+      "duration_s": 0.2735
+    },
+    {
+      "case_id": "LUT-FAILED-PRESERVES",
+      "category": "state",
+      "description": "repeated failed imports preserve old Look; session not poisoned",
+      "expected": "each failure preserves digest; later good import succeeds",
+      "expected_error_code": null,
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "attempts": [
+          "MALFORMED_LUT",
+          "NON_FINITE_VALUE",
+          "MALFORMED_LUT"
+        ],
+        "preserved_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:13+00:00",
+      "finished_at": "2026-12-29T11:41:13+00:00",
+      "duration_s": 0.1885
+    },
+    {
+      "case_id": "LUT-LOOK-ID-CONFLICT",
+      "category": "lut_import",
+      "description": "re-binding an existing look_id to a different LUT",
+      "expected": "LOOK_ID_CONFLICT, state preserved",
+      "expected_error_code": "LOOK_ID_CONFLICT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "error_code": "LOOK_ID_CONFLICT",
+        "state_digest": "5e81cb510d4f8fcd5d1f288b58c0219c0c7e8407db335354566cabe089d4d48a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:13+00:00",
+      "finished_at": "2026-12-29T11:41:13+00:00",
+      "duration_s": 0.1167
+    },
+    {
+      "case_id": "LOOK-ROLLBACK",
+      "category": "state",
+      "description": "rollback pops history A->B->C to B,A,builtin",
+      "expected": "rollback sequence look_b, look_a, builtin:none, then NO_PREVIOUS_LOOK preserved",
+      "expected_error_code": "NO_PREVIOUS_LOOK",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "rollback_sequence": [
+          "look_b",
+          "look_a",
+          "builtin:none"
+        ]
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:13+00:00",
+      "finished_at": "2026-12-29T11:41:14+00:00",
+      "duration_s": 0.6031
+    },
+    {
+      "case_id": "LOOK-SWITCH",
+      "category": "state",
+      "description": "switch to known/unknown Look",
+      "expected": "unknown -> UNKNOWN_LOOK preserved; known switch succeeds",
+      "expected_error_code": "UNKNOWN_LOOK",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "switched_to": "look_a"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:14+00:00",
+      "finished_at": "2026-12-29T11:41:14+00:00",
+      "duration_s": 0.1339
+    },
+    {
+      "case_id": "LOOK-SWITCH-DURING-PROCESSING",
+      "category": "processing",
+      "description": "switch Look between begin/finish processing",
+      "expected": "job snapshot frozen at begin Look; current state switched",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "job_look": "look_a",
+        "current_look": "look_b",
+        "job_generation": 3
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:14+00:00",
+      "finished_at": "2026-12-29T11:41:14+00:00",
+      "duration_s": 0.1633
+    },
+    {
+      "case_id": "SNAPSHOT-CONSISTENCY",
+      "category": "processing",
+      "description": "capture snapshot interleaved with switches",
+      "expected": "each snapshot internally coherent, generations monotonic, repeat capture identical",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "generations": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:14+00:00",
+      "finished_at": "2026-12-29T11:41:14+00:00",
+      "duration_s": 0.1378
+    },
+    {
+      "case_id": "CROSS-SESSION-WRONG-IMAGE",
+      "category": "processing",
+      "description": "finish with wrong image/hash; job id used cross-session",
+      "expected": "WRONG_IMAGE (job not consumed), cross-session UNKNOWN_JOB, correct finish then succeeds",
+      "expected_error_code": "WRONG_IMAGE",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "wrong_image_rejected": true,
+        "cross_session_rejected": true
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:14+00:00",
+      "finished_at": "2026-12-29T11:41:14+00:00",
+      "duration_s": 0.0942
+    },
+    {
+      "case_id": "STATE-RECOVERY",
+      "category": "state",
+      "description": "export then restore into fresh session",
+      "expected": "restored state_digest equals exported; history survives",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "recovered_digest": "d6d550b84e7011fe3b07fa23c1b84007ce25990619b074e75a3da722ba6f34a2"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:14+00:00",
+      "finished_at": "2026-12-29T11:41:14+00:00",
+      "duration_s": 0.1857
+    },
+    {
+      "case_id": "STATE-RECOVERY-CORRUPT",
+      "category": "state",
+      "description": "restore truncated/flipped/garbage/empty state blob",
+      "expected": "STATE_CORRUPT each time, state preserved",
+      "expected_error_code": "STATE_CORRUPT",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "corrupt_variants_rejected": [
+          "byte_flipped",
+          "empty",
+          "garbage",
+          "truncated"
+        ]
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:14+00:00",
+      "finished_at": "2026-12-29T11:41:15+00:00",
+      "duration_s": 0.0978
+    },
+    {
+      "case_id": "METADATA-MISMATCH",
+      "category": "metadata",
+      "description": "each metadata field mismatched/missing; blocks processing+render",
+      "expected": "METADATA_MISMATCH with field named, state preserved",
+      "expected_error_code": "METADATA_MISMATCH",
+      "state_preserved_on_failure": true,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "fields_checked": [
+          "bit_depth",
+          "camera_model",
+          "color_space",
+          "firmware",
+          "look_id",
+          "lut_sha256"
+        ]
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:15+00:00",
+      "finished_at": "2026-12-29T11:41:15+00:00",
+      "duration_s": 0.0886
+    },
+    {
+      "case_id": "LIVEVIEW-JPEG-SYNC",
+      "category": "render",
+      "description": "offline LiveView vs JPEG render sync across a Look switch",
+      "expected": "identical output+snapshot per generation on both surfaces; output changes after switch; stale snapshot detectable",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "identity_output_sha256": "4a2a5ca392a57ae9cbabfc7c733f6897fe366cfe481fd98d46bbed63b8fc80ea",
+        "shifted_output_sha256": "f0a14580ae16917bae941a941483307559fe12603c3b5c396e621ab5ff6c9492"
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:15+00:00",
+      "finished_at": "2026-12-29T11:41:15+00:00",
+      "duration_s": 0.1419
+    },
+    {
+      "case_id": "RAM-CYCLES",
+      "category": "resources",
+      "description": "30 import/switch/render cycles + 50 session create/close cycles",
+      "expected": "allocated bytes/handles within tolerance of baseline; no leaks",
+      "expected_error_code": null,
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "cycles": 30,
+        "baseline_allocated": 63303680,
+        "final_allocated": 64794624,
+        "baseline_handles": 4,
+        "final_handles": 4
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:15+00:00",
+      "finished_at": "2026-12-29T11:41:42+00:00",
+      "duration_s": 27.6116
+    },
+    {
+      "case_id": "SESSION-UNKNOWN",
+      "category": "contract",
+      "description": "operations on unknown session",
+      "expected": "UNKNOWN_SESSION",
+      "expected_error_code": "UNKNOWN_SESSION",
+      "state_preserved_on_failure": null,
+      "status": "PASS",
+      "error": null,
+      "evidence": {
+        "unknown_session_rejected": true
+      },
+      "executed": true,
+      "started_at": "2026-12-29T11:41:42+00:00",
+      "finished_at": "2026-12-29T11:41:42+00:00",
+      "duration_s": 0.0001
+    }
+  ]
+}

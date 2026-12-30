@@ -1,0 +1,1766 @@
+{
+  "schema_version": "phase15-bzlook-closeout/1.0",
+  "warning": "EXPERIMENTAL — A7C FW 2.03 HARDWARE-LIMIT SIMULATION ONLY — NOT COMPATIBLE WITH FW 2.00",
+  "deployment_guard": "REAL CAMERA DEPLOYMENT: NO-GO | isp_sync_gate = 0 | 0 .mod files",
+  "alphaprism_toolchain": {
+    "upstream_repo": "AlphaPrism-dev/prism-research (local checkout ivica00-src)",
+    "git_commit_full": "f41c54f0fcc50673bfe1a598164817d1d4078e47",
+    "git_commit_short": "f41c54f",
+    "git_log_oneline": "f41c54f Merge pull request #1298 from ivica00/fix/discord-status-workflows",
+    "workspace_package_version": "0.1.0",
+    "rust_edition": "2021",
+    "license": "MIT",
+    "crates": {
+      "bionz-core": "0.1.0",
+      "bionz-preset": "0.1.0",
+      "bionz-fit": "0.1.0",
+      "bionz-target": "0.1.0",
+      "bionz-raw": "0.1.0",
+      "bionz-compare": "0.1.0",
+      "bionz-gpu": "0.1.0",
+      "bionz-cli": "0.1.0",
+      "bionz-app": "0.1.0"
+    },
+    "key_deps": {
+      "rawler": "0.8",
+      "eframe": "0.31",
+      "wgpu": "24"
+    },
+    "bionz_cli_version_flag_exit_code": 2,
+    "bionz_cli_version_flag_note": "bionz-cli does not implement --version (clap exit=2); workspace version 0.1.0 @ commit f41c54f"
+  },
+  "transforms_lost_or_altered": [
+    {
+      "category": "3D LUT Grid Downsampling (33^3 -> 5x9x9 RefAdr + 1D Gamma + 3x3 CCM)",
+      "detail": "Ideal 33x33x33 (35,937 nodes, float64 trilinear sRGB) is decomposed into a monochrome 96-knot 12-bit 1D curve (EC/FC), a global 3x3 Q10 matrix (A0/A1/B2), and a coarse 5x9x9 (405-node) YCbCr residual table with signed 7-bit integer deltas [-64, +63]. High-frequency local hue/chroma curvature between the 5 Y and 9x9 CbCr knots is smoothed."
+    },
+    {
+      "category": "Neutral-Axis Coupling & Highlight/Shadow Split-Tone Approximation",
+      "detail": "Because 1D gamma is monochrome (shared across R/G/B) and CCM rows sum to 1024 (preserving neutral gray), any subtle luminance-dependent neutral tint or shadow/highlight split-toning must be carried entirely by the 5-level YCbCr center column (Cb=0, Cr=0), introducing small interpolation residuals across 256 gray levels."
+    },
+    {
+      "category": "Intermediate Clamping (Stage 2 CCM Q10 & Stage 3 YCbCr->RGB)",
+      "detail": "Stage 2 clamps matrix output codes strictly to [0, 4095] before YCbCr conversion, and Stage 3 clamps final YCbCr->RGB back to [0, 1], altering saturated gamut-boundary corners where CCM overshoots or RefAdr pushes channels past rails."
+    },
+    {
+      "category": "Zero Spatial / Local Operators",
+      "detail": "BZLK v1 Photo Still-JPEG tables encode purely point-wise color transforms (EC/FC, CCM, RefAdr). No spatial halation, local contrast, clarity, grain, or DCV PSF modification is stored in these presets."
+    },
+    {
+      "category": "Upstream LCC1 Open Items vs Sony Create3DLUT",
+      "detail": "Upstream AlphaPrism commit 69cbf6918 leaves BIONZ_CC_CH_COEF8 and BIONZ_CC_CH_LUT3D as Remaining Open Items due to chroma bugs; practical on-camera paths still rely on stock coef8 + Sony Create3DLUT (write_refadr) and remain blocked on ILCE-7C FW 2.00."
+    },
+    {
+      "category": "Target Mismatch (Conditional a7c_203 vs Unverified ILCE-7C FW 2.00)",
+      "detail": "Compiled tables target a7c_203 (FW 2.03 hardware-limit simulation only); ILCE-7C FW 2.00 (key='a7c') intentionally fails closed (addresses_known=false) and its stock FC/EC/cam_to_srgb parity on real paired ARW+JPEG files remains [UNVERIFIED]."
+    }
+  ],
+  "presets": {
+    "HOANG_CLEAR_v5_Commercial": {
+      "slug": "HOANG_CLEAR_v5_Commercial",
+      "display_name": "HOANG CLEAR v5 Commercial",
+      "container": {
+        "bzlook_file": "presets/hoang_clear_v5_commercial.bzlook",
+        "zip_bytes": 439788,
+        "zip_members": [
+          "compiled/a7c_203.bin",
+          "compiled/a7c_203.json",
+          "intent/look.cube",
+          "look.toml"
+        ],
+        "cube_sha256": "66272f588af42c2df550720f5743b195f37327822465f7d9242da323bdf0a1bf",
+        "cube_matches_frozen_sha256": true,
+        "bzlk_v1_bytes": 2555,
+        "bzlk_target_key": "a7c_203",
+        "bzlk_avcam_sha256": "0c77df5708ce672306a431ec26f4bce41765598b487402fe32eb887f3169c3b9",
+        "bzlk_flags": 0,
+        "bzlk_lut_level": 16,
+        "bzlk_crc32": "0x84705075",
+        "bzlk_crc32_valid": true,
+        "table_parity_vs_json": {
+          "avcam_sha256": true,
+          "ec": true,
+          "fc": true,
+          "a0": true,
+          "a1": true,
+          "b2": true,
+          "refadr": true,
+          "stock_ec": true,
+          "stock_fc": true,
+          "stock_a0": true,
+          "stock_a1": true,
+          "stock_b2": true,
+          "refadr_unpacked_eq_oracle_delta": true
+        },
+        "all_table_parity_ok": true,
+        "look_toml_lines": [
+          "name = \"HOANG CLEAR v5 Commercial\"",
+          "author = \"HOANG (Offline Research Trial)\"",
+          "version = 1",
+          "uuid = \"11111111-1111-4111-8111-111111111101\"",
+          "intent_kind = \"cube\"",
+          "tags = [\"offline-trial\", \"a7c_203-sim-only\"]",
+          "notes = \"Copy-only Phase 15 .bzlook format trial; a7c_203 simulation only, NOT for FW 2.00 deployment.\"",
+          "created_with = \"phase15-bzlook-trial (bionz-cli f41c54f)\"",
+          "cube_sha256 = \"66272f588af42c2df550720f5743b195f37327822465f7d9242da323bdf0a1bf\""
+        ]
+      },
+      "fit_9x9x9_crosscheck": {
+        "bionz_fit_json": {
+          "at_rail_nodes": 0,
+          "clamped_nodes": 0,
+          "max_de00": 4.554386134552596,
+          "max_de76": 7.323053494431446,
+          "mean_de00": 0.9789671647516185,
+          "mean_de76": 2.158880309131652,
+          "p95_de00": 2.2713275832242106,
+          "p95_de76": 4.927065259893387
+        },
+        "python_oracle_9x9x9": {
+          "n": 729,
+          "mean": 0.979,
+          "median": 0.7965,
+          "p95": 2.2685,
+          "p99": 3.5926,
+          "max": 4.5544
+        },
+        "mean_abs_diff": 0.0,
+        "verified_match": true
+      },
+      "full_33x33x33_de00": {
+        "n": 35937,
+        "mean": 0.9741,
+        "median": 0.8058,
+        "p95": 2.2845,
+        "p99": 3.3742,
+        "max": 6.1898
+      },
+      "semantic_regions_de00": {
+        "filter_rules_cielab_d65": {
+          "skin_tones": "CIELAB D65 on input u33: h in [15, 48] deg, L* in [35, 85], C* in [8, 45]",
+          "neutral_ramp_256": "Exact achromatic ramp R=G=B in {0/255 .. 255/255} (256 steps)",
+          "neutral_white_lattice_c5": "CIELAB D65 on input u33: L* >= 80, C* <= 5",
+          "neutral_white_lattice_c6": "CIELAB D65 on input u33: L* >= 80, C* <= 6",
+          "greens": "CIELAB D65 on input u33: h in [75, 155] deg, L* in [15, 75], C* >= 10",
+          "sky_blues": "CIELAB D65 on input u33: h in [200, 275] deg, L* in [55, 95], C* >= 3"
+        },
+        "skin_tones_lattice": {
+          "n": 566,
+          "mean": 1.3464,
+          "median": 1.2467,
+          "p95": 2.6144,
+          "p99": 3.4938,
+          "max": 4.4452
+        },
+        "skin_tones_anchors_6": {
+          "summary": {
+            "n": 6,
+            "mean": 2.1217,
+            "median": 1.7805,
+            "p95": 3.6676,
+            "p99": 3.8423,
+            "max": 3.886
+          },
+          "anchors": [
+            {
+              "anchor": "CC_01_Dark_Skin",
+              "in_rgb_u8": [
+                115,
+                82,
+                68
+              ],
+              "ideal_rgb_u8": [
+                135,
+                92,
+                85
+              ],
+              "sim_rgb_u8": [
+                135,
+                93,
+                78
+              ],
+              "de00": 3.886
+            },
+            {
+              "anchor": "CC_02_Light_Skin",
+              "in_rgb_u8": [
+                194,
+                150,
+                130
+              ],
+              "ideal_rgb_u8": [
+                216,
+                173,
+                160
+              ],
+              "sim_rgb_u8": [
+                218,
+                171,
+                158
+              ],
+              "de00": 0.8459
+            },
+            {
+              "anchor": "Portrait_VN_Fair",
+              "in_rgb_u8": [
+                226,
+                190,
+                168
+              ],
+              "ideal_rgb_u8": [
+                234,
+                204,
+                192
+              ],
+              "sim_rgb_u8": [
+                231,
+                207,
+                194
+              ],
+              "de00": 3.0126
+            },
+            {
+              "anchor": "Portrait_VN_Natural",
+              "in_rgb_u8": [
+                204,
+                162,
+                136
+              ],
+              "ideal_rgb_u8": [
+                221,
+                185,
+                165
+              ],
+              "sim_rgb_u8": [
+                217,
+                185,
+                163
+              ],
+              "de00": 1.9874
+            },
+            {
+              "anchor": "Portrait_VN_Warm",
+              "in_rgb_u8": [
+                186,
+                141,
+                112
+              ],
+              "ideal_rgb_u8": [
+                210,
+                163,
+                140
+              ],
+              "sim_rgb_u8": [
+                215,
+                162,
+                140
+              ],
+              "de00": 1.5735
+            },
+            {
+              "anchor": "Portrait_VN_Shadow",
+              "in_rgb_u8": [
+                142,
+                102,
+                82
+              ],
+              "ideal_rgb_u8": [
+                168,
+                116,
+                104
+              ],
+              "sim_rgb_u8": [
+                168,
+                117,
+                102
+              ],
+              "de00": 1.4246
+            }
+          ]
+        },
+        "neutral_ramp_256": {
+          "n": 256,
+          "mean": 0.2312,
+          "median": 0.1638,
+          "p95": 0.6169,
+          "p99": 0.7758,
+          "max": 0.7915,
+          "ideal_max_C_star": 0.1915,
+          "sim_max_C_star": 0.0,
+          "sim_luma_monotone": true
+        },
+        "neutral_white_lattice_c5": {
+          "n": 48,
+          "mean": 0.9075,
+          "median": 0.6594,
+          "p95": 2.3645,
+          "p99": 3.0714,
+          "max": 3.0724
+        },
+        "neutral_white_lattice_c6": {
+          "n": 77,
+          "mean": 0.9453,
+          "median": 0.787,
+          "p95": 2.2919,
+          "p99": 3.0707,
+          "max": 3.0724
+        },
+        "greens_lattice": {
+          "n": 5623,
+          "mean": 0.7993,
+          "median": 0.6386,
+          "p95": 2.1206,
+          "p99": 3.4119,
+          "max": 4.7719
+        },
+        "sky_blues_lattice": {
+          "n": 2031,
+          "mean": 1.5368,
+          "median": 1.4338,
+          "p95": 3.0765,
+          "p99": 3.8983,
+          "max": 6.0466
+        }
+      },
+      "worst_error_analysis": {
+        "max_error_node": {
+          "in_rgb": [
+            0.7188,
+            0.8125,
+            1.0
+          ],
+          "in_rgb_u8": [
+            183,
+            207,
+            255
+          ],
+          "ideal_rgb": [
+            0.6983,
+            0.8527,
+            0.9843
+          ],
+          "sim_rgb": [
+            0.7549,
+            0.8407,
+            0.9967
+          ],
+          "in_LCh": [
+            82.93,
+            26.13,
+            275.4
+          ],
+          "hue_sector": "Blue-Violet (255-285)",
+          "de00": 6.1898
+        },
+        "top_10_worst_nodes": [
+          {
+            "in_rgb": [
+              0.7188,
+              0.8125,
+              1.0
+            ],
+            "in_rgb_u8": [
+              183,
+              207,
+              255
+            ],
+            "ideal_rgb": [
+              0.6983,
+              0.8527,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.7549,
+              0.8407,
+              0.9967
+            ],
+            "in_LCh": [
+              82.93,
+              26.13,
+              275.4
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 6.1898
+          },
+          {
+            "in_rgb": [
+              0.6875,
+              0.8125,
+              1.0
+            ],
+            "in_rgb_u8": [
+              175,
+              207,
+              255
+            ],
+            "ideal_rgb": [
+              0.6689,
+              0.8557,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.728,
+              0.8425,
+              0.9968
+            ],
+            "in_LCh": [
+              82.42,
+              26.84,
+              270.5
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 6.0466
+          },
+          {
+            "in_rgb": [
+              0.6875,
+              0.7812,
+              1.0
+            ],
+            "in_rgb_u8": [
+              175,
+              199,
+              255
+            ],
+            "ideal_rgb": [
+              0.6598,
+              0.8367,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.7229,
+              0.829,
+              0.9992
+            ],
+            "in_LCh": [
+              80.36,
+              30.34,
+              278.5
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.6565
+          },
+          {
+            "in_rgb": [
+              0.7188,
+              0.8438,
+              1.0
+            ],
+            "in_rgb_u8": [
+              183,
+              215,
+              255
+            ],
+            "ideal_rgb": [
+              0.7156,
+              0.8748,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.7615,
+              0.8615,
+              0.9934
+            ],
+            "in_LCh": [
+              85.0,
+              22.94,
+              265.6
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.6112
+          },
+          {
+            "in_rgb": [
+              0.75,
+              0.8438,
+              1.0
+            ],
+            "in_rgb_u8": [
+              191,
+              215,
+              255
+            ],
+            "ideal_rgb": [
+              0.7408,
+              0.8728,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.7826,
+              0.8604,
+              0.9935
+            ],
+            "in_LCh": [
+              85.51,
+              22.06,
+              271.5
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.5974
+          },
+          {
+            "in_rgb": [
+              0.75,
+              0.8125,
+              1.0
+            ],
+            "in_rgb_u8": [
+              191,
+              207,
+              255
+            ],
+            "ideal_rgb": [
+              0.7283,
+              0.8492,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.7761,
+              0.8396,
+              0.9964
+            ],
+            "in_LCh": [
+              83.47,
+              25.6,
+              280.8
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.5403
+          },
+          {
+            "in_rgb": [
+              0.6562,
+              0.7812,
+              1.0
+            ],
+            "in_rgb_u8": [
+              167,
+              199,
+              255
+            ],
+            "ideal_rgb": [
+              0.6266,
+              0.8403,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.6893,
+              0.8314,
+              0.9996
+            ],
+            "in_LCh": [
+              79.85,
+              30.91,
+              274.3
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.2867
+          },
+          {
+            "in_rgb": [
+              0.3125,
+              0.4688,
+              0.4375
+            ],
+            "in_rgb_u8": [
+              80,
+              120,
+              112
+            ],
+            "ideal_rgb": [
+              0.3581,
+              0.547,
+              0.5094
+            ],
+            "sim_rgb": [
+              0.4227,
+              0.5328,
+              0.4767
+            ],
+            "in_LCh": [
+              47.2,
+              15.85,
+              180.3
+            ],
+            "hue_sector": "Cyan-Green (165-195)",
+            "de00": 5.2576
+          },
+          {
+            "in_rgb": [
+              0.6562,
+              0.8125,
+              1.0
+            ],
+            "in_rgb_u8": [
+              167,
+              207,
+              255
+            ],
+            "ideal_rgb": [
+              0.6409,
+              0.8579,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.6946,
+              0.8448,
+              0.9969
+            ],
+            "in_LCh": [
+              81.94,
+              27.69,
+              265.9
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.1893
+          },
+          {
+            "in_rgb": [
+              0.7188,
+              0.7812,
+              1.0
+            ],
+            "in_rgb_u8": [
+              183,
+              199,
+              255
+            ],
+            "ideal_rgb": [
+              0.6943,
+              0.8324,
+              0.9843
+            ],
+            "sim_rgb": [
+              0.7497,
+              0.8275,
+              0.999
+            ],
+            "in_LCh": [
+              80.89,
+              29.91,
+              283.1
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.1613
+          }
+        ],
+        "hue_sectors_ranked_by_p95": [
+          {
+            "sector": "Yellow (75-105)",
+            "n": 2384,
+            "mean": 1.2987,
+            "median": 1.052,
+            "p95": 3.3507,
+            "p99": 4.1684,
+            "max": 4.7719
+          },
+          {
+            "sector": "Sky-Blue (225-255)",
+            "n": 1071,
+            "mean": 1.4639,
+            "median": 1.3721,
+            "p95": 3.0149,
+            "p99": 3.7853,
+            "max": 4.081
+          },
+          {
+            "sector": "Blue-Violet (255-285)",
+            "n": 1678,
+            "mean": 1.1922,
+            "median": 0.9994,
+            "p95": 2.9684,
+            "p99": 4.3457,
+            "max": 6.1898
+          },
+          {
+            "sector": "Orange-Yellow (45-75)",
+            "n": 2046,
+            "mean": 1.1224,
+            "median": 0.918,
+            "p95": 2.7973,
+            "p99": 3.8539,
+            "max": 4.5987
+          },
+          {
+            "sector": "Cyan (195-225)",
+            "n": 1379,
+            "mean": 1.184,
+            "median": 1.0443,
+            "p95": 2.5546,
+            "p99": 3.1457,
+            "max": 3.4605
+          },
+          {
+            "sector": "Cyan-Green (165-195)",
+            "n": 1761,
+            "mean": 1.0514,
+            "median": 0.8894,
+            "p95": 2.3774,
+            "p99": 3.0341,
+            "max": 5.2576
+          },
+          {
+            "sector": "Neutral (C*<5)",
+            "n": 165,
+            "mean": 0.8289,
+            "median": 0.5952,
+            "p95": 2.2676,
+            "p99": 2.9734,
+            "max": 3.0724
+          },
+          {
+            "sector": "Magenta-Red (315-345)",
+            "n": 4652,
+            "mean": 0.9874,
+            "median": 0.8406,
+            "p95": 2.1671,
+            "p99": 3.1974,
+            "max": 4.366
+          },
+          {
+            "sector": "Violet-Magenta (285-315)",
+            "n": 5690,
+            "mean": 0.9631,
+            "median": 0.8352,
+            "p95": 2.163,
+            "p99": 3.3568,
+            "max": 4.8199
+          },
+          {
+            "sector": "Red (345-15)",
+            "n": 2338,
+            "mean": 0.9554,
+            "median": 0.8258,
+            "p95": 2.087,
+            "p99": 2.3888,
+            "max": 2.7349
+          },
+          {
+            "sector": "Red-Orange (15-45)",
+            "n": 2838,
+            "mean": 1.0495,
+            "median": 0.9522,
+            "p95": 2.0677,
+            "p99": 2.9509,
+            "max": 4.0561
+          },
+          {
+            "sector": "Green (135-165)",
+            "n": 5155,
+            "mean": 0.7208,
+            "median": 0.6224,
+            "p95": 1.6823,
+            "p99": 2.4303,
+            "max": 3.3187
+          },
+          {
+            "sector": "Yellow-Green (105-135)",
+            "n": 4780,
+            "mean": 0.7159,
+            "median": 0.6402,
+            "p95": 1.4792,
+            "p99": 2.2133,
+            "max": 4.0233
+          }
+        ]
+      },
+      "gamut_and_clipping": {
+        "any_channel_ideal_exact_0_pct": 2.2317,
+        "any_channel_sim_exact_0_pct": 1.0296,
+        "any_channel_ideal_exact_1_pct": 0.0028,
+        "any_channel_sim_exact_1_pct": 3.8679,
+        "any_channel_ideal_u8_0_pct": 5.4929,
+        "any_channel_sim_u8_0_pct": 1.3635,
+        "any_channel_ideal_u8_255_pct": 0.0028,
+        "any_channel_sim_u8_255_pct": 4.4828,
+        "per_channel": {
+          "R": {
+            "ideal_exact_0_pct": 0.4647,
+            "sim_exact_0_pct": 0.9906,
+            "ideal_exact_1_pct": 0.0028,
+            "sim_exact_1_pct": 1.1826,
+            "ideal_u8_0_pct": 2.2178,
+            "sim_u8_0_pct": 1.2188,
+            "ideal_u8_255_pct": 0.0028,
+            "sim_u8_255_pct": 1.5778,
+            "newly_clipped_u8_0_nodes": 124,
+            "newly_clipped_u8_255_nodes": 567
+          },
+          "G": {
+            "ideal_exact_0_pct": 1.6445,
+            "sim_exact_0_pct": 0.0195,
+            "ideal_exact_1_pct": 0.0028,
+            "sim_exact_1_pct": 0.0,
+            "ideal_u8_0_pct": 3.0303,
+            "sim_u8_0_pct": 0.0835,
+            "ideal_u8_255_pct": 0.0028,
+            "sim_u8_255_pct": 0.0,
+            "newly_clipped_u8_0_nodes": 0,
+            "newly_clipped_u8_255_nodes": 0
+          },
+          "B": {
+            "ideal_exact_0_pct": 0.1642,
+            "sim_exact_0_pct": 0.0195,
+            "ideal_exact_1_pct": 0.0028,
+            "sim_exact_1_pct": 2.7381,
+            "ideal_u8_0_pct": 0.4452,
+            "sim_u8_0_pct": 0.0612,
+            "ideal_u8_255_pct": 0.0028,
+            "sim_u8_255_pct": 2.9774,
+            "newly_clipped_u8_0_nodes": 12,
+            "newly_clipped_u8_255_nodes": 1070
+          }
+        },
+        "internal_pipeline_clamping": {
+          "stage2_ccm_underflow_any_pct": 12.1184,
+          "stage2_ccm_overflow_any_pct": 12.4329,
+          "stage2_ccm_underflow_per_ch_nodes": [
+            2238,
+            2149,
+            0
+          ],
+          "stage2_ccm_overflow_per_ch_nodes": [
+            2317,
+            2183,
+            0
+          ],
+          "stage3_post_refadr_underflow_any_pct": 1.0296,
+          "stage3_post_refadr_overflow_any_pct": 3.8679,
+          "stage3_post_refadr_underflow_per_ch_nodes": [
+            356,
+            7,
+            7
+          ],
+          "stage3_post_refadr_overflow_per_ch_nodes": [
+            425,
+            0,
+            984
+          ],
+          "stage3_min_unclamped_rgb": [
+            -0.03128,
+            -0.00165,
+            -0.00112
+          ],
+          "stage3_max_unclamped_rgb": [
+            1.02822,
+            0.99356,
+            1.07621
+          ],
+          "total_nodes": 35937
+        },
+        "hardware_table_bounds": {
+          "refadr_5x9x9_i8_range": [
+            -64,
+            63
+          ],
+          "refadr_dY_minmax": [
+            -26,
+            27
+          ],
+          "refadr_dCb_minmax": [
+            -28,
+            22
+          ],
+          "refadr_dCr_minmax": [
+            -41,
+            23
+          ],
+          "refadr_exact_rail_entries": 0,
+          "refadr_near_rail_ge_56_entries": 0,
+          "refadr_clamped_nodes_bionz_fit": 0,
+          "refadr_at_rail_nodes_bionz_fit": 0,
+          "ec_96_u32_minmax": [
+            2240,
+            60608
+          ],
+          "ec_monotone": true,
+          "ec_saturated_top_knots": 9,
+          "fc_96_u16_minmax": [
+            8,
+            1023
+          ],
+          "fc_monotone": true,
+          "fc_saturated_1023_knots": 8,
+          "oracle_gamma_96_12bit_minmax": [
+            0,
+            4095
+          ],
+          "oracle_gamma_monotone": true,
+          "ccm_q10_row_sums": [
+            1024,
+            1024,
+            1024
+          ],
+          "ccm_a0_row_sums": [
+            1024,
+            1023,
+            1024
+          ],
+          "ccm_a1_row_sums": [
+            1024,
+            1024,
+            1023
+          ],
+          "ccm_b2_row_sums": [
+            1025,
+            1024,
+            1025
+          ]
+        }
+      }
+    },
+    "HOANG_FL_v5_SoftFilm": {
+      "slug": "HOANG_FL_v5_SoftFilm",
+      "display_name": "HOANG FL-inspired v5 Soft Film",
+      "container": {
+        "bzlook_file": "presets/hoang_fl_v5_softfilm.bzlook",
+        "zip_bytes": 445473,
+        "zip_members": [
+          "compiled/a7c_203.bin",
+          "compiled/a7c_203.json",
+          "intent/look.cube",
+          "look.toml"
+        ],
+        "cube_sha256": "9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395",
+        "cube_matches_frozen_sha256": true,
+        "bzlk_v1_bytes": 2555,
+        "bzlk_target_key": "a7c_203",
+        "bzlk_avcam_sha256": "0c77df5708ce672306a431ec26f4bce41765598b487402fe32eb887f3169c3b9",
+        "bzlk_flags": 0,
+        "bzlk_lut_level": 16,
+        "bzlk_crc32": "0xd4fe51e2",
+        "bzlk_crc32_valid": true,
+        "table_parity_vs_json": {
+          "avcam_sha256": true,
+          "ec": true,
+          "fc": true,
+          "a0": true,
+          "a1": true,
+          "b2": true,
+          "refadr": true,
+          "stock_ec": true,
+          "stock_fc": true,
+          "stock_a0": true,
+          "stock_a1": true,
+          "stock_b2": true,
+          "refadr_unpacked_eq_oracle_delta": true
+        },
+        "all_table_parity_ok": true,
+        "look_toml_lines": [
+          "name = \"HOANG FL-inspired v5 Soft Film\"",
+          "author = \"HOANG (Offline Research Trial)\"",
+          "version = 1",
+          "uuid = \"11111111-1111-4111-8111-111111111102\"",
+          "intent_kind = \"cube\"",
+          "tags = [\"offline-trial\", \"a7c_203-sim-only\"]",
+          "notes = \"Copy-only Phase 15 .bzlook format trial; a7c_203 simulation only, NOT for FW 2.00 deployment.\"",
+          "created_with = \"phase15-bzlook-trial (bionz-cli f41c54f)\"",
+          "cube_sha256 = \"9b953a3b154aac1327e933279f1ef4fcfc7aa6027ad4de95b7d476a4fa3f2395\""
+        ]
+      },
+      "fit_9x9x9_crosscheck": {
+        "bionz_fit_json": {
+          "at_rail_nodes": 0,
+          "clamped_nodes": 0,
+          "max_de00": 3.498349338131838,
+          "max_de76": 7.112635098450879,
+          "mean_de00": 0.7618997903982943,
+          "mean_de76": 1.5962858805484208,
+          "p95_de00": 2.0253649767895414,
+          "p95_de76": 3.791953309048652
+        },
+        "python_oracle_9x9x9": {
+          "n": 729,
+          "mean": 0.7619,
+          "median": 0.5837,
+          "p95": 2.0234,
+          "p99": 2.8484,
+          "max": 3.4983
+        },
+        "mean_abs_diff": 0.0,
+        "verified_match": true
+      },
+      "full_33x33x33_de00": {
+        "n": 35937,
+        "mean": 0.7931,
+        "median": 0.6117,
+        "p95": 2.0738,
+        "p99": 3.0784,
+        "max": 5.625
+      },
+      "semantic_regions_de00": {
+        "filter_rules_cielab_d65": {
+          "skin_tones": "CIELAB D65 on input u33: h in [15, 48] deg, L* in [35, 85], C* in [8, 45]",
+          "neutral_ramp_256": "Exact achromatic ramp R=G=B in {0/255 .. 255/255} (256 steps)",
+          "neutral_white_lattice_c5": "CIELAB D65 on input u33: L* >= 80, C* <= 5",
+          "neutral_white_lattice_c6": "CIELAB D65 on input u33: L* >= 80, C* <= 6",
+          "greens": "CIELAB D65 on input u33: h in [75, 155] deg, L* in [15, 75], C* >= 10",
+          "sky_blues": "CIELAB D65 on input u33: h in [200, 275] deg, L* in [55, 95], C* >= 3"
+        },
+        "skin_tones_lattice": {
+          "n": 566,
+          "mean": 1.1884,
+          "median": 1.0817,
+          "p95": 2.2429,
+          "p99": 2.682,
+          "max": 3.0688
+        },
+        "skin_tones_anchors_6": {
+          "summary": {
+            "n": 6,
+            "mean": 1.22,
+            "median": 1.2103,
+            "p95": 1.669,
+            "p99": 1.7605,
+            "max": 1.7834
+          },
+          "anchors": [
+            {
+              "anchor": "CC_01_Dark_Skin",
+              "in_rgb_u8": [
+                115,
+                82,
+                68
+              ],
+              "ideal_rgb_u8": [
+                123,
+                88,
+                75
+              ],
+              "sim_rgb_u8": [
+                120,
+                87,
+                72
+              ],
+              "de00": 1.3259
+            },
+            {
+              "anchor": "CC_02_Light_Skin",
+              "in_rgb_u8": [
+                194,
+                150,
+                130
+              ],
+              "ideal_rgb_u8": [
+                203,
+                161,
+                141
+              ],
+              "sim_rgb_u8": [
+                202,
+                159,
+                137
+              ],
+              "de00": 0.9498
+            },
+            {
+              "anchor": "Portrait_VN_Fair",
+              "in_rgb_u8": [
+                226,
+                190,
+                168
+              ],
+              "ideal_rgb_u8": [
+                228,
+                194,
+                175
+              ],
+              "sim_rgb_u8": [
+                224,
+                194,
+                177
+              ],
+              "de00": 1.2667
+            },
+            {
+              "anchor": "Portrait_VN_Natural",
+              "in_rgb_u8": [
+                204,
+                162,
+                136
+              ],
+              "ideal_rgb_u8": [
+                211,
+                172,
+                146
+              ],
+              "sim_rgb_u8": [
+                206,
+                170,
+                144
+              ],
+              "de00": 1.1538
+            },
+            {
+              "anchor": "Portrait_VN_Warm",
+              "in_rgb_u8": [
+                186,
+                141,
+                112
+              ],
+              "ideal_rgb_u8": [
+                197,
+                151,
+                122
+              ],
+              "sim_rgb_u8": [
+                198,
+                150,
+                118
+              ],
+              "de00": 0.8402
+            },
+            {
+              "anchor": "Portrait_VN_Shadow",
+              "in_rgb_u8": [
+                142,
+                102,
+                82
+              ],
+              "ideal_rgb_u8": [
+                153,
+                110,
+                91
+              ],
+              "sim_rgb_u8": [
+                151,
+                110,
+                87
+              ],
+              "de00": 1.7834
+            }
+          ]
+        },
+        "neutral_ramp_256": {
+          "n": 256,
+          "mean": 0.3419,
+          "median": 0.3137,
+          "p95": 0.7248,
+          "p99": 0.7413,
+          "max": 0.7565,
+          "ideal_max_C_star": 0.6224,
+          "sim_max_C_star": 1.0903,
+          "sim_luma_monotone": true
+        },
+        "neutral_white_lattice_c5": {
+          "n": 48,
+          "mean": 0.8878,
+          "median": 0.6422,
+          "p95": 2.0106,
+          "p99": 2.3346,
+          "max": 2.573
+        },
+        "neutral_white_lattice_c6": {
+          "n": 77,
+          "mean": 0.8634,
+          "median": 0.7285,
+          "p95": 1.9475,
+          "p99": 2.1875,
+          "max": 2.573
+        },
+        "greens_lattice": {
+          "n": 5623,
+          "mean": 0.8167,
+          "median": 0.6272,
+          "p95": 2.1336,
+          "p99": 2.9723,
+          "max": 4.8026
+        },
+        "sky_blues_lattice": {
+          "n": 2031,
+          "mean": 1.2302,
+          "median": 1.0026,
+          "p95": 3.0409,
+          "p99": 3.9929,
+          "max": 5.0822
+        }
+      },
+      "worst_error_analysis": {
+        "max_error_node": {
+          "in_rgb": [
+            0.75,
+            0.8125,
+            1.0
+          ],
+          "in_rgb_u8": [
+            191,
+            207,
+            255
+          ],
+          "ideal_rgb": [
+            0.6247,
+            0.8312,
+            0.9817
+          ],
+          "sim_rgb": [
+            0.6916,
+            0.8193,
+            0.9891
+          ],
+          "in_LCh": [
+            83.47,
+            25.6,
+            280.8
+          ],
+          "hue_sector": "Blue-Violet (255-285)",
+          "de00": 5.625
+        },
+        "top_10_worst_nodes": [
+          {
+            "in_rgb": [
+              0.75,
+              0.8125,
+              1.0
+            ],
+            "in_rgb_u8": [
+              191,
+              207,
+              255
+            ],
+            "ideal_rgb": [
+              0.6247,
+              0.8312,
+              0.9817
+            ],
+            "sim_rgb": [
+              0.6916,
+              0.8193,
+              0.9891
+            ],
+            "in_LCh": [
+              83.47,
+              25.6,
+              280.8
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.625
+          },
+          {
+            "in_rgb": [
+              0.7188,
+              0.8125,
+              1.0
+            ],
+            "in_rgb_u8": [
+              183,
+              207,
+              255
+            ],
+            "ideal_rgb": [
+              0.5905,
+              0.8358,
+              0.982
+            ],
+            "sim_rgb": [
+              0.6622,
+              0.8216,
+              0.9878
+            ],
+            "in_LCh": [
+              82.93,
+              26.13,
+              275.4
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.4892
+          },
+          {
+            "in_rgb": [
+              0.7188,
+              0.7812,
+              1.0
+            ],
+            "in_rgb_u8": [
+              183,
+              199,
+              255
+            ],
+            "ideal_rgb": [
+              0.5798,
+              0.8141,
+              0.9835
+            ],
+            "sim_rgb": [
+              0.6513,
+              0.803,
+              0.9914
+            ],
+            "in_LCh": [
+              80.89,
+              29.91,
+              283.1
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.2377
+          },
+          {
+            "in_rgb": [
+              0.75,
+              0.8438,
+              1.0
+            ],
+            "in_rgb_u8": [
+              191,
+              215,
+              255
+            ],
+            "ideal_rgb": [
+              0.6462,
+              0.8573,
+              0.9816
+            ],
+            "sim_rgb": [
+              0.7054,
+              0.845,
+              0.9851
+            ],
+            "in_LCh": [
+              85.51,
+              22.06,
+              271.5
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 5.0822
+          },
+          {
+            "in_rgb": [
+              0.6875,
+              0.7812,
+              1.0
+            ],
+            "in_rgb_u8": [
+              175,
+              199,
+              255
+            ],
+            "ideal_rgb": [
+              0.5415,
+              0.8202,
+              0.9839
+            ],
+            "sim_rgb": [
+              0.6145,
+              0.8063,
+              0.9899
+            ],
+            "in_LCh": [
+              80.36,
+              30.34,
+              278.5
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 4.9489
+          },
+          {
+            "in_rgb": [
+              0.9375,
+              0.625,
+              0.0
+            ],
+            "in_rgb_u8": [
+              239,
+              159,
+              0
+            ],
+            "ideal_rgb": [
+              0.8977,
+              0.6703,
+              0.0572
+            ],
+            "sim_rgb": [
+              0.9551,
+              0.6554,
+              0.0537
+            ],
+            "in_LCh": [
+              71.75,
+              78.57,
+              75.1
+            ],
+            "hue_sector": "Yellow (75-105)",
+            "de00": 4.8026
+          },
+          {
+            "in_rgb": [
+              0.75,
+              0.7812,
+              1.0
+            ],
+            "in_rgb_u8": [
+              191,
+              199,
+              255
+            ],
+            "ideal_rgb": [
+              0.62,
+              0.8075,
+              0.983
+            ],
+            "sim_rgb": [
+              0.6814,
+              0.8004,
+              0.9927
+            ],
+            "in_LCh": [
+              81.44,
+              29.66,
+              287.8
+            ],
+            "hue_sector": "Violet-Magenta (285-315)",
+            "de00": 4.7638
+          },
+          {
+            "in_rgb": [
+              0.9375,
+              0.6562,
+              0.0
+            ],
+            "in_rgb_u8": [
+              239,
+              167,
+              0
+            ],
+            "ideal_rgb": [
+              0.885,
+              0.7018,
+              0.0733
+            ],
+            "sim_rgb": [
+              0.9423,
+              0.6889,
+              0.068
+            ],
+            "in_LCh": [
+              73.63,
+              78.82,
+              78.3
+            ],
+            "hue_sector": "Yellow (75-105)",
+            "de00": 4.7331
+          },
+          {
+            "in_rgb": [
+              0.8125,
+              0.75,
+              0.875
+            ],
+            "in_rgb_u8": [
+              207,
+              191,
+              223
+            ],
+            "ideal_rgb": [
+              0.7969,
+              0.7571,
+              0.8752
+            ],
+            "sim_rgb": [
+              0.7725,
+              0.7722,
+              0.8638
+            ],
+            "in_LCh": [
+              79.61,
+              17.99,
+              309.7
+            ],
+            "hue_sector": "Violet-Magenta (285-315)",
+            "de00": 4.7326
+          },
+          {
+            "in_rgb": [
+              0.6875,
+              0.8125,
+              1.0
+            ],
+            "in_rgb_u8": [
+              175,
+              207,
+              255
+            ],
+            "ideal_rgb": [
+              0.5587,
+              0.8393,
+              0.9824
+            ],
+            "sim_rgb": [
+              0.6261,
+              0.8246,
+              0.9865
+            ],
+            "in_LCh": [
+              82.42,
+              26.84,
+              270.5
+            ],
+            "hue_sector": "Blue-Violet (255-285)",
+            "de00": 4.6827
+          }
+        ],
+        "hue_sectors_ranked_by_p95": [
+          {
+            "sector": "Sky-Blue (225-255)",
+            "n": 1071,
+            "mean": 1.2412,
+            "median": 1.027,
+            "p95": 3.2204,
+            "p99": 4.0787,
+            "max": 4.4414
+          },
+          {
+            "sector": "Yellow (75-105)",
+            "n": 2384,
+            "mean": 1.3965,
+            "median": 1.2993,
+            "p95": 2.7793,
+            "p99": 3.263,
+            "max": 4.8026
+          },
+          {
+            "sector": "Cyan (195-225)",
+            "n": 1379,
+            "mean": 1.0176,
+            "median": 0.7976,
+            "p95": 2.6279,
+            "p99": 3.4422,
+            "max": 4.4702
+          },
+          {
+            "sector": "Blue-Violet (255-285)",
+            "n": 1678,
+            "mean": 1.0973,
+            "median": 0.899,
+            "p95": 2.5758,
+            "p99": 3.6616,
+            "max": 5.625
+          },
+          {
+            "sector": "Violet-Magenta (285-315)",
+            "n": 5690,
+            "mean": 0.7263,
+            "median": 0.4773,
+            "p95": 2.4351,
+            "p99": 3.495,
+            "max": 4.7638
+          },
+          {
+            "sector": "Orange-Yellow (45-75)",
+            "n": 2046,
+            "mean": 1.0937,
+            "median": 0.9596,
+            "p95": 2.2406,
+            "p99": 2.7094,
+            "max": 4.4284
+          },
+          {
+            "sector": "Neutral (C*<5)",
+            "n": 165,
+            "mean": 0.7536,
+            "median": 0.4641,
+            "p95": 2.1083,
+            "p99": 2.4225,
+            "max": 2.573
+          },
+          {
+            "sector": "Cyan-Green (165-195)",
+            "n": 1761,
+            "mean": 0.7123,
+            "median": 0.5811,
+            "p95": 1.7081,
+            "p99": 2.6977,
+            "max": 3.7146
+          },
+          {
+            "sector": "Red-Orange (15-45)",
+            "n": 2838,
+            "mean": 0.7171,
+            "median": 0.6351,
+            "p95": 1.5943,
+            "p99": 2.1849,
+            "max": 3.0688
+          },
+          {
+            "sector": "Yellow-Green (105-135)",
+            "n": 4780,
+            "mean": 0.6862,
+            "median": 0.5711,
+            "p95": 1.5649,
+            "p99": 2.0693,
+            "max": 2.4963
+          },
+          {
+            "sector": "Magenta-Red (315-345)",
+            "n": 4652,
+            "mean": 0.6603,
+            "median": 0.5715,
+            "p95": 1.4178,
+            "p99": 2.5013,
+            "max": 4.0869
+          },
+          {
+            "sector": "Green (135-165)",
+            "n": 5155,
+            "mean": 0.5482,
+            "median": 0.4352,
+            "p95": 1.3656,
+            "p99": 2.0483,
+            "max": 3.0462
+          },
+          {
+            "sector": "Red (345-15)",
+            "n": 2338,
+            "mean": 0.7003,
+            "median": 0.6785,
+            "p95": 1.2642,
+            "p99": 1.5192,
+            "max": 1.7788
+          }
+        ]
+      },
+      "gamut_and_clipping": {
+        "any_channel_ideal_exact_0_pct": 1.1437,
+        "any_channel_sim_exact_0_pct": 0.3089,
+        "any_channel_ideal_exact_1_pct": 0.0028,
+        "any_channel_sim_exact_1_pct": 0.9517,
+        "any_channel_ideal_u8_0_pct": 4.046,
+        "any_channel_sim_u8_0_pct": 1.1381,
+        "any_channel_ideal_u8_255_pct": 0.0028,
+        "any_channel_sim_u8_255_pct": 1.3023,
+        "per_channel": {
+          "R": {
+            "ideal_exact_0_pct": 0.0223,
+            "sim_exact_0_pct": 0.0083,
+            "ideal_exact_1_pct": 0.0028,
+            "sim_exact_1_pct": 0.4007,
+            "ideal_u8_0_pct": 0.896,
+            "sim_u8_0_pct": 0.0417,
+            "ideal_u8_255_pct": 0.0028,
+            "sim_u8_255_pct": 0.6233,
+            "newly_clipped_u8_0_nodes": 4,
+            "newly_clipped_u8_255_nodes": 223
+          },
+          "G": {
+            "ideal_exact_0_pct": 1.0379,
+            "sim_exact_0_pct": 0.281,
+            "ideal_exact_1_pct": 0.0028,
+            "sim_exact_1_pct": 0.0028,
+            "ideal_u8_0_pct": 3.0303,
+            "sim_u8_0_pct": 1.0713,
+            "ideal_u8_255_pct": 0.0028,
+            "sim_u8_255_pct": 0.0028,
+            "newly_clipped_u8_0_nodes": 0,
+            "newly_clipped_u8_255_nodes": 0
+          },
+          "B": {
+            "ideal_exact_0_pct": 0.1336,
+            "sim_exact_0_pct": 0.0195,
+            "ideal_exact_1_pct": 0.0028,
+            "sim_exact_1_pct": 0.5537,
+            "ideal_u8_0_pct": 0.3117,
+            "sim_u8_0_pct": 0.025,
+            "ideal_u8_255_pct": 0.0028,
+            "sim_u8_255_pct": 0.6929,
+            "newly_clipped_u8_0_nodes": 9,
+            "newly_clipped_u8_255_nodes": 248
+          }
+        },
+        "internal_pipeline_clamping": {
+          "stage2_ccm_underflow_any_pct": 4.8752,
+          "stage2_ccm_overflow_any_pct": 4.4995,
+          "stage2_ccm_underflow_per_ch_nodes": [
+            1324,
+            380,
+            90
+          ],
+          "stage2_ccm_overflow_per_ch_nodes": [
+            1217,
+            362,
+            76
+          ],
+          "stage3_post_refadr_underflow_any_pct": 0.3089,
+          "stage3_post_refadr_overflow_any_pct": 0.9489,
+          "stage3_post_refadr_underflow_per_ch_nodes": [
+            3,
+            101,
+            7
+          ],
+          "stage3_post_refadr_overflow_per_ch_nodes": [
+            143,
+            0,
+            198
+          ],
+          "stage3_min_unclamped_rgb": [
+            -0.00068,
+            -0.00323,
+            -0.01355
+          ],
+          "stage3_max_unclamped_rgb": [
+            1.0229,
+            1.0,
+            1.04045
+          ],
+          "total_nodes": 35937
+        },
+        "hardware_table_bounds": {
+          "refadr_5x9x9_i8_range": [
+            -64,
+            63
+          ],
+          "refadr_dY_minmax": [
+            -17,
+            16
+          ],
+          "refadr_dCb_minmax": [
+            -23,
+            27
+          ],
+          "refadr_dCr_minmax": [
+            -33,
+            19
+          ],
+          "refadr_exact_rail_entries": 0,
+          "refadr_near_rail_ge_56_entries": 0,
+          "refadr_clamped_nodes_bionz_fit": 0,
+          "refadr_at_rail_nodes_bionz_fit": 0,
+          "ec_96_u32_minmax": [
+            2048,
+            58816
+          ],
+          "ec_monotone": true,
+          "ec_saturated_top_knots": 9,
+          "fc_96_u16_minmax": [
+            8,
+            1023
+          ],
+          "fc_monotone": true,
+          "fc_saturated_1023_knots": 8,
+          "oracle_gamma_96_12bit_minmax": [
+            0,
+            4095
+          ],
+          "oracle_gamma_monotone": true,
+          "ccm_q10_row_sums": [
+            1024,
+            1024,
+            1024
+          ],
+          "ccm_a0_row_sums": [
+            1024,
+            1023,
+            1024
+          ],
+          "ccm_a1_row_sums": [
+            1024,
+            1024,
+            1023
+          ],
+          "ccm_b2_row_sums": [
+            1025,
+            1024,
+            1025
+          ]
+        }
+      }
+    }
+  }
+}
